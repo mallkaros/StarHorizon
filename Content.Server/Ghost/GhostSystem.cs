@@ -305,6 +305,7 @@ namespace Content.Server.Ghost
 
             // Frontier: get admin status for entity.
             bool isAdmin = _admin.IsAdmin(entity);
+            if (!isAdmin) return; // Siberia: disable ghost warp for non-admins
 
             var response = new GhostWarpsResponseEvent(GetPlayerWarps(entity).Concat(GetLocationWarps(isAdmin)).ToList()); // Frontier: add isAdmin
             RaiseNetworkEvent(response, args.SenderSession.Channel);
@@ -318,6 +319,8 @@ namespace Content.Server.Ghost
                 Log.Warning($"User {args.SenderSession.Name} tried to warp to {msg.Target} without being a ghost.");
                 return;
             }
+
+            if (!_admin.IsAdmin(attached)) return; // Siberia: disable ghost warp for non-admins
 
             var target = GetEntity(msg.Target);
 
