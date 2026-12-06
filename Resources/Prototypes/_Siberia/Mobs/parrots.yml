@@ -11,9 +11,6 @@
     - map: ["enum.DamageStateVisualLayers.Base"]
       state: parrot
       sprite: Mobs/Animals/parrot/parrot.rsi
-  - type: HTN
-    rootTask:
-      task: IdleCompound
   - type: Reflect
     reflectProb: 1
   - type: DamageOnAttacked # Лопааааатааааа

@@ -1,0 +1,7 @@
+- type: radioChannel
+  id: SiberiaLocal
+  name: chat-radio-siberia-local
+  keycode: 'о'
+  frequency: 1451
+  color: "#7CFC00"
+  range: 100

@@ -29,6 +29,7 @@ namespace Content.Server.Radio.EntitySystems;
 public sealed partial class RadioSystem : EntitySystem
 {
     // Horizon
+    [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly INetManager _netMan = default!;
     [Dependency] private readonly IReplayRecordingManager _replay = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
@@ -227,7 +228,9 @@ public sealed partial class RadioSystem : EntitySystem
             RaiseLocalEvent(radioSource, ref sendAttemptEv);
             var canSend = !sendAttemptEv.Cancelled;
 
-            var sourceMapId = Transform(radioSource).MapID;
+            var sourceXform = Transform(radioSource);
+            var sourceMapId = sourceXform.MapID;
+            var sourcePos = _transform.GetWorldPosition(sourceXform);
             var hasActiveServer = HasActiveServer(sourceMapId, channel.ID);
             var sourceServerExempt = _exemptQuery.HasComp(radioSource);
 
@@ -252,7 +255,16 @@ public sealed partial class RadioSystem : EntitySystem
                     continue;
 
                 // don't need telecom server for long range channels or handheld radios and intercoms
-                var needServer = !channel.LongRange && !sourceServerExempt;
+                if (channel.Range != null)
+                {
+                    if (transform.MapID != sourceMapId)
+                        continue;
+                    var dist = (_transform.GetWorldPosition(transform) - sourcePos).Length();
+                    if (dist > channel.Range.Value)
+                        continue;
+                }
+
+                var needServer = !channel.LongRange && channel.Range == null && !sourceServerExempt;
                 if (needServer && !hasActiveServer)
                     continue;
 

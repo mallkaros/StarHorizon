@@ -42,5 +42,8 @@ public sealed partial class RadioChannelPrototype : IPrototype
     /// </summary>
     [DataField, ViewVariables]
     public bool ShowFrequency = false;
+
+    [DataField("range"), ViewVariables]
+    public float? Range = null;
     // End Frontier
 }

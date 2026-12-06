@@ -1,3 +1,4 @@
+using Content.Shared.SSDIndicator;
 using System.Linq;
 using Content.Server.GameTicking;
 using Content.Server.Ghost;
@@ -89,6 +90,7 @@ public sealed partial class AGhostCommand : LocalizedCommands
 
         if (mind.VisitingEntity != default && _entities.TryGetComponent<GhostComponent>(mind.VisitingEntity, out var oldGhostComponent))
         {
+            if (mind.CurrentEntity != null && _entities.TryGetComponent<SSDIndicatorComponent>(mind.CurrentEntity, out var ssdRet)) { ssdRet.PreventSleep = false; _entities.Dirty(mind.CurrentEntity.Value, ssdRet); }
             mindSystem.UnVisit(mindId, mind);
             // If already an admin ghost, then return to body.
             if (oldGhostComponent.CanGhostInteract)
@@ -117,6 +119,7 @@ public sealed partial class AGhostCommand : LocalizedCommands
                 metaDataSystem.SetEntityName(ghost, player.Name);
 
             mindSystem.Visit(mindId, ghost, mind);
+            if (mind.CurrentEntity != null && _entities.TryGetComponent<SSDIndicatorComponent>(mind.CurrentEntity, out var ssdVis)) { ssdVis.PreventSleep = true; _entities.Dirty(mind.CurrentEntity.Value, ssdVis); }
         }
         else
         {

@@ -27,8 +27,8 @@ public sealed partial class SSDIndicatorSystem : EntitySystem
         SubscribeLocalEvent<SSDIndicatorComponent, PlayerDetachedEvent>(OnPlayerDetached);
         SubscribeLocalEvent<SSDIndicatorComponent, MapInitEvent>(OnMapInit);
 
-        _cfg.OnValueChanged(CCVars.ICSSDSleep, obj => _icSsdSleep = obj, true);
-        _cfg.OnValueChanged(CCVars.ICSSDSleepTime, obj => _icSsdSleepTime = obj, true);
+        _icSsdSleep = true; // Siberia: always sleep when detached
+        _icSsdSleepTime = 0f; // Siberia: sleep immediately
     }
 
     private void OnPlayerAttached(EntityUid uid, SSDIndicatorComponent component, PlayerAttachedEvent args)
@@ -48,6 +48,7 @@ public sealed partial class SSDIndicatorSystem : EntitySystem
     private void OnPlayerDetached(EntityUid uid, SSDIndicatorComponent component, PlayerDetachedEvent args)
     {
         component.IsSSD = true;
+        component.PreventSleep = false; // Siberia: allow sleep when player detaches
 
         // Sets the time when the entity should fall asleep
         if (_icSsdSleep)
@@ -61,6 +62,7 @@ public sealed partial class SSDIndicatorSystem : EntitySystem
     // Prevents mapped mobs to go to sleep immediately
     private void OnMapInit(EntityUid uid, SSDIndicatorComponent component, MapInitEvent args)
     {
+        component.PreventSleep = true; // Siberia: NPCs never fall asleep on spawn
         if (!_icSsdSleep || !component.IsSSD)
             return;
 
