@@ -49,6 +49,7 @@ public abstract partial class SharedHorizonFlavorTextSystem : EntitySystem
 
     private void OnCharacterFactionExamined(Entity<CharacterFactionMemberComponent> ent, ref ExaminedEvent args)
     {
+        return;
         if (ent.Comp.Faction == "None")
             return;
 
