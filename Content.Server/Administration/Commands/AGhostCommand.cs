@@ -113,9 +113,7 @@ public sealed partial class AGhostCommand : LocalizedCommands
         if (canReturn)
         {
             // TODO: Remove duplication between all this and "GamePreset.OnGhostAttempt()"...
-            if (!string.IsNullOrWhiteSpace(mind.CharacterName))
-                metaDataSystem.SetEntityName(ghost, mind.CharacterName);
-            else if (!string.IsNullOrWhiteSpace(player.Name))
+            if (!string.IsNullOrWhiteSpace(player.Name))
                 metaDataSystem.SetEntityName(ghost, player.Name);
 
             mindSystem.Visit(mindId, ghost, mind);
