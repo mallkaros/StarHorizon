@@ -107,8 +107,8 @@
       offset: "-0.5,0"
       map: ["enum.PaperLabelVisuals.Layer"]
   - type: TradeCrate
-    valueAtDestination: 5000
-    valueElsewhere: 2500
+    valueAtDestination: 2500
+    valueElsewhere: 1200
 
 - type: entity
   parent: CrateTradeBaseSecureContraband
@@ -136,11 +136,11 @@
       offset: "-0.5,0"
       map: ["enum.PaperLabelVisuals.Layer"]
   - type: TradeCrate
-    valueAtDestination: 6000
-    valueElsewhere: 2500
-    expressDeliveryDuration: 3600 # one hour, go go (timeout mostly for pirates & NFSD)
-    expressOnTimeBonus: 2000
-    expressLatePenalty: 1500
+    valueAtDestination: 3000
+    valueElsewhere: 1500
+    expressDeliveryDuration: 3600
+    expressOnTimeBonus: 1000
+    expressLatePenalty: 800
 
 - type: entity
   parent: CrateTradeBaseSecureContraband
@@ -168,11 +168,11 @@
       offset: "-0.5,0"
       map: ["enum.PaperLabelVisuals.Layer"]
   - type: TradeCrate
-    valueAtDestination: 8000
-    valueElsewhere: 4000
-    expressDeliveryDuration: 3600 # one hour, go go (timeout mostly for pirates & NFSD)
-    expressOnTimeBonus: 4000
-    expressLatePenalty: 3000
+    valueAtDestination: 4000
+    valueElsewhere: 2000
+    expressDeliveryDuration: 3600
+    expressOnTimeBonus: 2000
+    expressLatePenalty: 1500
 
 - type: entity
   parent: CrateTradeBaseSecureContraband
@@ -201,11 +201,11 @@
       offset: "-0.5,0"
       map: ["enum.PaperLabelVisuals.Layer"]
   - type: TradeCrate
-    valueAtDestination: 12000
-    valueElsewhere: 5000
-    expressDeliveryDuration: 3600 # one hour, go go (timeout mostly for pirates & NFSD)
-    expressOnTimeBonus: 6000
-    expressLatePenalty: 3000
+    valueAtDestination: 5500
+    valueElsewhere: 2500
+    expressDeliveryDuration: 3600
+    expressOnTimeBonus: 2500
+    expressLatePenalty: 1500
 
 - type: entity
   parent: CrateTradeBaseSecureContraband
@@ -234,9 +234,9 @@
       offset: "-0.5,0"
       map: ["enum.PaperLabelVisuals.Layer"]
   - type: TradeCrate
-    valueAtDestination: 12000
-    valueElsewhere: 6000
-    expressDeliveryDuration: 3600 # one hour, go go (timeout mostly for pirates & NFSD)
-    expressOnTimeBonus: 6000
-    expressLatePenalty: 3000
+    valueAtDestination: 6000
+    valueElsewhere: 3000
+    expressDeliveryDuration: 3600
+    expressOnTimeBonus: 3000
+    expressLatePenalty: 1500
 # endregion Contraband Crates
