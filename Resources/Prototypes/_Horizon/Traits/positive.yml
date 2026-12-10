@@ -744,7 +744,6 @@
   name: trait-parry-master-name
   description: trait-parry-master-desc
   category: HorizonPositive
-  group: TraitCombat
   cost: 10
   components:
   - type: ParrySkill
