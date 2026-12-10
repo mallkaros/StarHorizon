@@ -18,12 +18,24 @@ public sealed partial class MarketplaceCrystalSlotComponent : Component
 }
 
 /// <summary>
-/// Accept an offer from the PDA and have the item teleported to yourself.
+/// A sector teleporter a parcel can be delivered to.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class MarketplaceCartridgeAcceptOfferEvent(int offerId) : CartridgeMessageEvent
+public sealed class MarketplaceDeliveryPoint
+{
+    public NetEntity Teleporter;
+    public string Name = string.Empty;
+    public bool Powered;
+}
+
+/// <summary>
+/// Accept an offer from the PDA and have the item teleported to a sector teleporter.
+/// </summary>
+[Serializable, NetSerializable]
+public sealed class MarketplaceCartridgeAcceptOfferEvent(int offerId, NetEntity teleporter) : CartridgeMessageEvent
 {
     public readonly int OfferId = offerId;
+    public readonly NetEntity Teleporter = teleporter;
 }
 
 public sealed class MarketplaceCrystalSlotSystem : EntitySystem

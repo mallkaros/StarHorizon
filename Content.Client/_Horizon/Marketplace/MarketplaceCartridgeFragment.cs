@@ -13,7 +13,7 @@ namespace Content.Client._Horizon.Marketplace;
 public sealed class MarketplaceCartridgeFragment : BoxContainer
 {
     public event Action<string, string, int, int>? OnCreateRequest;
-    public event Action<int>? OnAcceptOffer;
+    public event Action<int, NetEntity>? OnAcceptOffer;
 
     private readonly MarketplaceTheme _theme;
     private readonly RichTextLabel _header;
@@ -25,10 +25,10 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
     private readonly Label _requestsEmpty;
     private readonly MarketplaceRequestForm _form;
     private readonly TabContainer _tabs;
-    private readonly BoxContainer _confirm;
+    private readonly BoxContainer _picker;
 
     /// <summary>
-    /// Offer being delivered while the confirmation screen is open.
+    /// Offer being delivered while the teleporter picker is open.
     /// </summary>
     private MarketplaceOfferData? _pickingFor;
 
@@ -60,8 +60,8 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
         _tabs = tabs;
         AddChild(tabs);
 
-        // Shown instead of the tabs while confirming a delivery.
-        _confirm = new BoxContainer
+        // Shown instead of the tabs while choosing where a parcel goes.
+        _picker = new BoxContainer
         {
             Orientation = LayoutOrientation.Vertical,
             HorizontalExpand = true,
@@ -69,7 +69,7 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
             SeparationOverride = 6,
             Visible = false,
         };
-        AddChild(_confirm);
+        AddChild(_picker);
 
         (_listingSearch, _listings, _listingsEmpty) = AddListTab(tabs, "marketplace-search-placeholder", "marketplace-empty");
         _listingSearch.OnTextChanged += _ => RebuildListings();
@@ -135,14 +135,14 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
         UpdateHeader();
         RebuildListings();
         RebuildRequests();
-        // Keep the confirmation in sync (crystal count), or close it if the offer is gone.
+        // Keep the picker in sync (crystal count, teleporters), or close it if the offer is gone.
         if (_pickingFor != null)
         {
             var offer = state.Requests.SelectMany(r => r.Offers).FirstOrDefault(o => o.Id == _pickingFor.Id);
             if (offer == null)
-                CloseConfirm();
+                ClosePicker();
             else
-                OpenConfirm(offer);
+                OpenPicker(offer);
         }
 
         _form.SetLimits(state.TaxRate,
@@ -212,7 +212,7 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
             {
                 var offer = request.Offers.FirstOrDefault(o => o.Id == offerId);
                 if (offer != null)
-                    OpenConfirm(offer);
+                    OpenPicker(offer);
             };
             _requests.AddChild(card);
             any = true;
@@ -224,12 +224,12 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
 
     #region Teleport delivery
 
-    private void OpenConfirm(MarketplaceOfferData offer)
+    private void OpenPicker(MarketplaceOfferData offer)
     {
         _pickingFor = offer;
         _tabs.Visible = false;
-        _confirm.Visible = true;
-        _confirm.RemoveAllChildren();
+        _picker.Visible = true;
+        _picker.RemoveAllChildren();
 
         var crystals = _state?.Crystals ?? 0;
         var cost = _state?.DeliveryCost ?? 1;
@@ -246,7 +246,7 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
                 BorderThickness = new Thickness(1),
             },
         };
-        _confirm.AddChild(panel);
+        _picker.AddChild(panel);
 
         var box = new BoxContainer
         {
@@ -284,30 +284,59 @@ public sealed class MarketplaceCartridgeFragment : BoxContainer
 
         box.AddChild(_theme.MakeDivider());
 
-        var send = new Button
+        var scroll = new ScrollContainer { HScrollEnabled = false, VerticalExpand = true, HorizontalExpand = true };
+        var list = new BoxContainer { Orientation = LayoutOrientation.Vertical, SeparationOverride = 4, Margin = new Thickness(0, 0, 6, 0) };
+        scroll.AddChild(list);
+        box.AddChild(scroll);
+
+        var points = _state?.DeliveryPoints ?? new List<MarketplaceDeliveryPoint>();
+        if (points.Count == 0)
         {
-            Text = Loc.GetString("marketplace-delivery-send"),
-            Disabled = !enoughCrystals,
-            HorizontalExpand = true,
-        };
-        send.AddStyleClass(Content.Client.Stylesheets.StyleNano.StyleClassButtonColorGreen);
-        send.OnPressed += _ =>
+            list.AddChild(new Label
+            {
+                Text = Loc.GetString("marketplace-delivery-no-teleporters"),
+                StyleClasses = { "LabelSubText" },
+                HorizontalAlignment = HAlignment.Center,
+                Margin = new Thickness(0, 20, 0, 20),
+            });
+        }
+
+        foreach (var point in points)
         {
-            OnAcceptOffer?.Invoke(offer.Id);
-            CloseConfirm();
-        };
-        box.AddChild(send);
+            var row = new BoxContainer { Orientation = LayoutOrientation.Horizontal, SeparationOverride = 6 };
+            var name = new RichTextLabel { HorizontalExpand = true, VerticalAlignment = VAlignment.Center };
+            name.SetMessage(FormattedMessage.FromMarkupPermissive(point.Powered
+                ? $"[color={_theme.Accent}]•[/color] {FormattedMessage.EscapeText(point.Name)}"
+                : $"[color={_theme.Danger}]•[/color] [color={_theme.Muted}]{FormattedMessage.EscapeText(point.Name)} · {Loc.GetString("marketplace-delivery-unpowered")}[/color]"));
+            row.AddChild(name);
+
+            var send = new Button
+            {
+                Text = Loc.GetString("marketplace-delivery-send"),
+                Disabled = !point.Powered || !enoughCrystals,
+                MinWidth = 110,
+            };
+            send.AddStyleClass(Content.Client.Stylesheets.StyleNano.StyleClassButtonColorGreen);
+            var target = point.Teleporter;
+            send.OnPressed += _ =>
+            {
+                OnAcceptOffer?.Invoke(offer.Id, target);
+                ClosePicker();
+            };
+            row.AddChild(send);
+            list.AddChild(row);
+        }
 
         var cancel = new Button { Text = Loc.GetString("marketplace-delivery-cancel"), HorizontalExpand = true };
-        cancel.OnPressed += _ => CloseConfirm();
+        cancel.OnPressed += _ => ClosePicker();
         box.AddChild(cancel);
     }
 
-    private void CloseConfirm()
+    private void ClosePicker()
     {
         _pickingFor = null;
-        _confirm.Visible = false;
-        _confirm.RemoveAllChildren();
+        _picker.Visible = false;
+        _picker.RemoveAllChildren();
         _tabs.Visible = true;
     }
 
