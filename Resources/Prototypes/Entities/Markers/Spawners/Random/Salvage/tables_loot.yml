@@ -190,29 +190,7 @@
       weight: 0.25 # Frontier
     - id: ScrapGenericMachineAncient # Frontier
       weight: 0.1 # Frontier
-    # Horizon
-    # Horizon start
-    - id: ClothingBeltCursedKatanaSheathFilled
-      weight: 0.005 # Horizon - 5 in 1000
-    - !type:GroupSelector
-      children:
-      - id: BackmanShotgunWeaponBlueprint
-      - id: BackmanPistolWeaponBlueprint
-      - id: BackmanAmmoBlueprint
-      - id: WeaponProtoKineticPistol
-      - id: WeaponProtoKineticRepeater
-      - id: WeaponProtoKineticRailgun
-      - id: WeaponProtoKineticShotgun
-      - id: WeaponKineticSpear
-      - id: WeaponKineticHammer
-      - id: WeaponKineticClaws
-      - id: WeaponKineticMachete
-      - id: ClothingBackpackDuffelSyndicateFilledRailAttachments
-      - id: ClothingBackpackDuffelSyndicateFilledBarrelAttachments
-      - id: ClothingBackpackDuffelSyndicateFilledUnderAttachments
-      - id: ClothingBackpackDuffelSyndicateFilledLethalGrenades
-      - id: ClothingBackpackDuffelSyndicateFilledNonLethalGrenades
-  # Horizon end
+    # Horizon: combat loot moved to rare/legendary equipment
 
 - type: entityTable
   id: SalvageTreasureLegendary
@@ -233,10 +211,11 @@
         range: 2, 3
     - !type:NestedSelector # Frontier
       tableId: TableStashVariety # Frontier
-    # Horizon start
+    # Horizon start (rebalanced)
     - id: ClothingBeltCursedKatanaSheathFilled
-      weight: 0.01 # Horizon - 1 in 100
+      weight: 0.005
     - !type:GroupSelector
+      weight: 0.03
       children:
       - id: BackmanShotgunWeaponBlueprint
       - id: BackmanRifleWeaponBlueprint
@@ -343,25 +322,17 @@
     - id: MysterySpaceBladeBox # Frontier
     - id: CrossbowModernHand # Frontier
     - id: NFWeaponHoloflareGun # Frontier
-  # Horizon start
+  # Horizon start (rebalanced)
     - !type:GroupSelector
+      weight: 0.12
       children:
       - id: BackmanAmmoBlueprint
       - id: BackmanPistolWeaponBlueprint
-      - id: BackmanShotgunWeaponBlueprint
       - id: WeaponProtoKineticPistol
-      - id: WeaponProtoKineticRepeater
-      - id: WeaponProtoKineticRailgun
-      - id: WeaponProtoKineticShotgun
       - id: WeaponKineticSpear
       - id: WeaponKineticHammer
       - id: WeaponKineticClaws
       - id: WeaponKineticMachete
-      - id: ClothingBackpackDuffelSyndicateFilledRailAttachments
-      - id: ClothingBackpackDuffelSyndicateFilledBarrelAttachments
-      - id: ClothingBackpackDuffelSyndicateFilledUnderAttachments
-      - id: ClothingBackpackDuffelSyndicateFilledLethalGrenades
-      - id: ClothingBackpackDuffelSyndicateFilledNonLethalGrenades
   # Horizon end
 
 - type: entityTable
@@ -380,15 +351,9 @@
       - id: JetpackMiniFilled # Frontier JetpackBlackFilled<JetpackMiniFilled
       - id: PowerCellAntiqueProto # Frontier
       - id: NFShovel # Frontier
-      - id: BackmanShotgunWeaponBlueprint
-      - id: BackmanRifleWeaponBlueprint
-      - id: BackmanSmgWeaponBlueprint
-      - id: BackmanSniperWeaponBlueprint
-      - id: BackmanPistolWeaponBlueprint
-      - id: BackmanAmmoAdvBlueprint
-      - id: BackmanAmmoBlueprint
-  # Horizon start
+  # Horizon start (rebalanced)
     - !type:GroupSelector
+      weight: 0.05
       children:
       - id: BackmanShotgunWeaponBlueprint
       - id: BackmanRifleWeaponBlueprint
@@ -397,6 +362,14 @@
       - id: BackmanPistolWeaponBlueprint
       - id: BackmanAmmoAdvBlueprint
       - id: BackmanAmmoBlueprint
+      - id: WeaponProtoKineticRepeater
+      - id: WeaponProtoKineticRailgun
+      - id: WeaponProtoKineticShotgun
+      - id: ClothingBackpackDuffelSyndicateFilledRailAttachments
+      - id: ClothingBackpackDuffelSyndicateFilledBarrelAttachments
+      - id: ClothingBackpackDuffelSyndicateFilledUnderAttachments
+      - id: ClothingBackpackDuffelSyndicateFilledLethalGrenades
+      - id: ClothingBackpackDuffelSyndicateFilledNonLethalGrenades
   # Horizon end
 
 - type: entityTable
