@@ -1,0 +1,14 @@
+- type: marking
+  id: FoxTail
+  bodyPart: Tail
+  markingCategory: Tail
+  speciesRestriction: [Human]
+  sprites:
+  - sprite: _Horizon/Mobs/customization/foxtail.rsi
+    state: equipped-NECKindexbrown
+  - sprite: _Horizon/Mobs/customization/foxtail.rsi
+    state: equipped-NECKindexorange
+  - sprite: _Horizon/Mobs/customization/foxtail.rsi
+    state: equipped-NECKindexcarrot
+  - sprite: _Horizon/Mobs/customization/foxtail.rsi
+    state: equipped-NECKindexwhite
