@@ -745,7 +745,7 @@
   description: trait-parry-master-desc
   category: HorizonPositive
   group: TraitCombat
-  cost: 5
+  cost: 10
   components:
   - type: ParrySkill
     passiveChance: 0.25
