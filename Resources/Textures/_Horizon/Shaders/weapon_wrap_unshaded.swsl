@@ -1,3 +1,0 @@
-light_mode unshaded;
-
-#include "/Textures/_Horizon/Shaders/weapon_wrap.swsl"
