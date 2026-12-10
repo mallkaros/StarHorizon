@@ -738,3 +738,14 @@
       symmetry: Right
       protoId: RightArmCyberLash
       slotId: right arm
+
+- type: trait
+  id: ParryMaster
+  name: trait-parry-master-name
+  description: trait-parry-master-desc
+  category: HorizonPositive
+  group: TraitCombat
+  cost: 5
+  components:
+  - type: ParrySkill
+    passiveChance: 0.25
