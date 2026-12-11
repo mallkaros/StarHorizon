@@ -54,7 +54,6 @@
   - type: Examiner
     skipChecks: true
   - type: Ghost
-  - type: GhostHearing
   - type: ShowElectrocutionHUD
   - type: IntrinsicRadioReceiver
   - type: ActiveRadio
