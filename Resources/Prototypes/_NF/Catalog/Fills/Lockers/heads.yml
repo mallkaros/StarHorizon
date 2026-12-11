@@ -68,6 +68,7 @@
     access: [["HeadOfPersonnel"]]
   - type: StorageFill
     contents:
+    - id: AccessConfigurator
     - id: WeaponCaseHeavyCdet
     - id: NFWeaponPistolMk58
       amount: 1
