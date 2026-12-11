@@ -5,9 +5,9 @@
     - !type:RandomSpawnsLoot
       entries:
         - proto: SalvageSpawnerEquipmentValuable100
-          prob: 0.04
+          prob: 0.015
         - proto: SalvageSpawnerEquipment100
-          prob: 0.12
+          prob: 0.06
         - proto: SalvageSpawnerTreasureValuable100
           prob: 0.25
         - proto: SalvageSpawnerTreasure100
@@ -18,9 +18,9 @@
     - !type:RandomSpawnsLoot
       entries:
         - proto: SalvageSpawnerEquipmentValuable100
-          prob: 0.08
+          prob: 0.03
         - proto: SalvageSpawnerEquipment100
-          prob: 0.20
+          prob: 0.10
         - proto: SalvageSpawnerTreasureValuable100
           prob: 0.45
         - proto: SalvageSpawnerTreasure100
@@ -31,9 +31,9 @@
     - !type:RandomSpawnsLoot
       entries:
         - proto: SalvageSpawnerEquipmentValuable100
-          prob: 0.12
+          prob: 0.05
         - proto: SalvageSpawnerEquipment100
-          prob: 0.25
+          prob: 0.14
         - proto: SalvageSpawnerTreasureValuable100
           prob: 0.65
         - proto: SalvageSpawnerTreasure100

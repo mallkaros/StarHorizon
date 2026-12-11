@@ -215,13 +215,18 @@
     - id: ClothingBeltCursedKatanaSheathFilled
       weight: 0.005
     - !type:GroupSelector
-      weight: 0.03
+      weight: 0.008
       children:
       - id: BackmanShotgunWeaponBlueprint
+        weight: 0.25
       - id: BackmanRifleWeaponBlueprint
+        weight: 0.25
       - id: BackmanSmgWeaponBlueprint
+        weight: 0.25
       - id: BackmanSniperWeaponBlueprint
+        weight: 0.25
       - id: BackmanPistolWeaponBlueprint
+        weight: 0.25
       - id: BackmanAmmoAdvBlueprint
       - id: BackmanAmmoBlueprint
       - id: WeaponProtoKineticPistol
@@ -283,7 +288,9 @@
     - id: OxygenTankFilled
     - id: WelderIndustrial
     - id: BackmanAmmoBlueprint
+      weight: 0.15
     - id: WeaponGrapplingGun
+      weight: 0.3
     - !type:GroupSelector
       children:
       - id: ClothingHeadHatWelding
@@ -320,11 +327,13 @@
       - id: JetpackBlue
       - id: JetpackMini # Frontier JetpackBlack<JetpackMini
     - id: MysterySpaceBladeBox # Frontier
+      weight: 0.2
     - id: CrossbowModernHand # Frontier
+      weight: 0.2
     - id: NFWeaponHoloflareGun # Frontier
   # Horizon start (rebalanced)
     - !type:GroupSelector
-      weight: 0.12
+      weight: 0.008
       children:
       - id: BackmanAmmoBlueprint
       - id: BackmanPistolWeaponBlueprint
@@ -353,13 +362,18 @@
       - id: NFShovel # Frontier
   # Horizon start (rebalanced)
     - !type:GroupSelector
-      weight: 0.05
+      weight: 0.012
       children:
       - id: BackmanShotgunWeaponBlueprint
+        weight: 0.25
       - id: BackmanRifleWeaponBlueprint
+        weight: 0.25
       - id: BackmanSmgWeaponBlueprint
+        weight: 0.25
       - id: BackmanSniperWeaponBlueprint
+        weight: 0.25
       - id: BackmanPistolWeaponBlueprint
+        weight: 0.25
       - id: BackmanAmmoAdvBlueprint
       - id: BackmanAmmoBlueprint
       - id: WeaponProtoKineticRepeater
