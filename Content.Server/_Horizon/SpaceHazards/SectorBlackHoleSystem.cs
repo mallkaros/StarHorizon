@@ -128,6 +128,10 @@ public sealed class SectorBlackHoleSystem : EntitySystem
 
     private void TearForceAnchor(EntityUid gridUid)
     {
+        // Do not tear ForceAnchor off static stations/outposts that are not shuttles.
+        if (!HasComp<ShuttleComponent>(gridUid))
+            return;
+
         var hadLock =
             HasComp<ForceAnchorComponent>(gridUid) ||
             HasComp<ForceAnchorPostFTLComponent>(gridUid) ||
