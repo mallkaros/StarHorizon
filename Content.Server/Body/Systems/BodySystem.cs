@@ -4,7 +4,9 @@ using Content.Server.Humanoid;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Events;
 using Content.Shared.Body.Part;
+using Content.Shared._Horizon.Body;
 using Content.Shared.Body.Systems;
+using Content.Shared.Mind.Components;
 using Content.Shared.Damage.Components;
 using Content.Shared.Humanoid;
 using Content.Shared.Mind;
@@ -35,6 +37,7 @@ public sealed partial class BodySystem : SharedBodySystem
 
         SubscribeLocalEvent<BodyComponent, MoveInputEvent>(OnRelayMoveInput);
         SubscribeLocalEvent<BodyComponent, ApplyMetabolicMultiplierEvent>(OnApplyMetabolicMultiplier);
+        SubscribeLocalEvent<HumanoidAppearanceComponent, MindAddedMessage>(OnPlayerMindAdded);
     }
 
     private void OnRelayMoveInput(Entity<BodyComponent> ent, ref MoveInputEvent args)
@@ -120,7 +123,7 @@ public sealed partial class BodySystem : SharedBodySystem
             return new HashSet<EntityUid>();
         }
 
-        if (HasComp<GodmodeComponent>(bodyId))
+        if (HasComp<GodmodeComponent>(bodyId) || HasComp<PlayerCharacterBodyComponent>(bodyId))
             return new HashSet<EntityUid>();
 
         var xform = Transform(bodyId);
@@ -139,5 +142,11 @@ public sealed partial class BodySystem : SharedBodySystem
         QueueDel(bodyId);
 
         return gibs;
+    }
+
+    private void OnPlayerMindAdded(EntityUid uid, HumanoidAppearanceComponent component, MindAddedMessage args)
+    {
+        if (args.Mind.Comp.UserId != null || args.Mind.Comp.OriginalOwnerUserId != null)
+            EnsureComp<PlayerCharacterBodyComponent>(uid);
     }
 }
