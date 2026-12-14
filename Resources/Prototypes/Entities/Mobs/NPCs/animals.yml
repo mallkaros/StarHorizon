@@ -2394,7 +2394,7 @@
   - type: Puller
     needsHands: false
   - type: Body
-    prototype: Aghost
+    prototype: Primate
   - type: DoAfter
 # Horizon end
 

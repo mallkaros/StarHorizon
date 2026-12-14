@@ -89,8 +89,8 @@
       path: /Audio/Weapons/Guns64/Revolvers/revolver_unload.ogg
     whitelist:
       tags:
-        - CartridgeRevolver357Magnum
-        - SpeedLoader357Magnum
+        - CartridgeMagnum
+        - SpeedLoaderMagnum
   - type: PumpAction
     sound: /Audio/Weapons/Guns64/Revolvers/revolver_cocked.ogg
   - type: WeaponSerial

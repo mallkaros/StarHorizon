@@ -120,6 +120,8 @@
         range: 1, 2
     - !type:NestedSelector
       tableId: RandomInstrumentTable
+    - !type:NestedSelector # Horizon
+      tableId: SalvageWeaponWrapsCommon # Horizon
 
 - type: entityTable
   id: SalvageTreasureUncommon
@@ -302,6 +304,8 @@
         weight: 0.1
     - id: ClothingBeltQuiverCrossbowFilledBolt # Frontier
     - id: NFGlowshroom # Frontier
+    - !type:NestedSelector # Horizon
+      tableId: SalvageArmorPlatesUncommon # Horizon
 
 - type: entityTable
   id: SalvageEquipmentRare

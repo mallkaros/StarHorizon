@@ -20,7 +20,7 @@
   suffix: Horizon
   parent: BaseCartridgeBarrettM8270
   abstract: true
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Tag
     tags:
@@ -52,7 +52,7 @@
   name: патрон (.70 крупнокалиберный)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
@@ -73,7 +73,7 @@
   name: патрон (.70 бронебойный)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
@@ -102,7 +102,7 @@
   name: патрон (.70 высокоскорострельный)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
@@ -132,7 +132,7 @@
   name: патрон (9x18 mm)
   parent: BaseCartridge9x18mm
   abstract: true
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Tag
     tags:
@@ -164,7 +164,7 @@
   name: патрон (9x18 mm)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
@@ -185,7 +185,7 @@
   name: патрон (9x18 mm учебный)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
@@ -206,7 +206,7 @@
   name: патрон (9x18 mm резиновый)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
@@ -231,7 +231,7 @@
   name: патрон (9x18 mm высокоскорострельный)
   suffix: Horizon
   parent: BaseBullet
-  noSpawn: true
+  categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
     damage:
