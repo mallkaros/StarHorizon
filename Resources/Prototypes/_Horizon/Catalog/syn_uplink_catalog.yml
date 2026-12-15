@@ -12,17 +12,6 @@
   - UplinkWearables
 
 - type: listing
-  id: UplinkPlushieLemirdSchoolGirl
-  name: Плюшевая школьница Лемирд
-  description: При одном взгляде на неё готова задушить ляжками и убить милотой.
-  icon: { sprite: /Textures/_StarHorizon/Objects/Fun/plushielemirdschoolgirl.rsi, state: icon }
-  productEntity: PlushieLemirdSchoolGirl
-  cost:
-    Telecrystal: 5
-  categories:
-  - UplinkPointless
-
-- type: listing
   id: UplinkMysteryBoxSyndicate
   name: Загадочная коробка
   description: "Небольшая коробка. Внутри - комплект белья-хамелеон: трусы, бюстгальтер и носки из голографических волокон."

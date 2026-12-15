@@ -15851,14 +15851,6 @@ entities:
     - type: Transform
       pos: -11.917695,3.6473713
       parent: 1
-- proto: PlushieLemirdSchoolGirl
-  entities:
-  - uid: 2123
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 12.669233,23.26416
-      parent: 1
 - proto: PlushieMoffbar
   entities:
   - uid: 2124

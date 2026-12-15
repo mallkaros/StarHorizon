@@ -111378,34 +111378,6 @@ entities:
     - type: Transform
       pos: 108.360405,111.530266
       parent: 1
-- proto: PlushieLemird
-  entities:
-  - uid: 5815
-    components:
-    - type: Transform
-      pos: 138.53345,115.708405
-      parent: 1
-- proto: PlushieLemird3
-  entities:
-  - uid: 5814
-    components:
-    - type: Transform
-      pos: 147.5022,115.55205
-      parent: 1
-- proto: PlushieLemirdSchoolGirl
-  entities:
-  - uid: 5719
-    components:
-    - type: Transform
-      pos: 127.50112,115.61138
-      parent: 1
-  - uid: 8754
-    components:
-    - type: Transform
-      parent: 8753
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
 - proto: PlushieLizard
   entities:
   - uid: 3832

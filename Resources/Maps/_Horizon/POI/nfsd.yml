@@ -27765,13 +27765,6 @@ entities:
     - type: Transform
       pos: -4.5845833,18.613554
       parent: 1
-- proto: PlushieLemirdSchoolGirl
-  entities:
-  - uid: 959
-    components:
-    - type: Transform
-      pos: 0.46720934,13.617888
-      parent: 1
 - proto: PlushieLizard
   entities:
   - uid: 1607

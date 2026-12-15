@@ -14536,13 +14536,6 @@ entities:
     - type: Transform
       pos: 8.281953,21.564766
       parent: 1
-- proto: PlushieLemirdSchoolGirl
-  entities:
-  - uid: 2655
-    components:
-    - type: Transform
-      pos: -16.17931,26.749216
-      parent: 1
 - proto: PlushieMagicarp
   entities:
   - uid: 2042

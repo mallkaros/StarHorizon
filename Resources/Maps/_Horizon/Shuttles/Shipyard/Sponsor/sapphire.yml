@@ -13651,13 +13651,6 @@ entities:
     - type: Transform
       pos: 3.4648643,-14.400469
       parent: 1
-- proto: PlushieLemird3
-  entities:
-  - uid: 972
-    components:
-    - type: Transform
-      pos: -2.5513039,-14.53655
-      parent: 1
 - proto: PortableGeneratorSuperPacmanShuttle
   entities:
   - uid: 953
