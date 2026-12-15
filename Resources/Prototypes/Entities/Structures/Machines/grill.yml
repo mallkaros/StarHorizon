@@ -40,6 +40,13 @@
           High: { visible: true, state: high }
   - type: Fixtures
     fixtures:
+      itemcollide:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        layer:
+        - HighImpassable
+        hard: false
       fix1:
         shape:
           !type:PhysShapeAabb
