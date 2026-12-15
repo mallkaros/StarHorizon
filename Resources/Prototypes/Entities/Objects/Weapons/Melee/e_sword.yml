@@ -369,7 +369,7 @@
     size: Small
     sprite: Objects/Weapons/Melee/e_sword_double-inhands.rsi
   - type: Reflect
-    reflectProb: .75
+    reflectProb: 0.5
     spread: 75
   - type: Scalpel
   - type: SurgeryTool
@@ -429,7 +429,7 @@
     size: Small
     sprite: Objects/Weapons/Melee/hypereutactic_blade_inhands.rsi
   - type: Reflect
-    reflectProb: .75 #Frontier: 1 < 0.75, total reflection is too OP, already changed on upstream
+    reflectProb: 0.5 #Frontier: 1 < 0.75, total reflection is too OP, already changed on upstream
     spread: 75
 
 # Borgs
