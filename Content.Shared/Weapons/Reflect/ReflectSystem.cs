@@ -1,3 +1,5 @@
+using Content.Shared.Weapons.Melee;
+using Content.Shared.Weapons.Ranged.Components;
 using System.Diagnostics.CodeAnalysis;
 using System.Numerics;
 using Content.Shared.Administration.Logs;
@@ -182,6 +184,12 @@ public sealed partial class ReflectSystem : EntitySystem
 
     private void OnReflectEquipped(Entity<ReflectComponent> ent, ref GotEquippedEvent args)
     {
+        if (HasComp<MeleeWeaponComponent>(ent) || HasComp<GunComponent>(ent))
+        {
+            ent.Comp.InRightPlace = false;
+            Dirty(ent);
+            return;
+        }
         ent.Comp.InRightPlace = (ent.Comp.SlotFlags & args.SlotFlags) == args.SlotFlags;
         Dirty(ent);
     }
