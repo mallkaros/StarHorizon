@@ -646,6 +646,7 @@
       tableId: TableDungeonLootMedicalCircuitBoards
     - !type:NestedSelector
       tableId: TableDungeonLootMercenaryCircuitBoards
+      weight: 0.15
     - !type:NestedSelector
       tableId: TableDungeonLootScienceCircuitBoards
     - !type:NestedSelector

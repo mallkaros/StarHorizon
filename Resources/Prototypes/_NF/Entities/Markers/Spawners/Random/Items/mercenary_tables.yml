@@ -14,10 +14,10 @@
       weight: 0.3
     - !type:NestedSelector
       tableId: TableDungeonLootMercenaryCircuitBoards
-      weight: 0.1
+      weight: 0.025
     - !type:NestedSelector
       tableId: TableDungeonLootMercenaryFlatpacks
-      weight: 0.05
+      weight: 0.01
     - !type:NestedSelector
       tableId: TableDungeonLootWeaponsRanged
       weight: 0.1
@@ -459,14 +459,14 @@
   table: !type:GroupSelector
     children:
     - id: AmmoTechFab
-      weight: 0.5
+      weight: 0.15
     - id: MercenaryTechFab
-      weight: 0.3
-    - id: MercenaryTechFabHacked
       weight: 0.1
+    - id: MercenaryTechFabHacked
+      weight: 0.03
     - !type:NestedSelector
       tableId: TableDungeonLootGeneralFrameMachine
-      weight: 0.05
+      weight: 1.2
 
 # region Vendomats
 - type: entityTable

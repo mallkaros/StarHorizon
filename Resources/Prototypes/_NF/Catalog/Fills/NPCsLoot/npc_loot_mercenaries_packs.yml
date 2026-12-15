@@ -599,7 +599,7 @@
       prob: 0.1
     - id: AmmoTechFabCircuitboard
       orGroup: Items
-      prob: 0.1
+      prob: 0.02
     - id: SpawnDungeonLootNpcMercenariesBlueprints
       orGroup: Items
       prob: 0.05
