@@ -1,7 +1,14 @@
 using Content.Shared._NF.Weapons.Rarity;
 using Content.Shared.Cargo;
 using Content.Shared.Cargo.Components;
+using Content.Shared.Containers.ItemSlots;
+using Content.Shared.DoAfter;
 using Content.Shared.Examine;
+using Content.Shared.Interaction;
+using Content.Shared.Storage.EntitySystems;
+using Content.Shared.Tools;
+using Content.Shared.Tools.Components;
+using Content.Shared.Tools.Systems;
 using Content.Shared.Interaction.Components;
 using Content.Shared.NameModifier.EntitySystems;
 using Content.Shared.Popups;
@@ -12,6 +19,8 @@ using Content.Shared.Weapons.Ranged.Systems;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Network;
 using Robust.Shared.Random;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization;
 using Robust.Shared.Timing;
 
 namespace Content.Shared._Horizon.Durability;
@@ -31,6 +40,10 @@ public sealed class WeaponWearSystem : EntitySystem
     [Dependency] private readonly SharedGunSystem _gun = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly NameModifierSystem _nameModifier = default!;
+    [Dependency] private readonly SharedToolSystem _tool = default!;
+    [ValidatePrototypeId<ToolQualityPrototype>] private static readonly ProtoId<ToolQualityPrototype> ScrewingQuality = "Screwing";
+    [ValidatePrototypeId<ToolQualityPrototype>] private static readonly ProtoId<ToolQualityPrototype> CuttingQuality = "Cutting";
+    [ValidatePrototypeId<ToolQualityPrototype>] private static readonly ProtoId<ToolQualityPrototype> WeldingQuality = "Welding";
 
     private static readonly TimeSpan BlockedPopupCooldown = TimeSpan.FromSeconds(1.5);
 
@@ -47,6 +60,8 @@ public sealed class WeaponWearSystem : EntitySystem
         SubscribeLocalEvent<WeaponWearComponent, RefreshNameModifiersEvent>(OnRefreshName);
         SubscribeLocalEvent<WeaponWearComponent, PriceCalculationEvent>(OnPriceCalculation);
         SubscribeLocalEvent<WeaponWearComponent, GunRefreshModifiersEvent>(OnGunRefreshModifiers);
+        SubscribeLocalEvent<WeaponWearComponent, InteractUsingEvent>(OnInteractUsing, before: new[] { typeof(ItemSlotsSystem), typeof(SharedStorageSystem), typeof(SharedGunSystem) });
+        SubscribeLocalEvent<WeaponWearComponent, WeaponWearRepairDoAfterEvent>(OnRepairDoAfter);
     }
 
     private void OnMapInit(Entity<WeaponWearComponent> ent, ref MapInitEvent args)
@@ -325,6 +340,8 @@ public sealed class WeaponWearSystem : EntitySystem
 
     #endregion
 
+    private void OnInteractUsing(Entity<WeaponWearComponent> ent, ref InteractUsingEvent args) { if (args.Handled || !TryComp<ToolComponent>(args.Used, out var tool)) return; if (!_tool.HasQuality(args.Used, ScrewingQuality, tool) && !_tool.HasQuality(args.Used, CuttingQuality, tool) && !_tool.HasQuality(args.Used, WeldingQuality, tool)) return; args.Handled = true; if (ent.Comp.Wear <= 0f && ent.Comp.RepairStage == 0) { if (_net.IsServer) _popup.PopupEntity(Loc.GetString("weapon-wear-repair-not-needed"), ent, args.User); return; } var (q, d, f, w) = ent.Comp.RepairStage switch { 0 => (ScrewingQuality, 5f, 0f, "weapon-wear-repair-need-screwing"), 1 => (CuttingQuality, 5f, 0f, "weapon-wear-repair-need-cutting"), _ => (WeldingQuality, 6f, 3f, "weapon-wear-repair-need-welding") }; if (!_tool.HasQuality(args.Used, q)) { if (_net.IsServer) _popup.PopupEntity(Loc.GetString(w), ent, args.User, PopupType.SmallCaution); return; } _tool.UseTool(args.Used, args.User, ent.Owner, d, new[] { q.Id }, new WeaponWearRepairDoAfterEvent(ent.Comp.RepairStage), fuel: f, toolComponent: tool); }
+    private void OnRepairDoAfter(Entity<WeaponWearComponent> ent, ref WeaponWearRepairDoAfterEvent args) { if (args.Cancelled || args.Handled || args.Stage != ent.Comp.RepairStage) return; args.Handled = true; if (ent.Comp.RepairStage == 0) { ent.Comp.RepairStage = 1; Dirty(ent); if (_net.IsServer) _popup.PopupEntity(Loc.GetString("weapon-wear-repair-step-1-done"), ent, args.User); return; } if (ent.Comp.RepairStage == 1) { ent.Comp.RepairStage = 2; Dirty(ent); if (_net.IsServer) _popup.PopupEntity(Loc.GetString("weapon-wear-repair-step-2-done"), ent, args.User); return; } ent.Comp.RepairStage = 0; Repair(ent, ent.Comp.MaxDurability * 0.5f); if (_net.IsServer) _popup.PopupEntity(Loc.GetString("weapon-wear-repair-complete"), ent, args.User); }
     private void OnExamined(Entity<WeaponWearComponent> ent, ref ExaminedEvent args)
     {
         using (args.PushGroup(nameof(WeaponWearComponent), -10))
@@ -351,3 +368,4 @@ public sealed class WeaponWearSystem : EntitySystem
 /// Итоговые множители характеристик оружия. Точность — множитель разброса и отдачи (меньше — лучше).
 /// </summary>
 public readonly record struct WeaponStatModifiers(float Accuracy, float FireRate, float ProjectileSpeed);
+ [Serializable, NetSerializable] public sealed partial class WeaponWearRepairDoAfterEvent : SimpleDoAfterEvent { public byte Stage; public WeaponWearRepairDoAfterEvent(byte stage) { Stage = stage; } }
