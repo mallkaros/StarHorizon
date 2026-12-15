@@ -106,6 +106,12 @@ public sealed partial class WeaponWearComponent : Component
     /// <summary>
     /// Ограничение частоты всплывающих сообщений при попытке выстрелить. Не синхронизируется.
     /// </summary>
+    /// <summary>
+    /// Текущий этап пошагового ремонта: 0 — не начат (нужна отвёртка), 1 — нужны кусачки, 2 — нужна сварка.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public byte RepairStage;
+
     [ViewVariables]
     public TimeSpan NextBlockedPopup;
 
