@@ -5,7 +5,7 @@
   - !type:JobRequirementLoadoutEffect
     requirement:
       !type:OverallPlaytimeRequirement
-      time: 43200 # 12 hrs
+      time: 10800 # 12 hrs
 
 # Tier 2 generic playtime. 30 hours, 5 full shifts.
 - type: loadoutEffectGroup
@@ -14,7 +14,7 @@
   - !type:JobRequirementLoadoutEffect
     requirement:
       !type:OverallPlaytimeRequirement
-      time: 108000 # 30 hrs
+      time: 27000 # 30 hrs
 
 # Tier 3 generic playtime. 50 hours, 8+ full shifts. Premium toy rewards.
 - type: loadoutEffectGroup
@@ -23,7 +23,7 @@
   - !type:JobRequirementLoadoutEffect
     requirement:
       !type:OverallPlaytimeRequirement
-      time: 180000 # 50 hrs
+      time: 45000 # 50 hrs
 
 - type: loadoutEffectGroup
   id: NFIsWhitelisted
