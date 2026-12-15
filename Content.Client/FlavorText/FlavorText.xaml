@@ -6,8 +6,7 @@
         <!-- Horizon start -->
         <cc:HSeparator Margin="8 4"/>
         <TextEdit Name="OOCFlavorTextInput" Access="Public" MinSize="220 100" Margin="10" HorizontalExpand="True" VerticalExpand="True" />
-        <cc:HSeparator Margin="8 4"/>
-        <TextEdit Name="ERPFlavorTextInput" Access="Public" MinSize="220 100" Margin="10" HorizontalExpand="True" VerticalExpand="True" />
+        <TextEdit Name="ERPFlavorTextInput" Access="Public" Visible="False" />
         <cc:HSeparator Margin="8 4"/>
         <BoxContainer Orientation="Vertical">
             <OptionButton Name="ERPStatusButton" Access="Public" MinHeight="38" Margin="10 4" HorizontalExpand="True" />
