@@ -39,20 +39,12 @@
 
 - type: entity
   id: NFBasePellet
-  parent: NFBaseBullet
+  parent: BaseBullet
   abstract: true
   components:
   - type: Sprite
-    layers:
-    - state: pellet
-      color: "#ddddddFF"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#ddddddBB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
 
 #region Bullets
 - type: entity
@@ -292,34 +284,21 @@
 #region Pellets
 - type: entity
   id: NFBasePelletOverpressure
-  parent: NFBaseBulletOverpressure
+  parent: BaseBullet
   abstract: true
   components:
   - type: Sprite
-    layers:
-    - state: pellet
-      color: "#ff8d00FF"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#ff8d00BB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ff8d00FF"
-    length: 5
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
 
 - type: entity
   id: NFBasePelletIncendiary
-  parent: NFBaseBulletIncendiary
+  parent: BaseBulletIncendiary
   abstract: true
   components:
   - type: Sprite
-    layers:
-    - state: pellet
-      color: "#ff0000FF"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#ff0000BB"
-      shader: unshaded
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot-flare
   - type: PointLight
     enabled: true
     color: "#ff4300"
@@ -329,45 +308,26 @@
     fireStacks: 0.25
   - type: IgnitionSource
     ignited: true
-  - type: Tracer
-    color: "#ff0000FF"
-    length: 5
 
 - type: entity
   id: NFBasePelletUranium
-  parent: NFBaseBullet
+  parent: BaseBullet
   abstract: true
   components:
   - type: Sprite
-    layers:
-    - state: pellet
-      color: "#00ff00FF"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#9BE792BB"
-      shader: unshaded
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: depleted-uranium
   - type: PointLight
     enabled: true
     color: "#9BE792"
     radius: 1.1
     energy: 1.0
-  - type: Tracer
-    color: "#00ff00FF"
-    length: 5
 
 - type: entity
   id: NFBasePelletPractice
-  parent: NFBaseBullet
+  parent: BaseBullet
   abstract: true
   components:
   - type: Sprite
-    layers:
-    - state: pellet
-      color: "#ddddddFF"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#ddddddBB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
