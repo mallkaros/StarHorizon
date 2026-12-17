@@ -13,7 +13,7 @@ namespace Content.Server.Abilities.Oni
     {
         [Dependency] private SharedGunSystem _gunSystem = default!;
 
-        private const double GunInaccuracyFactor = 17.0; // Frontier (20x<18x -> 10% buff)
+        private const double GunInaccuracyFactorOneHanded = 1.5; private const double GunInaccuracyFactorTwoHanded = 1.15; // Frontier (20x<18x -> 10% buff)
 
         public override void Initialize()
         {
@@ -22,8 +22,9 @@ namespace Content.Server.Abilities.Oni
             SubscribeLocalEvent<OniComponent, EntRemovedFromContainerMessage>(OnEntRemoved);
             SubscribeLocalEvent<OniComponent, MeleeHitEvent>(OnOniMeleeHit);
             // Frontier: Modify gun in event
-            SubscribeLocalEvent<HeldByOniComponent, GunRefreshModifiersEvent>(OnGunRefreshModifiers,
-                after: [typeof(SharedWieldableSystem)]);
+            SubscribeLocalEvent<HeldByOniComponent, GunRefreshModifiersEvent>(OnGunRefreshModifiers, after: [typeof(SharedWieldableSystem)]);
+            SubscribeLocalEvent<HeldByOniComponent, ItemWieldedEvent>(OnItemWielded);
+            SubscribeLocalEvent<HeldByOniComponent, ItemUnwieldedEvent>(OnItemUnwielded);
             // End Frontier
             SubscribeLocalEvent<HeldByOniComponent, MeleeHitEvent>(OnHeldMeleeHit);
             SubscribeLocalEvent<HeldByOniComponent, StaminaMeleeHitEvent>(OnStamHit);
@@ -61,14 +62,16 @@ namespace Content.Server.Abilities.Oni
         }
 
         // Frontier: Modify gun in event
+        private void OnItemWielded(Entity<HeldByOniComponent> ent, ref ItemWieldedEvent args) { ent.Comp.IsWielded = true; _gunSystem.RefreshModifiers(ent.Owner); }
+        private void OnItemUnwielded(Entity<HeldByOniComponent> ent, ref ItemUnwieldedEvent args) { ent.Comp.IsWielded = false; _gunSystem.RefreshModifiers(ent.Owner); }
         private void OnGunRefreshModifiers(Entity<HeldByOniComponent> ent, ref GunRefreshModifiersEvent args)
         {
             // Frontier: Oni-friendly "guns" (crusher)
             if (!HasComp<NFOniFriendlyGunComponent>(args.Gun))
             {
-                args.MinAngle *= GunInaccuracyFactor;
-                args.AngleIncrease *= GunInaccuracyFactor;
-                args.MaxAngle *= GunInaccuracyFactor;
+                var factor = ent.Comp.IsWielded ? GunInaccuracyFactorTwoHanded : GunInaccuracyFactorOneHanded; args.MinAngle *= factor;
+                args.AngleIncrease *= factor;
+                args.MaxAngle *= (ent.Comp.IsWielded ? GunInaccuracyFactorTwoHanded : GunInaccuracyFactorOneHanded);
             }
         }
         // End Frontier
