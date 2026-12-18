@@ -1,7 +1,7 @@
 - type: entity
   categories: [ HideSpawnMenu ]
   name: Enforcer
-  parent: [BaseItem, BaseGunWieldable, BaseC2ContrabandUnredeemable]
+  parent: [BaseItem, BaseGunWieldable, BaseC2ContrabandUnredeemable, BaseAttachableHolder]
   id: WeaponShotgunEnforcerHorizon
   suffix: Sponsor
   description: Премиальный полу автоматический дробовик. Усовершенствован незаконой технологией синдиката.

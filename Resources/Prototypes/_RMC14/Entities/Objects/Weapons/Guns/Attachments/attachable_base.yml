@@ -13,6 +13,7 @@
   id: AttachableToggleableBase
   components:
   - type: AttachableToggleable
+  - type: ActionsContainer
   - type: UseDelay
     delay: 0
 

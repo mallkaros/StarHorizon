@@ -425,13 +425,21 @@ public sealed class AttachableToggleableSystem : EntitySystem
 
         var popupText = Loc.GetString(attachable.Comp.Active ? attachable.Comp.DeactivatePopupText : attachable.Comp.ActivatePopupText, ("attachable", attachable.Owner));
 
+        var delay = GetToggleDoAfter(attachable, args.Holder, args.User, ref popupText);
+        if (delay <= TimeSpan.Zero && TryComp(args.Holder, out AttachableHolderComponent? holderComp))
+        {
+            FinishToggle(attachable, (args.Holder, holderComp), args.SlotId, args.User, popupText);
+            Dirty(attachable);
+            return;
+        }
+
         _doAfterSystem.TryStartDoAfter(new DoAfterArgs(
             EntityManager,
             args.User,
-            GetToggleDoAfter(attachable, args.Holder, args.User, ref popupText),
+            delay,
             new AttachableToggleDoAfterEvent(args.SlotId, popupText),
             attachable,
-            target: attachable.Owner,
+            target: args.Holder,
             used: args.Holder)
         {
             NeedHand = attachable.Comp.DoAfterNeedHand,
