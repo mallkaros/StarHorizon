@@ -1,4 +1,4 @@
-- type: entity
+﻿- type: entity
   id: BaseCartridgeBarrettM8270
   parent: BaseItem
   abstract: true
@@ -58,9 +58,6 @@
     damage:
       types:
         Piercing: 70
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
 
 - type: entity
   id: CartridgeSniperBarrettM82AR
@@ -90,9 +87,6 @@
     - Structural
   - type: StaminaDamageOnCollide
     damage: 30
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
 
 - type: entity
   id: CartridgeSniperBarrettM82HighVelocity
@@ -118,9 +112,6 @@
     penetrationThreshold: 360
     penetrationDamageTypeRequirement:
     - Structural
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 2
 
 - type: entity
   id: BaseCartridge9x18mm

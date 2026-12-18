@@ -1,4 +1,4 @@
-
+﻿
 - type: entity
   name: AnCo Bullet
   id: StandartBallisticAnCoPistol
@@ -17,9 +17,6 @@
         Piercing: 10
   - type: PointLight
     color: "#F05A5A"
-  - type: Tracer
-    color: "#f05a5a"
-    length: 50
 
 - type: entity
   name: AnCo Bullet
@@ -37,9 +34,6 @@
       types:
         Heat: 12
         Piercing: 8
-  - type: Tracer
-    color: "#f05a5a"
-    length: 5
 
 - type: entity
   name: AnCo Bullet
@@ -57,9 +51,6 @@
       types:
         Heat: 7
         Piercing: 3
-  - type: Tracer
-    color: "#f05a5a"
-    length: 3
 
 - type: entity
   categories: [ HideSpawnMenu ]
@@ -87,9 +78,6 @@
         Piercing: 12
   - type: PointLight
     color: "#F05A5A"
-  - type: Tracer
-    color: "#f05a5a"
-    length: 3
 
 - type: entity
   name: AnCo Bullet
@@ -109,9 +97,6 @@
         Piercing: 60
         Structural: 250
     ignoreResistances: true
-  - type: Tracer
-    color: "#f05a5a"
-    length: 5
 
 - type: entity
   name: AnCo Bullet
@@ -154,9 +139,6 @@
   - type: GatheringProjectile
   - type: MiningGatheringSoft
   # - type: MiningGatheringHard
-  - type: Tracer
-    color: "#f05a5a"
-    length: 2
 
 - type: entity
   name: AnCo Bullet Disabler

@@ -1,4 +1,4 @@
-#region NFBase
+﻿#region NFBase
 - type: entity
   id: NFBaseBullet
   parent: BaseBullet
@@ -6,17 +6,11 @@
   components:
   - type: Sprite
     noRot: false
-    sprite: _NF/Objects/Weapons/Guns/Ammunition/Projectiles/bullets.rsi
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
     layers:
     - state: bullet
       color: "#ddddddFF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#ddddddBB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletTrigger
@@ -25,17 +19,11 @@
   components:
   - type: Sprite
     noRot: false
-    sprite: _NF/Objects/Weapons/Guns/Ammunition/Projectiles/bullets.rsi
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
     layers:
     - state: bullet
       color: "#ddddddFF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#ddddddBB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
 
 - type: entity
   id: NFBasePellet
@@ -57,12 +45,6 @@
     - state: bullet
       color: "#ff8d00FF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#ff8d00BB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ff8d00FF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletIncendiary
@@ -74,9 +56,6 @@
     - state: bullet
       color: "#ff0000FF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#ff0000BB"
-      shader: unshaded
   - type: PointLight
     enabled: true
     color: "#ff4300"
@@ -86,9 +65,6 @@
     fireStacks: 0.25
   - type: IgnitionSource
     ignited: true
-  - type: Tracer
-    color: "#ff0000FF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletUranium
@@ -100,17 +76,11 @@
     - state: bullet
       color: "#00ff00FF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#9BE792BB"
-      shader: unshaded
   - type: PointLight
     enabled: true
     color: "#9BE792"
     radius: 1.1
     energy: 3.0
-  - type: Tracer
-    color: "#00ff00FF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletPractice
@@ -122,12 +92,6 @@
     - state: bullet
       color: "#ddddddFF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#ddddddBB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletEmp
@@ -139,17 +103,11 @@
     - state: bullet
       color: "#00ffffFF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#00ffffBB"
-      shader: unshaded
   - type: PointLight
     enabled: true
     color: "#00ffff"
     radius: 1.1
     energy: 3.0
-  - type: Tracer
-    color: "#00ffffFF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletRubber
@@ -161,9 +119,6 @@
     - state: bullet
       color: "#00b0ffFF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#00b0ffBB"
-      shader: unshaded
   - type: Projectile
     damage:
       types:
@@ -172,9 +127,6 @@
       path: /Audio/Weapons/Guns/Hits/snap.ogg
   - type: StaminaDamageOnCollide
     damage: 15
-  - type: Tracer
-    color: "#00b0ffFF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletExplosive
@@ -185,9 +137,6 @@
     layers:
     - state: bullet
       color: "#ffff00FF"
-      shader: unshaded
-    - state: bullet-trace
-      color: "#ffff00BB"
       shader: unshaded
   - type: ExplodeOnTrigger
   - type: Explosive
@@ -201,9 +150,6 @@
     color: "#ffff00FF"
     radius: 1.1
     energy: 3.0
-  - type: Tracer
-    color: "#ffff00FF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletAP
@@ -215,17 +161,11 @@
     - state: bullet
       color: "#330000FF"
       shader: unshaded
-    - state: bullet-trace
-      color: "#666666BB"
-      shader: unshaded
   - type: Projectile
     damage:
       types:
         Piercing: 8
     ignoreResistances: true
-  - type: Tracer
-    color: "#666666FF"
-    length: 5
 
 # Laser AP variant
 - type: entity
@@ -244,9 +184,6 @@
       types:
         Heat: 10
     ignoreResistances: true
-  - type: Tracer
-    color: "#666666FF"
-    length: 5
 
 #region AntiMateriel
 - type: entity
@@ -262,9 +199,6 @@
     penetrationThreshold: 360
     penetrationDamageTypeRequirement:
     - Structural
-  - type: Tracer
-    color: "#ddddddFF"
-    length: 5
 
 - type: entity
   id: NFBaseBulletAntiMaterielRubber
@@ -277,9 +211,6 @@
         Blunt: 10
   - type: StaminaDamageOnCollide
     damage: 60
-  - type: Tracer
-    color: "#00b0ffFF"
-    length: 5
 
 #region Pellets
 - type: entity

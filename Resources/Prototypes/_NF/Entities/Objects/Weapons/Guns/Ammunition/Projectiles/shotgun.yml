@@ -1,4 +1,4 @@
-#region Pellets
+﻿#region Pellets
 - type: entity
   categories: [ HideSpawnMenu ]
   id: NFPelletShotgun
@@ -64,11 +64,8 @@
   components:
   - type: Sprite
     layers:
-    - state: pellet
+    - state: buckshot
       color: "#00aeffc8"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#aaaaaaBB"
       shader: unshaded
   - type: Projectile
     damage:
@@ -206,17 +203,11 @@
   components:
   - type: Sprite
     noRot: false
-    sprite: _NF/Objects/Weapons/Guns/Ammunition/Projectiles/bullets.rsi
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
     layers:
-    - state: pellet
+    - state: buckshot
       color: "#ff0000FF"
       shader: unshaded
-    - state: pellet-trace
-      color: "#FF8080BB"
-      shader: unshaded
-  - type: Tracer
-    color: "#ff0000FF"
-    length: 2
 
 - type: entity
   categories: [ HideSpawnMenu ]
@@ -226,11 +217,8 @@
   components:
   - type: Sprite
     layers:
-    - state: pellet
+    - state: buckshot
       color: "#00ffffFF"
-      shader: unshaded
-    - state: pellet-trace
-      color: "#00ffffBB"
       shader: unshaded
   - type: Projectile
     damage:
@@ -249,6 +237,3 @@
     solution: ammo
   - type: InjectableSolution
     solution: ammo
-  - type: Tracer
-    color: "#00ffffFF"
-    length: 2
