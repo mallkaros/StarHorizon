@@ -90,6 +90,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
 
     private readonly SharedShuttleSystem _shuttles;
     private readonly SharedTransformSystem _transform;
+    private readonly IFFDecryptionSystem _iffDecrypt;
     private readonly SectorMapIcons _sectorIcons = new(); // Horizon: planet discs
 
     /// <summary>
@@ -170,6 +171,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
         RobustXamlLoader.Load(this);
         _shuttles = EntManager.System<SharedShuttleSystem>();
         _transform = EntManager.System<SharedTransformSystem>();
+        _iffDecrypt = EntManager.System<IFFDecryptionSystem>();
         _station = EntManager.System<StationSystem>(); // Frontier
         _blips = EntManager.System<RadarBlipsSystem>();
 
@@ -677,7 +679,8 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
                 continue;
 
             var flags = iff?.Flags ?? IFFFlags.None; // Lua mod
-            var hideLabel = (flags & IFFFlags.HideLabel) != 0x0; // Lua mod
+            var hideLabel = (flags & IFFFlags.HideLabel) != 0x0;
+            var hideLabelShuttle = (flags & IFFFlags.HideLabelShuttle) != 0x0;
             var blipOnly = false; // no detection system: always allow outline
             var gridCenterMap = _transform.ToMapCoordinates(new EntityCoordinates(gUid, gridBody.LocalCenter)).Position;
             var worldDist = Vector2.Distance(gridCenterMap, mapPos.Position);
@@ -751,7 +754,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
                 );
             }
 
-            var allowBlip = !hideLabel;
+            var allowBlip = !hideLabel && (!hideLabelShuttle || labelName != null);
 
             const float FullScaleDistance = 512f;
             const float MinDistanceScale = 0.35f;

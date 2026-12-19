@@ -316,7 +316,7 @@
   - type: IFFConsole
     allowedFlags:
       - Hide
-      - HideLabel
+      - HideLabelShuttle
   - type: ActivatableUI
     key: enum.IFFConsoleUiKey.Key
   - type: UserInterface

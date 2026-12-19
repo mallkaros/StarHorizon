@@ -511,7 +511,7 @@ public sealed partial class MapScreen : BoxContainer
                 }
 
                 var flags = iffComp?.Flags ?? IFFFlags.None;
-                var hideLabelShuttle = false;
+                var hideLabelShuttle = (flags & IFFFlags.HideLabelShuttle) != 0x0;
                 var gridObj = new GridMapObject()
                 {
                     Name = _entManager.GetComponent<MetaDataComponent>(grid.Owner).EntityName + serviceFlagsText,

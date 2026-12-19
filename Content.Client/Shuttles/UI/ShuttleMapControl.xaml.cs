@@ -36,6 +36,7 @@ public sealed partial class ShuttleMapControl : BaseShuttleControl
     private readonly SharedMapSystem _mapSystem;
     private readonly ShuttleSystem _shuttles;
     private readonly SharedTransformSystem _xformSystem;
+    private readonly IFFDecryptionSystem _iffDecrypt;
     private readonly Content.Client.Parallax.ParallaxSystem _parallaxSystem;
 
     protected override bool Draggable => true;
@@ -140,6 +141,7 @@ public sealed partial class ShuttleMapControl : BaseShuttleControl
         _mapSystem = EntManager.System<SharedMapSystem>();
         _shuttles = EntManager.System<ShuttleSystem>();
         _xformSystem = EntManager.System<SharedTransformSystem>();
+        _iffDecrypt = EntManager.System<IFFDecryptionSystem>();
         _parallaxSystem = EntManager.System<Content.Client.Parallax.ParallaxSystem>();
         var cache = IoCManager.Resolve<IResourceCache>();
 
@@ -730,16 +732,7 @@ public sealed partial class ShuttleMapControl : BaseShuttleControl
             gridRelativePos = gridRelativePos with { Y = -gridRelativePos.Y };
             var gridUiPos = ScalePosition(gridRelativePos);
 
-            var flags = iffComp?.Flags ?? IFFFlags.None;
-            var hideLabel = (flags & IFFFlags.HideLabel) != 0x0;
-            if (hideLabel)
-            {
-                var mapObject = GetMapObject(gridRelativePos, Angle.Zero, scalePosition: true);
-                AddMapObject(existingEdges, existingVerts, mapObject);
-                continue;
-            }
-
-            var iffText = _shuttles.GetIFFLabel(grid, self: _shuttleEntity == grid.Owner, component: iffComp);
+            var flags = iffComp?.Flags ?? IFFFlags.None; var hideLabel = (flags & IFFFlags.HideLabel) != 0x0; var hideLabelShuttle = (flags & IFFFlags.HideLabelShuttle) != 0x0; if (!hideLabelShuttle && hideLabel) { var mapObject = GetMapObject(gridRelativePos, Angle.Zero, scalePosition: true); AddMapObject(existingEdges, existingVerts, mapObject); continue; } string? iffText; if (hideLabelShuttle && grid.Owner != _shuttleEntity) { if (_shuttleEntity == null) continue; var realName = EntManager.TryGetComponent<MetaDataComponent>(grid.Owner, out var meta) ? meta.EntityName : string.Empty; var viewerPos = _xformSystem.GetWorldPosition(_shuttleEntity.Value); var dist = Vector2.Distance(viewerPos, gridPos); var decrypt = _iffDecrypt.Get(_shuttleEntity.Value, grid.Owner, realName, dist, hideLabel: true); if (decrypt.Phase != IFFDecryptPhase.Known) continue; iffText = decrypt.Revealed; } else { iffText = _shuttles.GetIFFLabel(grid, self: _shuttleEntity == grid.Owner, component: iffComp); }
             iffText ??= Loc.GetString("shuttle-console-unknown");
 
             if (string.IsNullOrEmpty(iffText))
