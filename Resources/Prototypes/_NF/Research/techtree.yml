@@ -786,6 +786,8 @@
   - NFVim
   position: 0, 26 # Horizon
 
+  researchTargets:
+  - TechnologyDiscExoticMechs
 - type: technology
   id: NFHONKMech
   name: nf-research-technology-honk-mech
@@ -809,6 +811,8 @@
 
 # region Combat Cyborgs
 
+  researchTargets:
+  - TechnologyDiscExoticMechs
 - type: technology
   id: CombatCyborgs
   name: nf-research-technology-combat-cyborgs
@@ -842,6 +846,8 @@
   - CombatCyborgs
   position: 1, 30 # Horizon
 
+  researchTargets:
+  - TechnologyDiscCombatCyborgWeapons
 - type: technology
   id: OtherCombatModules
   name: nf-research-technology-other-combat-modules
@@ -859,6 +865,8 @@
 
 # region Entertainment & Comms
 
+  researchTargets:
+  - TechnologyDiscCombatCyborgWeapons
 - type: technology
   id: NFWirelessAudioVisualCommunication
   name: nf-research-technology-wireless-audio-visual-communication

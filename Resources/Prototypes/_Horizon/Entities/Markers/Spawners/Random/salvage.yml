@@ -19,6 +19,11 @@
     - TechnologyDiscUniversalTranslator
     - TechnologyDiscCombatCybernetics
     - TechnologyDiscCombatCyborgs
+    - TechnologyDiscGygaxTechnology
+    - TechnologyDiscExoticMechs
+    - TechnologyDiscMechWeaponsSmall
+    - TechnologyDiscMechWeaponsHeavy
+    - TechnologyDiscCombatCyborgWeapons
     - CytologyDiskHealthSpeed
     - CytologyDiskMeleeDamage
     - CytologyDiskSpeedHunger

@@ -130,3 +130,33 @@
   id: TechnologyDiscCombatCyborgs
   name: technology disc [Combat Cyborgs]
   description: A disk containing data about Combat Cyborg technology.
+
+- type: entity
+  parent: TechnologyDiscBase
+  id: TechnologyDiscGygaxTechnology
+  name: technology disc [Gygax]
+  description: A disk containing data about Gygax Mech.
+
+- type: entity
+  parent: TechnologyDiscBase
+  id: TechnologyDiscExoticMechs
+  name: technology disc [Exotic Mechs]
+  description: A disk containing data about specialized non-standard mechs.
+
+- type: entity
+  parent: TechnologyDiscBase
+  id: TechnologyDiscMechWeaponsSmall
+  name: technology disc [Light Mech Weapons]
+  description: A disk containing data about light mech armaments.
+
+- type: entity
+  parent: TechnologyDiscBase
+  id: TechnologyDiscMechWeaponsHeavy
+  name: technology disc [Heavy Mech Weapons]
+  description: A disk containing data about heavy and experimental mech armaments.
+
+- type: entity
+  parent: TechnologyDiscBase
+  id: TechnologyDiscCombatCyborgWeapons
+  name: technology disc [Combat Cyborg Weapons]
+  description: A disk containing data about combat cyborg weapon modules.

@@ -41,6 +41,11 @@
     TechnologyDiscUniversalTranslator: 0.05
     TechnologyDiscCombatCybernetics: 0.05
     TechnologyDiscCombatCyborgs: 0.05
+    TechnologyDiscGygaxTechnology: 0.05
+    TechnologyDiscExoticMechs: 0.05
+    TechnologyDiscMechWeaponsSmall: 0.05
+    TechnologyDiscMechWeaponsHeavy: 0.05
+    TechnologyDiscCombatCyborgWeapons: 0.05
     CytologyDiskHealthSpeed: 0.05
     CytologyDiskMeleeDamage: 0.05
     CytologyDiskSpeedHunger: 0.05
@@ -95,6 +100,11 @@
     TechnologyDiscUniversalTranslator: 0.1
     TechnologyDiscCombatCybernetics: 0.1
     TechnologyDiscCombatCyborgs: 0.1
+    TechnologyDiscGygaxTechnology: 0.1
+    TechnologyDiscExoticMechs: 0.1
+    TechnologyDiscMechWeaponsSmall: 0.1
+    TechnologyDiscMechWeaponsHeavy: 0.1
+    TechnologyDiscCombatCyborgWeapons: 0.1
     CytologyDiskHealthSpeed: 0.1
     CytologyDiskMeleeDamage: 0.1
     CytologyDiskSpeedHunger: 0.1

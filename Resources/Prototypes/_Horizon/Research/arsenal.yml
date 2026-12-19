@@ -85,6 +85,8 @@
   - RipleyMKIITechnology
   position: 3, 36
 
+  researchTargets:
+  - TechnologyDiscGygaxTechnology
 - type: technology
   id: MechEnergyGunSmallTechnology
   name: research-technology-mech-energy-gun-small
@@ -99,6 +101,8 @@
   - GygaxTechnology
   position: 4, 37
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsSmall
 - type: technology
   id: MechGunSmallTechnology
   name: research-technology-mech-gun-small
@@ -120,6 +124,8 @@
 
 # Tier 3
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsSmall
 - type: technology
   id: DurandTechnology
   name: research-technology-mech-durand
@@ -157,6 +163,8 @@
   - DurandTechnology
   position: 6, 38
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsHeavy
 - type: technology
   id: MechGunHeavyTechnology
   name: research-technology-mech-gun-heavy
@@ -176,6 +184,8 @@
   - DurandTechnology
   position: 6, 36
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsHeavy
 - type: technology
   id: MechCloseWeaponTechnology
   name: research-technology-mech-close
@@ -192,6 +202,8 @@
   - DurandTechnology
   position: 6, 34
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsHeavy
 - type: technology
   id: MechEnergyGunExperimentalTechnology
   name: research-technology-mech-gun-experimental
@@ -208,6 +220,8 @@
   - DurandTechnology
   position: 6, 37
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsHeavy
 - type: technology
   id: GygaxMechPaint
   name: research-technology-mech-gygax-paint

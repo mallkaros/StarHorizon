@@ -104,6 +104,8 @@
   prerequisiteLineType: Tree
   position: 5, 27
 
+  researchTargets:
+  - TechnologyDiscMechWeaponsSmall
 - type: technology
   id: MechJets
   name: research-technology-mech-jets
@@ -174,6 +176,8 @@
 #  - HarsonPeripheralsElectronics
   position: 5, 28
 
+  researchTargets:
+  - TechnologyDiscExoticMechs
 - type: technology
   id: RipleyMKIIMechPaint
   name: research-technology-mech-ripley-paint
