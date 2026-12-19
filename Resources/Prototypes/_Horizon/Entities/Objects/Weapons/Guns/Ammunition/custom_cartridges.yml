@@ -1,0 +1,395 @@
+- type: entity
+  id: PelletShotgunDozd
+  name: pellet (dozd)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 6
+  - type: TimedDespawn
+    lifetime: 0.3
+
+- type: entity
+  id: PelletShotgunDozdSpread
+  name: pellet (dozd spread)
+  parent: PelletShotgunDozd
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: ProjectileSpread
+    proto: PelletShotgunDozd
+    count: 12
+    spread: 30
+
+- type: entity
+  id: PelletShotgunOOBuckshot
+  name: pellet (OO buckshot)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
+  - type: Projectile
+    damage:
+      types:
+        Slash: 10
+        Piercing: 10
+  - type: TimedDespawn
+    lifetime: 0.3
+
+- type: entity
+  id: PelletShotgunOOBuckshotSpread
+  name: pellet (OO buckshot spread)
+  parent: PelletShotgunOOBuckshot
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: ProjectileSpread
+    proto: PelletShotgunOOBuckshot
+    count: 3
+    spread: 6
+
+- type: entity
+  id: PelletShotgunSlugRIP
+  name: pellet (RIP slug)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: slug
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 25
+        Slash: 20
+        Blunt: 20
+        Structural: 250
+
+- type: entity
+  id: PelletShotgunSlugAP
+  name: pellet (AP slug)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: slug
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 30
+        Blunt: 15
+        Structural: 250
+    ignoreResistances: true
+
+- type: entity
+  id: PelletShotgunFlechette
+  name: pellet (flechette)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 15
+    ignoreResistances: true
+  - type: TimedDespawn
+    lifetime: 0.3
+
+- type: entity
+  id: PelletShotgunFlechetteSpread
+  name: pellet (flechette spread)
+  parent: PelletShotgunFlechette
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: ProjectileSpread
+    proto: PelletShotgunFlechette
+    count: 6
+    spread: 10
+
+- type: entity
+  id: PelletShotgunFlashbang
+  name: pellet (flashbang)
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: slug
+  - type: FlashOnTrigger
+    range: 10
+  - type: SpawnOnTrigger
+    proto: GrenadeFlashEffect
+  - type: ActiveTimerTrigger
+    timeRemaining: 0.3
+  - type: DeleteOnTrigger
+  - type: StaminaDamageOnCollide
+    damage: 40
+
+- type: entity
+  id: NFShellShotgunDozd
+  name: shell (.50 dozd)
+  parent: NFBaseShellShotgun
+  components:
+  - type: CartridgeAmmo
+    proto: PelletShotgunDozdSpread
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: dozd
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFShellShotgunOOBuckshot
+  name: shell (.50 OO buckshot)
+  parent: NFBaseShellShotgun
+  components:
+  - type: CartridgeAmmo
+    proto: PelletShotgunOOBuckshotSpread
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFShellShotgunSlugRIP
+  name: shell (.50 RIP slug)
+  parent: NFBaseShellShotgun
+  components:
+  - type: CartridgeAmmo
+    proto: PelletShotgunSlugRIP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: RIP
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFShellShotgunSlugAP
+  name: shell (.50 AP slug)
+  parent: NFBaseShellShotgun
+  components:
+  - type: CartridgeAmmo
+    proto: PelletShotgunSlugAP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: slug-AP
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFShellShotgunFlechette
+  name: shell (.50 flechette)
+  parent: NFBaseShellShotgun
+  components:
+  - type: CartridgeAmmo
+    proto: PelletShotgunFlechetteSpread
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: flechette
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFShellShotgunFlashbang
+  name: shell (.50 flashbang)
+  parent: NFBaseShellShotgun
+  components:
+  - type: CartridgeAmmo
+    proto: PelletShotgunFlashbang
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: flashbang
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgePistol35HP
+  name: cartridge (.35 HP)
+  parent: NFBaseCartridgePistol35
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletPistol35HP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgePistol35RIP
+  name: cartridge (.35 RIP)
+  parent: NFBaseCartridgePistol35
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletPistol35RIP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgePistol35PlasteelAP
+  name: cartridge (.35 AP)
+  parent: NFBaseCartridgePistol35
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletPistol35PlasteelAP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgePistol45HP
+  name: cartridge (.45 HP)
+  parent: NFBaseCartridgePistol45
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletPistol45HP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgePistol45RIP
+  name: cartridge (.45 RIP)
+  parent: NFBaseCartridgePistol45
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletPistol45RIP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgePistol45PlasteelAP
+  name: cartridge (.45 AP)
+  parent: NFBaseCartridgePistol45
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletPistol45PlasteelAP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle20HP
+  name: cartridge (.20 HP)
+  parent: NFBaseCartridgeRifle20
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle20HP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle20RIP
+  name: cartridge (.20 RIP)
+  parent: NFBaseCartridgeRifle20
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle20RIP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle20PlasteelAP
+  name: cartridge (.20 AP)
+  parent: NFBaseCartridgeRifle20
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle20PlasteelAP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle30HP
+  name: cartridge (.30 HP)
+  parent: NFBaseCartridgeRifle30
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle30HP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle30RIP
+  name: cartridge (.30 RIP)
+  parent: NFBaseCartridgeRifle30
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle30RIP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle30PlasteelAP
+  name: cartridge (.30 AP)
+  parent: NFBaseCartridgeRifle30
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle30PlasteelAP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: NFCartridgeRifle30Subsonic
+  name: cartridge (.30 subsonic)
+  parent: NFBaseCartridgeRifle30
+  components:
+  - type: CartridgeAmmo
+    proto: NFBulletRifle30Subsonic
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]
+
+- type: entity
+  id: CartridgeAntiMaterielExplosive
+  name: cartridge (.60 explosive)
+  parent: CartridgeAntiMateriel
+  components:
+  - type: CartridgeAmmo
+    proto: BulletAntiMaterielExplosive
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
+    layers:
+    - state: base
+      map: [ enum.AmmoVisualLayers.Base ]

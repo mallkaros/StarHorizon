@@ -77,3 +77,14 @@
   components:
   - type: Flatpack
     entity: WeaponTurretType35
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: WeaponTurretRAC30Flatpack
+  name: упаковка автопушки RAC-30 «Драупнир»
+  description: Упаковка для сборки роторной 30-мм корабельной автопушки RAC-30 «Драупнир».
+  components:
+  - type: Flatpack
+    entity: WeaponTurretRAC30
+  - type: StaticPrice
+    price: 5000

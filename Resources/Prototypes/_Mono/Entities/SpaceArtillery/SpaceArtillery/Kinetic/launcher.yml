@@ -47,7 +47,7 @@
       path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
   - type: BatterySelfRecharger
     autoRecharge: true
-    autoRechargeRate: 1500
+    autoRechargeRate: 100
   - type: SpaceArtillery
     powerChargeRate: 100
     powerUsePassive: 100
@@ -574,3 +574,63 @@
     shipType: Ballistic
   - type: ShipGunClass
     shipClass: Medium
+
+- type: entity
+  id: WeaponTurretRAC30
+  name: RAC-30 Draupnir Autocannon
+  parent: BallisticArtillery
+  description: A heavy duty rapid-fire rotary autocannon, firing a hail of 30mm rounds.
+  components:
+  - type: StaticPrice
+    price: 1000
+  - type: Sprite
+    sprite: _Mono/Objects/ShuttleWeapons/rac-30_draupnir.rsi
+    layers:
+    - state: space_artillery
+  - type: Appearance
+  - type: FireControlRotate
+  - type: AmmoCounter
+  - type: Battery
+    maxCharge: 12000
+    startingCharge: 12000
+  - type: ExaminableBattery
+  - type: WirelessNetworkConnection
+    range: 1400
+  - type: Gun
+    fireRate: 12
+    projectileSpeed: 120
+    soundGunshot:
+      path: /Audio/_Mono/Weapons/Guns/Gunshots/slammer.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 100
+  - type: SpaceArtillery
+    powerChargeRate: 100
+    powerUsePassive: 100
+    powerUseActive: 0
+  - type: Actions
+  - type: ProjectileBatteryAmmoProvider
+    proto: 30mmBullet
+    fireCost: 100
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 9000
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+  - type: RadarBlip
+    radarColor: "#FF0000"
+    scale: 1.5
+  - type: ShipGunType
+    shipType: Ballistic
+  - type: ShipGunClass
+    shipClass: Medium
+
+# AK570 90mm

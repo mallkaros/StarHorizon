@@ -1,0 +1,215 @@
+- type: entity
+  id: NFBulletPistol35HP
+  name: bullet (.35 hollow-point)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 6
+        Piercing: 16
+  - type: StaminaDamageOnCollide
+    damage: 5
+
+- type: entity
+  id: NFBulletPistol35RIP
+  name: bullet (.35 RIP)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 5
+        Piercing: 10
+        Blunt: 10
+  - type: StaminaDamageOnCollide
+    damage: 5
+
+- type: entity
+  id: NFBulletPistol35PlasteelAP
+  name: bullet (.35 armor-piercing)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 18
+    ignoreResistances: true
+  - type: StaminaDamageOnCollide
+    damage: 5
+
+- type: entity
+  id: NFBulletPistol45HP
+  name: bullet (.45 hollow-point)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 10
+        Piercing: 22
+  - type: StaminaDamageOnCollide
+    damage: 8
+
+- type: entity
+  id: NFBulletPistol45RIP
+  name: bullet (.45 RIP)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 12
+        Piercing: 14
+        Blunt: 12
+  - type: StaminaDamageOnCollide
+    damage: 8
+
+- type: entity
+  id: NFBulletPistol45PlasteelAP
+  name: bullet (.45 armor-piercing)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 26
+    ignoreResistances: true
+  - type: StaminaDamageOnCollide
+    damage: 8
+
+- type: entity
+  id: NFBulletRifle20HP
+  name: bullet (.20 hollow-point)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 8
+        Piercing: 18
+  - type: StaminaDamageOnCollide
+    damage: 5
+
+- type: entity
+  id: NFBulletRifle20RIP
+  name: bullet (.20 RIP)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 10
+        Piercing: 12
+        Blunt: 10
+  - type: StaminaDamageOnCollide
+    damage: 5
+
+- type: entity
+  id: NFBulletRifle20PlasteelAP
+  name: bullet (.20 armor-piercing)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 22
+    ignoreResistances: true
+  - type: StaminaDamageOnCollide
+    damage: 5
+
+- type: entity
+  id: NFBulletRifle30HP
+  name: bullet (.30 hollow-point)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 10
+        Piercing: 20
+  - type: StaminaDamageOnCollide
+    damage: 6
+
+- type: entity
+  id: NFBulletRifle30RIP
+  name: bullet (.30 RIP)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Slash: 12
+        Piercing: 14
+        Blunt: 12
+  - type: StaminaDamageOnCollide
+    damage: 6
+
+- type: entity
+  id: NFBulletRifle30PlasteelAP
+  name: bullet (.30 armor-piercing)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 25
+    ignoreResistances: true
+  - type: StaminaDamageOnCollide
+    damage: 6
+
+- type: entity
+  id: NFBulletRifle30Subsonic
+  name: bullet (.30 subsonic)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 18
+        Blunt: 6
+  - type: StaminaDamageOnCollide
+    damage: 6
+
+- type: entity
+  id: BulletAntiMaterielExplosive
+  name: bullet (.60 explosive)
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 15
+        Heat: 10
+        Structural: 60
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 2
+    intensitySlope: 2
+    totalIntensity: 18
+    maxTileBreak: 0
+  - type: PointLight
+    radius: 3.5
+    color: orange
+    energy: 0.5
+  - type: Sprite
+    noRot: false
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    layers:
+    - state: bullet
+      shader: unshaded

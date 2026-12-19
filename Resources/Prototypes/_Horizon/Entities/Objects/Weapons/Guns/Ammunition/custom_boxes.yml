@@ -1,0 +1,343 @@
+- type: entity
+  id: NFAmmunitionBoxShellShotgunDozd
+  name: shell box (.50 dozd)
+  parent: NFBaseAmmunitionBoxShellShotgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunDozd
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+    - state: lethal
+
+- type: entity
+  id: NFAmmunitionBoxShellShotgunOOBuckshot
+  name: shell box (.50 OO buckshot)
+  parent: NFBaseAmmunitionBoxShellShotgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunOOBuckshot
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+    - state: magnum-buckshot
+
+- type: entity
+  id: NFAmmunitionBoxShellShotgunSlugRIP
+  name: shell box (.50 RIP slug)
+  parent: NFBaseAmmunitionBoxShellShotgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunSlugRIP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-slugRIP-1
+      map: [ enum.GunVisualLayers.Mag ]
+    - state: slugRIP
+
+- type: entity
+  id: NFAmmunitionBoxShellShotgunSlugAP
+  name: shell box (.50 AP slug)
+  parent: NFBaseAmmunitionBoxShellShotgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunSlugAP
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-slugAP-1
+      map: [ enum.GunVisualLayers.Mag ]
+    - state: slugAP
+
+- type: entity
+  id: NFAmmunitionBoxShellShotgunFlechette
+  name: shell box (.50 flechette)
+  parent: NFBaseAmmunitionBoxShellShotgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunFlechette
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-flechette-1
+      map: [ enum.GunVisualLayers.Mag ]
+    - state: flechette
+
+- type: entity
+  id: NFAmmunitionBoxShellShotgunFlashbang
+  name: shell box (.50 flashbang)
+  parent: NFBaseAmmunitionBoxShellShotgun
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunFlashbang
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-flare-1
+      map: [ enum.GunVisualLayers.Mag ]
+    - state: flare
+
+- type: entity
+  id: NFAmmunitionBoxPistol35HP
+  name: ammunition box (.35 HP)
+  parent: NFBaseAmmunitionBoxPistol35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #3b7b9c
+    - state: decal-01
+      color: #e056fd
+    - state: decal-calibre-35
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxPistol35RIP
+  name: ammunition box (.35 RIP)
+  parent: NFBaseAmmunitionBoxPistol35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #3b7b9c
+    - state: decal-01
+      color: #ff3f34
+    - state: decal-calibre-35
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxPistol35PlasteelAP
+  name: ammunition box (.35 AP)
+  parent: NFBaseAmmunitionBoxPistol35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #3b7b9c
+    - state: decal-01
+      color: #0fbcf9
+    - state: decal-calibre-35
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxPistol45HP
+  name: ammunition box (.45 HP)
+  parent: NFBaseAmmunitionBoxPistol45
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol45HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #9c3b3b
+    - state: decal-01
+      color: #e056fd
+    - state: decal-calibre-45
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxPistol45RIP
+  name: ammunition box (.45 RIP)
+  parent: NFBaseAmmunitionBoxPistol45
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol45RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #9c3b3b
+    - state: decal-01
+      color: #ff3f34
+    - state: decal-calibre-45
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxPistol45PlasteelAP
+  name: ammunition box (.45 AP)
+  parent: NFBaseAmmunitionBoxPistol45
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol45PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #9c3b3b
+    - state: decal-01
+      color: #0fbcf9
+    - state: decal-calibre-45
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle20HP
+  name: ammunition box (.20 HP)
+  parent: NFBaseAmmunitionBoxRifle20
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle20HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #4a7c59
+    - state: decal-01
+      color: #e056fd
+    - state: decal-calibre-20
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle20RIP
+  name: ammunition box (.20 RIP)
+  parent: NFBaseAmmunitionBoxRifle20
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle20RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #4a7c59
+    - state: decal-01
+      color: #ff3f34
+    - state: decal-calibre-20
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle20PlasteelAP
+  name: ammunition box (.20 AP)
+  parent: NFBaseAmmunitionBoxRifle20
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle20PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #4a7c59
+    - state: decal-01
+      color: #0fbcf9
+    - state: decal-calibre-20
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle30HP
+  name: ammunition box (.30 HP)
+  parent: NFBaseAmmunitionBoxRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #7c6a4a
+    - state: decal-01
+      color: #e056fd
+    - state: decal-calibre-30
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle30RIP
+  name: ammunition box (.30 RIP)
+  parent: NFBaseAmmunitionBoxRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #7c6a4a
+    - state: decal-01
+      color: #ff3f34
+    - state: decal-calibre-30
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle30PlasteelAP
+  name: ammunition box (.30 AP)
+  parent: NFBaseAmmunitionBoxRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #7c6a4a
+    - state: decal-01
+      color: #0fbcf9
+    - state: decal-calibre-30
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFAmmunitionBoxRifle30Subsonic
+  name: ammunition box (.30 subsonic)
+  parent: NFBaseAmmunitionBoxRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Subsonic
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+      color: #7c6a4a
+    - state: decal-01
+      color: #808e9b
+    - state: decal-calibre-30
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: MagazineBoxAntiMaterielExplosive
+  name: ammunition box (.60 explosive)
+  parent: BaseMagazineBoxAntiMateriel
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgeAntiMaterielExplosive
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]

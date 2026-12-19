@@ -1,0 +1,223 @@
+- type: entity
+  id: NFMagazinePistol35HP
+  name: magazine (.35 HP)
+  parent: NFBaseMagazinePistol35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazinePistol35RIP
+  name: magazine (.35 RIP)
+  parent: NFBaseMagazinePistol35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazinePistol35PlasteelAP
+  name: magazine (.35 AP)
+  parent: NFBaseMagazinePistol35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineSubMachineGun35HP
+  name: SMG magazine (.35 HP)
+  parent: NFBaseMagazinePistolSubMachineGun35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineSubMachineGun35RIP
+  name: SMG magazine (.35 RIP)
+  parent: NFBaseMagazinePistolSubMachineGun35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineSubMachineGun35PlasteelAP
+  name: SMG magazine (.35 AP)
+  parent: NFBaseMagazinePistolSubMachineGun35
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol35PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazinePistol45HP
+  name: magazine (.45 HP)
+  parent: NFBaseMagazinePistol45
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol45HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazinePistol45RIP
+  name: magazine (.45 RIP)
+  parent: NFBaseMagazinePistol45
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol45RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazinePistol45PlasteelAP
+  name: magazine (.45 AP)
+  parent: NFBaseMagazinePistol45
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgePistol45PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle20HP
+  name: magazine (.20 HP)
+  parent: NFBaseMagazineRifle20
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle20HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle20RIP
+  name: magazine (.20 RIP)
+  parent: NFBaseMagazineRifle20
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle20RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle20PlasteelAP
+  name: magazine (.20 AP)
+  parent: NFBaseMagazineRifle20
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle20PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle30HP
+  name: magazine (.30 HP)
+  parent: NFBaseMagazineRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30HP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle30RIP
+  name: magazine (.30 RIP)
+  parent: NFBaseMagazineRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30RIP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle30PlasteelAP
+  name: magazine (.30 AP)
+  parent: NFBaseMagazineRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30PlasteelAP
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: NFMagazineRifle30Subsonic
+  name: magazine (.30 subsonic)
+  parent: NFBaseMagazineRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Subsonic
+  - type: Sprite
+    layers:
+    - state: base
+      map: [ enum.GunVisualLayers.Base ]
+    - state: mag-1
+      map: [ enum.GunVisualLayers.Mag ]

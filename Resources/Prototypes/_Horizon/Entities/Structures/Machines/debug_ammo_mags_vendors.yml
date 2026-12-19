@@ -1,0 +1,19 @@
+- type: entity
+  categories: [ DoNotMap ]
+  parent: VendingMachineClothingPunk
+  id: HorizonVendingMachineAllAmmoBoxes
+  name: Все коробки патронов
+  suffix: DEBUG, Ammo Boxes
+  components:
+  - type: VendingMachine
+    pack: HorizonVendingInventoryAllAmmoBoxes
+
+- type: entity
+  categories: [ DoNotMap ]
+  parent: VendingMachineClothingPunk
+  id: HorizonVendingMachineAllMagazines
+  name: Все оружейные магазины
+  suffix: DEBUG, Magazines
+  components:
+  - type: VendingMachine
+    pack: HorizonVendingInventoryAllMagazines
