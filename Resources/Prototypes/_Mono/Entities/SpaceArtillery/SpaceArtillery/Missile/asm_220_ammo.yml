@@ -37,7 +37,7 @@
     soundHit:
       path: /Audio/Weapons/Guns/Hits/bullet_hit.ogg
   - type: TimedDespawn
-    lifetime: 10
+    lifetime: 20
   - type: TriggerOnCollide
     fixtureID: projectile
 
@@ -69,7 +69,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 25
+    lifetime: 50
   - type: PointLight
     radius: 5
     color: orange
@@ -161,7 +161,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 15
+    lifetime: 30
   - type: PointLight
     radius: 5
     color: orange
@@ -266,7 +266,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 15
+    lifetime: 30
   - type: PointLight
     radius: 5
     color: orange

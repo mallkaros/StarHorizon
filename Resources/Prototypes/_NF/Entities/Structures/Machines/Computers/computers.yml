@@ -8,8 +8,8 @@
   - type: Computer
     board: AdvancedRadarConsoleCircuitboard
   - type: RadarConsole
-    maxRange: 512 # Horizon: 256<512, the advanced radar should see further than the regular one
-    maxIffRange: 1024 # Horizon
+    maxRange: 1050 # Horizon
+    maxIffRange: 2100 # Horizon
   - type: Sprite
     layers:
     - map: ["computerLayerBody"]
@@ -533,7 +533,7 @@
   abstract: true
   components:
   - type: RadarConsole
-    maxRange: 256
+    maxRange: 1050
   - type: Computer
     board: Null
   - type: Sprite

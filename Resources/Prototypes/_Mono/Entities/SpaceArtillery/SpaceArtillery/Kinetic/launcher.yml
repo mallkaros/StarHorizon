@@ -34,7 +34,7 @@
   - type: AutoShootGun
   - type: GunSignalControl
   - type: WirelessNetworkConnection
-    range: 700
+    range: 1400
   - type: DeviceLinkSink
     ports:
     - Toggle
@@ -101,7 +101,7 @@
     startingCharge: 2500
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 1.5
     projectileSpeed: 161
@@ -161,7 +161,7 @@
     startingCharge: 5000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 2.5
     projectileSpeed: 120
@@ -227,7 +227,7 @@
     startingCharge: 12000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Fixtures
     fixtures:
       fix1:
@@ -304,7 +304,7 @@
     startingCharge: 12000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Fixtures
     fixtures:
       fix1:
@@ -380,7 +380,7 @@
     startingCharge: 25000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.05
     projectileSpeed: 400
@@ -452,7 +452,7 @@
     startingCharge: 40000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Fixtures
     fixtures:
       fix1:
@@ -525,7 +525,7 @@
     startingCharge: 40000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Fixtures
     fixtures:
       fix1:

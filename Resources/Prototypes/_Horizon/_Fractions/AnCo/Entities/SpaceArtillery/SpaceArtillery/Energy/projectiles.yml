@@ -22,7 +22,7 @@
     requireNoGrid: true
     shape: circle
   - type: TimedDespawn
-    lifetime: 10
+    lifetime: 20
   - type: PointLight
     color: "#F05A5A"
 
@@ -50,7 +50,7 @@
     requireNoGrid: true
     shape: circle
   - type: TimedDespawn
-    lifetime: 10
+    lifetime: 20
   - type: PointLight
     color: "#F05A5A"
   - type: EmpOnTrigger
@@ -83,7 +83,7 @@
     requireNoGrid: true
     shape: circle
   - type: TimedDespawn
-    lifetime: 20
+    lifetime: 40
   - type: PointLight
     color: "#F05A5A"
   - type: ExplodeOnTrigger
@@ -118,7 +118,7 @@
     requireNoGrid: true
     shape: circle
   - type: TimedDespawn
-    lifetime: 20
+    lifetime: 40
   - type: PointLight
     color: "#F05A5A"
   - type: EmpOnTrigger

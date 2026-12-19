@@ -36,7 +36,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 6.6
+    lifetime: 13.2
   - type: PointLight
     color: "#2bff00"
   - type: ExplodeOnTrigger
@@ -76,7 +76,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 4.2
+    lifetime: 8.4
   - type: PointLight
     radarColor: "#FF0040"
   - type: ExplodeOnTrigger
@@ -116,7 +116,7 @@
     requireNoGrid: true
     shape: arrow
   - type: TimedDespawn
-    lifetime: 24
+    lifetime: 48
   - type: PointLight
     color: "#ff3333"
   - type: ExplodeOnTrigger
@@ -154,7 +154,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 3
+    lifetime: 6
   - type: PointLight
     color: "#930396"
   - type: GatheringProjectile
@@ -187,7 +187,7 @@
     requireNoGrid: true
     shape: circle
   - type: TimedDespawn
-    lifetime: 6.6
+    lifetime: 13.2
   - type: PointLight
     color: "#2600ff"
   - type: EmpOnTrigger
@@ -222,7 +222,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 6
+    lifetime: 12
   - type: PointLight
     color: "#6BC1FF"
   - type: ExplodeOnTrigger

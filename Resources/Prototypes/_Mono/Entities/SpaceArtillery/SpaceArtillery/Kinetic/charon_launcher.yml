@@ -26,7 +26,7 @@
     startingCharge: 40000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.05
     projectileSpeed: 900
@@ -93,7 +93,7 @@
   - type: Appearance
   - type: AmmoCounter
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.05
     projectileSpeed: 1250

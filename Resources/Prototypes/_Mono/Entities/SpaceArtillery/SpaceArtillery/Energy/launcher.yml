@@ -31,7 +31,7 @@
     startingCharge: 40000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.5
     projectileSpeed: 90
@@ -98,7 +98,7 @@
     startingCharge: 15500
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 16
     projectileSpeed: 145
@@ -167,7 +167,7 @@
     startingCharge: 40800
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Fixtures
     fixtures:
       fix1:
@@ -242,7 +242,7 @@
     startingCharge: 40000
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: FireControlRotate
   - type: Gun
     fireRate: 4.0
@@ -309,7 +309,7 @@
   - type: ExaminableBattery
   - type: FireControlRotate
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.2
     projectileSpeed: 90
@@ -371,7 +371,7 @@
     startingCharge: 40800
   - type: ExaminableBattery
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Fixtures
     fixtures:
       fix1:

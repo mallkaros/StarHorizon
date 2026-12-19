@@ -20,7 +20,7 @@
   - type: ExaminableBattery
   - type: FireControlRotate
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.3
     projectileSpeed: 90
@@ -80,7 +80,7 @@
   - type: ExaminableBattery
   - type: FireControlRotate
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 7
     projectileSpeed: 90
@@ -140,7 +140,7 @@
   - type: ExaminableBattery
   - type: FireControlRotate
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.2
     projectileSpeed: 90
@@ -200,7 +200,7 @@
   - type: ExaminableBattery
   - type: FireControlRotate
   - type: WirelessNetworkConnection
-    range: 500
+    range: 1000
   - type: Gun
     fireRate: 0.1
     projectileSpeed: 90

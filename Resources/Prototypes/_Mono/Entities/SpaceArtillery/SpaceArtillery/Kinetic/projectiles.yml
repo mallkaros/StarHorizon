@@ -36,7 +36,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 2.2
+    lifetime: 4.4
   - type: PointLight
     color: "#19AFFF"
   - type: ExplodeOnTrigger
@@ -66,7 +66,7 @@
     ignoreWeaponGrid: true
   - type: ShipWeaponProjectile
   - type: TimedDespawn
-    lifetime: 2
+    lifetime: 4
   - type: PointLight
     radius: 3.5
     energy: 0.5
@@ -118,7 +118,7 @@
     scale: 2
     requireNoGrid: true
   - type: TimedDespawn
-    lifetime: 7
+    lifetime: 14
   - type: PointLight
     color: "#FCBA03"
   - type: ExplodeOnTrigger
@@ -139,7 +139,7 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: TimedDespawn
-    lifetime: 4.2
+    lifetime: 8.4
   - type: PointLight
     radius: 3.5
     energy: 0.5
@@ -217,7 +217,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 5.15
+    lifetime: 10.3
   - type: PointLight
     color: "#FCBA03"
   - type: ExplodeOnTrigger
@@ -257,7 +257,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 5.5
+    lifetime: 11
   - type: PointLight
     color: "#fc5a03"
   - type: ExplodeOnTrigger
@@ -297,7 +297,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 5.15
+    lifetime: 10.3
   - type: PointLight
     color: "#fc8c03"
   - type: ExplodeOnTrigger
@@ -338,7 +338,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 10
+    lifetime: 20
   - type: PointLight
     color: "#FCBA03"
   - type: ExplodeOnTrigger

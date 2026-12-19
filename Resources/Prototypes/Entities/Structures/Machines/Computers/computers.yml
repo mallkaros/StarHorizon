@@ -131,8 +131,9 @@
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
   - type: RadarConsole
+    maxRange: 1050
   - type: WorldLoader
-    radius: 256
+    radius: 1050
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -231,9 +232,9 @@
     tags:
       - Syndicate
   - type: RadarConsole
-    maxRange: 256
+    maxRange: 1050
   - type: WorldLoader
-    radius: 256
+    radius: 1050
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -264,7 +265,7 @@
     components:
       - type: CargoShuttle
   - type: RadarConsole
-    maxRange: 256
+    maxRange: 1050
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -880,8 +881,8 @@
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
       state: generic_panel_open
   - type: RadarConsole
-    maxRange: 256 # Frontier
-    maxIffRange: 512 # Frontier
+    maxRange: 1050 # Frontier
+    maxIffRange: 1050 # Frontier
   - type: ActivatableUI
     key: enum.RadarConsoleUiKey.Key
   - type: UserInterface

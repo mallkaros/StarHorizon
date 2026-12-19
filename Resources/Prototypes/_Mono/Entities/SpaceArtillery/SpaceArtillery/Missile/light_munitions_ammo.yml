@@ -33,7 +33,7 @@
     requireNoGrid: true
     shape: square
   - type: TimedDespawn
-    lifetime: 30
+    lifetime: 60
   - type: ExplodeOnTrigger
   - type: Explosive
     explosionType: HardBombShipGun
@@ -127,7 +127,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 10
+    lifetime: 20
   - type: PointLight
     radius: 5
     color: orange
@@ -231,7 +231,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 0.8
+    lifetime: 1.6
   - type: PointLight
     radius: 5
     color: green

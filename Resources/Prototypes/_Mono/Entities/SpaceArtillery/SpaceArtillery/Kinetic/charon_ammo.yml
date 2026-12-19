@@ -29,7 +29,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 1.7
+    lifetime: 3.4
   - type: PointLight
     color: "#19AFFF"
   - type: ExplodeOnTrigger
@@ -90,7 +90,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 3
+    lifetime: 6
   - type: PointLight
     color: "#19AFFF"
   - type: ExplodeOnTrigger

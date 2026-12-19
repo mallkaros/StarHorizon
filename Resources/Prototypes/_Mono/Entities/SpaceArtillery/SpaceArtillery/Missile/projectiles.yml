@@ -34,7 +34,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 3.5
+    lifetime: 7
   - type: PointLight
     radius: 3.5
     color: orange
@@ -83,7 +83,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 4.5
+    lifetime: 9
   - type: PointLight
     radius: 3.5
     color: orange
@@ -132,7 +132,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 15
+    lifetime: 30
   - type: PointLight
     radius: 5
     color: orange
@@ -181,7 +181,7 @@
     requireNoGrid: true
     shape: triangle
   - type: TimedDespawn
-    lifetime: 6.5
+    lifetime: 13
   - type: PointLight
     radius: 3.5
     color: orange

@@ -237,9 +237,10 @@
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
   - type: RadarConsole
-    radius: 256
+    maxRange: 1050
+    maxIffRange: 1050
   - type: WorldLoader
-    radius: 256
+    radius: 1050
   - type: Computer
     board: GunneryControlComputerCircuitboard
   - type: PointLight
