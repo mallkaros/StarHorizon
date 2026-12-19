@@ -31,7 +31,7 @@ namespace Content.Client.Shuttles.UI;
 public partial class ShuttleNavControl : BaseShuttleControl // Mono
 {
     // Horizon
-    [Dependency] private readonly IMapManager _mapManager = default!;
+    private readonly SharedMapSystem _maps;
     [Dependency] private readonly IUserInterfaceManager _uiManager = default!;
     protected override bool AllowResize => true; // Lua
     protected override bool ScaleWithControlSize => true; // Lua
@@ -169,6 +169,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
     public ShuttleNavControl(float minRange, float maxRange, float range) : base(minRange, maxRange, range) // Mono
     {
         RobustXamlLoader.Load(this);
+        _maps = EntManager.System<SharedMapSystem>();
         _shuttles = EntManager.System<SharedShuttleSystem>();
         _transform = EntManager.System<SharedTransformSystem>();
         _iffDecrypt = EntManager.System<IFFDecryptionSystem>();
@@ -595,7 +596,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
         var viewAABB = viewBounds.CalcBoundingBox();
 
         _grids.Clear();
-        _mapManager.FindGridsIntersecting(xform.MapID, new Box2(mapPos.Position - MaxRadarRangeVector, mapPos.Position + MaxRadarRangeVector), ref _grids, approx: true, includeMap: false);
+        _maps.FindGridsIntersecting(xform.MapID, new Box2(mapPos.Position - MaxRadarRangeVector, mapPos.Position + MaxRadarRangeVector), ref _grids, approx: true, includeMap: false);
 
         // Horizon: landing pads. Grids are drawn in a fixed order, so a shuttle sitting on another grid's
         // landing pad is drawn on top of that grid, and our own grid takes its place in that order
