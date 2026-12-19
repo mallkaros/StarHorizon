@@ -3,13 +3,8 @@
   table: !type:AllSelector # we need to pass a list of rules, since rules have further restrictions to consider via StationEventComp
     children:
     - id: NFIonStorm
-    - id: NFPowerGridCheck
     - id: NFRandomSentience
     - id: NFSolarFlare
-    - id: NFVentClog
-    - id: NFBluespaceCargoCrate
-    - id: NFBluespaceMcCargoCrate
-    - id: NFBluespaceSyndicateCrate
     - id: NFBluespaceBrokenMcDelivery
     - id: NFSmugglingFax
 
@@ -53,8 +48,8 @@
     maxDuration: 240
   - type: SolarFlareRule
     allChannels: true
-    lightBreakChancePerSecond: 0.0003
-    doorToggleChancePerSecond: 0.001
+    lightBreakChancePerSecond: 0
+    doorToggleChancePerSecond: 0
 
 - type: entity
   id: NFVentClog

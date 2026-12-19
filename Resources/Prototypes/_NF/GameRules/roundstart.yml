@@ -180,8 +180,6 @@
     children:
       - !type:NestedSelector
         tableId: NFBasicCalmEventsTable
-      - !type:NestedSelector
-        tableId: NFCalmPestEventsTable
 
 - type: entity
   id: NFBasicStationEventScheduler
