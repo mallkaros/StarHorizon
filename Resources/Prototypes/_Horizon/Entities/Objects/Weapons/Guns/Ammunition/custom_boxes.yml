@@ -6,13 +6,12 @@
   - type: BallisticAmmoProvider
     proto: NFShellShotgunDozd
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: decal-shell-buckshot
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
-    - state: lethal
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxShellShotgunOOBuckshot
@@ -22,13 +21,12 @@
   - type: BallisticAmmoProvider
     proto: NFShellShotgunOOBuckshot
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: decal-shell-buckshot
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
-    - state: magnum-buckshot
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxShellShotgunSlugRIP
@@ -38,13 +36,12 @@
   - type: BallisticAmmoProvider
     proto: NFShellShotgunSlugRIP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-    - state: mag-slugRIP-1
-      map: [ enum.GunVisualLayers.Mag ]
-    - state: slugRIP
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: decal-shell-buckshot
+    - state: mag-1
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxShellShotgunSlugAP
@@ -54,13 +51,12 @@
   - type: BallisticAmmoProvider
     proto: NFShellShotgunSlugAP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-    - state: mag-slugAP-1
-      map: [ enum.GunVisualLayers.Mag ]
-    - state: slugAP
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: decal-shell-buckshot
+    - state: mag-1
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxShellShotgunFlechette
@@ -70,13 +66,12 @@
   - type: BallisticAmmoProvider
     proto: NFShellShotgunFlechette
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-    - state: mag-flechette-1
-      map: [ enum.GunVisualLayers.Mag ]
-    - state: flechette
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: decal-shell-buckshot
+    - state: mag-1
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxShellShotgunFlashbang
@@ -86,13 +81,12 @@
   - type: BallisticAmmoProvider
     proto: NFShellShotgunFlashbang
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-    - state: mag-flare-1
-      map: [ enum.GunVisualLayers.Mag ]
-    - state: flare
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: decal-shell-buckshot
+    - state: mag-1
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxPistol35HP
@@ -104,13 +98,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #3b7b9c
-    - state: decal-01
-      color: #e056fd
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-35
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxPistol35RIP
@@ -122,13 +113,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #3b7b9c
-    - state: decal-01
-      color: #ff3f34
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-35
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxPistol35PlasteelAP
@@ -140,13 +128,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #3b7b9c
-    - state: decal-01
-      color: #0fbcf9
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-35
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxPistol45HP
@@ -158,13 +143,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #9c3b3b
-    - state: decal-01
-      color: #e056fd
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-45
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxPistol45RIP
@@ -176,13 +158,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #9c3b3b
-    - state: decal-01
-      color: #ff3f34
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-45
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxPistol45PlasteelAP
@@ -194,13 +173,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #9c3b3b
-    - state: decal-01
-      color: #0fbcf9
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-45
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle20HP
@@ -212,13 +188,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #4a7c59
-    - state: decal-01
-      color: #e056fd
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-20
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle20RIP
@@ -230,13 +203,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #4a7c59
-    - state: decal-01
-      color: #ff3f34
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-20
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle20PlasteelAP
@@ -248,13 +218,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #4a7c59
-    - state: decal-01
-      color: #0fbcf9
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-20
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle30HP
@@ -266,13 +233,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #7c6a4a
-    - state: decal-01
-      color: #e056fd
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-30
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle30RIP
@@ -284,13 +248,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #7c6a4a
-    - state: decal-01
-      color: #ff3f34
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-30
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle30PlasteelAP
@@ -302,13 +263,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #7c6a4a
-    - state: decal-01
-      color: #0fbcf9
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-30
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: NFAmmunitionBoxRifle30Subsonic
@@ -320,13 +278,10 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
-      color: #7c6a4a
-    - state: decal-01
-      color: #808e9b
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: decal-calibre-30
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]
 
 - type: entity
   id: MagazineBoxAntiMaterielExplosive
@@ -338,6 +293,6 @@
   - type: Sprite
     layers:
     - state: base
-      map: [ enum.GunVisualLayers.Base ]
+      map: [ "enum.GunVisualLayers.Base" ]
     - state: mag-1
-      map: [ enum.GunVisualLayers.Mag ]
+      map: [ "enum.GunVisualLayers.Mag" ]

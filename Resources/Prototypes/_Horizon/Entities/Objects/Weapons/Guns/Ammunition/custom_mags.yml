@@ -221,3 +221,8 @@
       map: [ enum.GunVisualLayers.Base ]
     - state: mag-1
       map: [ enum.GunVisualLayers.Mag ]
+
+- type: entity
+  id: MagazineRifle
+  parent: NFMagazineRifle20
+  categories: [ HideSpawnMenu ]

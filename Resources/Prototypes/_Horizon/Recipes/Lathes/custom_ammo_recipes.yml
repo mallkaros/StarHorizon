@@ -1,0 +1,170 @@
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxShellShotgunDozd
+  result: NFAmmunitionBoxShellShotgunDozd
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxShellShotgunOOBuckshot
+  result: NFAmmunitionBoxShellShotgunOOBuckshot
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxShellShotgunSlugRIP
+  result: NFAmmunitionBoxShellShotgunSlugRIP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxShellShotgunSlugAP
+  result: NFAmmunitionBoxShellShotgunSlugAP
+  materials:
+    Steel: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxShellShotgunFlechette
+  result: NFAmmunitionBoxShellShotgunFlechette
+  materials:
+    Steel: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxShellShotgunFlashbang
+  result: NFAmmunitionBoxShellShotgunFlashbang
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxPistol35HP
+  result: NFAmmunitionBoxPistol35HP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxPistol35RIP
+  result: NFAmmunitionBoxPistol35RIP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxPistol35PlasteelAP
+  result: NFAmmunitionBoxPistol35PlasteelAP
+  materials:
+    Steel: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxPistol45HP
+  result: NFAmmunitionBoxPistol45HP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxPistol45RIP
+  result: NFAmmunitionBoxPistol45RIP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxPistol45PlasteelAP
+  result: NFAmmunitionBoxPistol45PlasteelAP
+  materials:
+    Steel: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle20HP
+  result: NFAmmunitionBoxRifle20HP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle20RIP
+  result: NFAmmunitionBoxRifle20RIP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle20PlasteelAP
+  result: NFAmmunitionBoxRifle20PlasteelAP
+  materials:
+    Steel: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle30HP
+  result: NFAmmunitionBoxRifle30HP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle30RIP
+  result: NFAmmunitionBoxRifle30RIP
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle30PlasteelAP
+  result: NFAmmunitionBoxRifle30PlasteelAP
+  materials:
+    Steel: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: NFAmmunitionBoxRifle30Subsonic
+  result: NFAmmunitionBoxRifle30Subsonic
+  materials:
+    Plastic: 1000
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: MagazineBoxAntiMaterielExplosive
+  result: MagazineBoxAntiMaterielExplosive
+  materials:
+    Steel: 1200
+    Plasma: 400
+
+- type: latheRecipePack
+  id: HorizonCustomAmmoStatic
+  recipes:
+  - NFAmmunitionBoxShellShotgunDozd
+  - NFAmmunitionBoxShellShotgunOOBuckshot
+  - NFAmmunitionBoxShellShotgunSlugRIP
+  - NFAmmunitionBoxShellShotgunSlugAP
+  - NFAmmunitionBoxShellShotgunFlechette
+  - NFAmmunitionBoxShellShotgunFlashbang
+  - NFAmmunitionBoxPistol35HP
+  - NFAmmunitionBoxPistol35RIP
+  - NFAmmunitionBoxPistol35PlasteelAP
+  - NFAmmunitionBoxPistol45HP
+  - NFAmmunitionBoxPistol45RIP
+  - NFAmmunitionBoxPistol45PlasteelAP
+  - NFAmmunitionBoxRifle20HP
+  - NFAmmunitionBoxRifle20RIP
+  - NFAmmunitionBoxRifle20PlasteelAP
+  - NFAmmunitionBoxRifle30HP
+  - NFAmmunitionBoxRifle30RIP
+  - NFAmmunitionBoxRifle30PlasteelAP
+  - NFAmmunitionBoxRifle30Subsonic
+  - MagazineBoxAntiMaterielExplosive

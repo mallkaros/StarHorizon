@@ -322,3 +322,71 @@
   technologyPrerequisites:
   - NFBulkAmmo
   position: 4, 67 # Horizon
+
+- type: technology
+  id: HollowPointAmmunitionTechnology
+  name: research-technology-hollow-point-ammunition
+  entityIcon: NFAmmunitionBoxRifle20HP
+  discipline: NFArsenalNfsd
+  tier: 3
+  cost: 10000
+  recipeUnlocks:
+  - NFAmmunitionBoxRifle20HP
+  - NFAmmunitionBoxRifle30HP
+  - NFAmmunitionBoxPistol35HP
+  - NFAmmunitionBoxPistol45HP
+  technologyPrerequisites:
+  - MilitaryAmmonation
+  position: 5, 69
+
+- type: technology
+  id: RIPAmmunitionTechnology
+  name: research-technology-rip-ammunition
+  entityIcon: NFAmmunitionBoxRifle20RIP
+  discipline: NFArsenalNfsd
+  tier: 3
+  cost: 10000
+  recipeUnlocks:
+  - NFAmmunitionBoxRifle20RIP
+  - NFAmmunitionBoxRifle30RIP
+  - NFAmmunitionBoxPistol35RIP
+  - NFAmmunitionBoxPistol45RIP
+  - NFAmmunitionBoxShellShotgunSlugRIP
+  - MagazineBoxAntiMaterielExplosive
+  technologyPrerequisites:
+  - MilitaryAmmonation
+  position: 5, 70
+
+- type: technology
+  id: PlasteelAPAmmunitionTechnology
+  name: research-technology-plasteel-ap-ammunition
+  entityIcon: NFAmmunitionBoxRifle20PlasteelAP
+  discipline: NFArsenalNfsd
+  tier: 3
+  cost: 10000
+  recipeUnlocks:
+  - NFAmmunitionBoxRifle20PlasteelAP
+  - NFAmmunitionBoxRifle30PlasteelAP
+  - NFAmmunitionBoxPistol35PlasteelAP
+  - NFAmmunitionBoxPistol45PlasteelAP
+  - NFAmmunitionBoxShellShotgunSlugAP
+  - NFAmmunitionBoxShellShotgunFlechette
+  technologyPrerequisites:
+  - MilitaryAmmonation
+  position: 5, 71
+
+- type: technology
+  id: SpecialTacticalAmmunitionTechnology
+  name: research-technology-special-tactical-ammunition
+  entityIcon: NFAmmunitionBoxShellShotgunDozd
+  discipline: NFArsenalNfsd
+  tier: 3
+  cost: 10000
+  recipeUnlocks:
+  - NFAmmunitionBoxRifle30Subsonic
+  - NFAmmunitionBoxShellShotgunDozd
+  - NFAmmunitionBoxShellShotgunOOBuckshot
+  - NFAmmunitionBoxShellShotgunFlashbang
+  technologyPrerequisites:
+  - MilitaryAmmonation
+  position: 5, 72

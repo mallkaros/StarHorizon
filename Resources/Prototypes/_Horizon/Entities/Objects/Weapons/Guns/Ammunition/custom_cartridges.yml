@@ -142,9 +142,8 @@
   - type: CartridgeAmmo
     proto: PelletShotgunDozdSpread
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
-    - state: dozd
+    - state: overpressure
       map: [ enum.AmmoVisualLayers.Base ]
 
 - type: entity
@@ -155,7 +154,6 @@
   - type: CartridgeAmmo
     proto: PelletShotgunOOBuckshotSpread
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -168,9 +166,8 @@
   - type: CartridgeAmmo
     proto: PelletShotgunSlugRIP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
-    - state: RIP
+    - state: slug
       map: [ enum.AmmoVisualLayers.Base ]
 
 - type: entity
@@ -181,9 +178,8 @@
   - type: CartridgeAmmo
     proto: PelletShotgunSlugAP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
-    - state: slug-AP
+    - state: depleted-uranium
       map: [ enum.AmmoVisualLayers.Base ]
 
 - type: entity
@@ -194,9 +190,8 @@
   - type: CartridgeAmmo
     proto: PelletShotgunFlechetteSpread
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
-    - state: flechette
+    - state: improvised
       map: [ enum.AmmoVisualLayers.Base ]
 
 - type: entity
@@ -207,9 +202,8 @@
   - type: CartridgeAmmo
     proto: PelletShotgunFlashbang
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
-    - state: flashbang
+    - state: flare
       map: [ enum.AmmoVisualLayers.Base ]
 
 - type: entity
@@ -220,7 +214,6 @@
   - type: CartridgeAmmo
     proto: NFBulletPistol35HP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -233,7 +226,6 @@
   - type: CartridgeAmmo
     proto: NFBulletPistol35RIP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -246,7 +238,6 @@
   - type: CartridgeAmmo
     proto: NFBulletPistol35PlasteelAP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -259,7 +250,6 @@
   - type: CartridgeAmmo
     proto: NFBulletPistol45HP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -272,7 +262,6 @@
   - type: CartridgeAmmo
     proto: NFBulletPistol45RIP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -285,7 +274,6 @@
   - type: CartridgeAmmo
     proto: NFBulletPistol45PlasteelAP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -298,7 +286,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle20HP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -311,7 +298,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle20RIP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -324,7 +310,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle20PlasteelAP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -337,7 +322,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle30HP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -350,7 +334,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle30RIP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -363,7 +346,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle30PlasteelAP
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -376,7 +358,6 @@
   - type: CartridgeAmmo
     proto: NFBulletRifle30Subsonic
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]
@@ -389,7 +370,6 @@
   - type: CartridgeAmmo
     proto: BulletAntiMaterielExplosive
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Casings/4_gauge_shell.rsi
     layers:
     - state: base
       map: [ enum.AmmoVisualLayers.Base ]

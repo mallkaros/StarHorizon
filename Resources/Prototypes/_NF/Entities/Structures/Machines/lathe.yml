@@ -303,6 +303,7 @@
     - NfsdWeaponsStatic
     - NfsdPracticeStatic
     - NfsdAmmoStatic
+    - HorizonCustomAmmoStatic
     - NFMercenaryMagazineStatic
     - NFMercenaryStorageStatic
     - NfsdToolsStatic
