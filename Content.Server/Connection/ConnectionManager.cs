@@ -402,7 +402,7 @@ namespace Content.Server.Connection
                     if (!json.Contains("\"allowed\": true") && !json.Contains("\"allowed\":true"))
                     {
                         var loginUrl = _cfg.GetCVar(Content.Shared._Horizon.CCVar.HorizonCCVars.DiscordRoleAuthLoginUrl) + userId;
-                        var msg = (json.Contains("\"linked\": true") || json.Contains("\"linked\":true")) ? "У вас нет необходимой роли в Discord! Примите правила в Discord (https://discord.gg) и нажмите Подключиться снова." : $"Для входа необходимо привязать Discord и получить роль! Откройте в браузере: {loginUrl}";
+                        var msg = (json.Contains("\"linked\": true") || json.Contains("\"linked\":true")) ? "У вас нет необходимой роли в Discord! Примите правила в Discord (https://discord.gg/U5HmCE7Sd) и нажмите Подключиться снова." : $"Для входа необходимо привязать Discord и получить роль! Откройте в браузере: {loginUrl}";
                         return (ConnectionDenyReason.Whitelist, msg, null);
                     }
                 }
