@@ -9,6 +9,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/acp14/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/acp14/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleIncrease: 8
     angleDecay: 10
@@ -61,6 +63,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/vp78/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/vp78/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleIncrease: 2
     angleDecay: 10
@@ -115,6 +119,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/deagle/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/deagle/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 3
     angleDecay: 15
@@ -170,6 +176,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/glock22/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/glock22/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleDecay: 7
     angleIncrease: 2
@@ -219,6 +227,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/hi_power_br/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/hi_power_br/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleDecay: 15
     angleIncrease: 5
@@ -270,6 +280,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/service_pistol23/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/service_pistol23/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleDecay: 15
     angleIncrease: 5
@@ -327,6 +339,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/m1911/big.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Pistols/m1911/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleDecay: 15
     angleIncrease: 5

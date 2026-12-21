@@ -8,6 +8,8 @@
     sprite: Objects/Weapons/Guns/Battery/energy_shotgun.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/energy_shotgun.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Gun
     fireRate: 2
     soundGunshot:

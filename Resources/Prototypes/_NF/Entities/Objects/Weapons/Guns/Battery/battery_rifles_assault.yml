@@ -11,6 +11,8 @@
     sprite: Objects/Weapons/Guns/Battery/pulse_carbine.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/pulse_carbine.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Battery # 40 shots
     maxCharge: 3200
     startingCharge: 3200
@@ -39,6 +41,9 @@
     sprite: _NF/Objects/Weapons/Guns/Battery/laser-repeater.rsi
   - type: Item
     sprite: _NF/Objects/Weapons/Guns/Battery/laser-repeater.rsi
+  - type: WeaponSerial
+    serialType: Energy
+    hasSerial: false
   - type: Gun
     minAngle: 2.2
     maxAngle: 13
@@ -66,6 +71,8 @@
   description: |-
     A turbo laser ripped from the guardian unit. Appears to be a rather old model. Doesn't seem to be working properly. Supposedly highly illegal.
   components:
+  - type: WeaponSerial
+    serialType: Energy
   - type: Gun
     soundGunshot:
       path: /Audio/_DV/Weapons/Guns/Gunshots/laser.ogg

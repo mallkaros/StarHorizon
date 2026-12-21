@@ -9,6 +9,9 @@
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/mk58.ogg
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Sprite
     sprite: Objects/Weapons/Guns/Pistols/viper.rsi
   - type: Clothing
@@ -52,6 +55,9 @@
     sprite: Objects/Weapons/Guns/Pistols/viper.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Pistols/viper.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   # Horizon Attachments end
   - type: AttachableHolder
     slots:
@@ -82,6 +88,8 @@
     sprite: _DV/Objects/Weapons/Guns/Pistols/pollock.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Pistols/pollock.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   # Horizon Attachmens start
   - type: AttachableHolder
     slots:

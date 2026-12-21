@@ -16,6 +16,9 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/akms/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/akms/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 0.05 #3 моа (1 моа это 1\60 градуса)
     maxAngle: 11
@@ -76,6 +79,9 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/aksu.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/aksu.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 0.08
     maxAngle: 10
@@ -136,6 +142,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/ar18/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/ar18/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.03
     maxAngle: 10
@@ -198,6 +206,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/g36/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/g36/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.02
     maxAngle: 6
@@ -260,6 +270,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/m28/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/m28/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.0125
     maxAngle: 12
@@ -321,6 +333,9 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/stg44/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/stg44/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 0.07
     maxAngle: 16
@@ -381,6 +396,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/m16/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/m16/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.02
     maxAngle: 13
@@ -441,6 +458,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/famas/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/famas/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.2
     maxAngle: 10
@@ -509,6 +528,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/br-64/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/br-64/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 4.2
     maxAngle: 19
@@ -566,6 +587,9 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/v31/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/v31/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 3.2
     maxAngle: 17
@@ -624,6 +648,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/aug/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/aug/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.2
     maxAngle: 7
@@ -684,6 +710,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/scar/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/scar/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 0.02
     maxAngle: 9
@@ -744,6 +772,9 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/utap-mark1/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Rifles/utap-mark1/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 1.2
     maxAngle: 7

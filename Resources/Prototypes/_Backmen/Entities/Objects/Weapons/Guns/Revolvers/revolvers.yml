@@ -23,6 +23,8 @@
         - CartridgeRevolver44Magnum
         - SpeedLoader44Magnum
     proto: CartridgeRevolver44Magnum
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 3
     cameraRecoilScalar: 3
@@ -54,6 +56,8 @@
         - CartridgeRevolver38Special
         - SpeedLoader38Special
     proto: CartridgeRevolver38Special
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 3
     soundGunshot:
@@ -89,6 +93,8 @@
         - SpeedLoader357Magnum
   - type: PumpAction
     sound: /Audio/Weapons/Guns64/Revolvers/revolver_cocked.ogg
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns64/Revolvers/44mag.ogg
@@ -120,6 +126,8 @@
     proto: CartridgeRevolver38Special
   - type: PumpAction
     sound: /Audio/Weapons/Guns64/Revolvers/revolver_cocked.ogg
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 1
     soundGunshot:
@@ -154,6 +162,8 @@
     proto: CartridgeRevolver38Special
   - type: PumpAction
     sound: /Audio/Weapons/Guns64/Revolvers/revolver_cocked.ogg
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns64/Revolvers/revolver.ogg

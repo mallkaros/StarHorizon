@@ -10,6 +10,8 @@
     sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: DualWield #2hands
 
 - type: entity
@@ -23,6 +25,8 @@
     sprite: Objects/Weapons/Guns/Revolvers/mateba.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Revolvers/mateba.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
@@ -45,6 +49,8 @@
       shader: unshaded
   - type: Clothing
     sprite: Objects/Weapons/Guns/Revolvers/deckard.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: RevolverAmmoProvider
     capacity: 5
     chambers: [ True, True, True, True, True ]
@@ -66,6 +72,9 @@
     sprite: Objects/Weapons/Guns/Revolvers/python.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Revolvers/python.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: DualWield #2hands
 
 - type: entity
@@ -79,6 +88,9 @@
     sprite: Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   # Horizon
   - type: DualWield #2hands
 
@@ -117,6 +129,8 @@
     sprite: _DV/Objects/Weapons/Guns/Revolvers/fitz.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Revolvers/fitz.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: DualWield #2hands
 
 - type: entity
@@ -130,6 +144,8 @@
     sprite: _DV/Objects/Weapons/Guns/Revolvers/faith.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Revolvers/faith.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: RevolverAmmoProvider
     capacity: 4
     chambers: [ True, True, True, True ]
@@ -146,6 +162,8 @@
     sprite: _DV/Objects/Weapons/Guns/Revolvers/lucky.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Revolvers/lucky.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: DualWield #2hands
 
 #region Frontier
@@ -161,6 +179,8 @@
     sprite: _NF/Objects/Weapons/Guns/Revolvers/argenti.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Revolvers/argenti.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: StaticPrice
     price: 200
   - type: DualWield #2hands
@@ -186,6 +206,8 @@
     sprite: _NF/Objects/Weapons/Guns/Pistols/magnum38.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Pistols/magnum38.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
@@ -202,6 +224,8 @@
     sprite: _NF/Objects/Weapons/Guns/Pistols/m44.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Pistols/m44.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: RevolverAmmoProvider
     capacity: 7
     chambers: [ True, True, True, True, True, True, True ]
@@ -219,6 +243,8 @@
     sprite: _NF/Objects/Weapons/Guns/Pistols/rsh9.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Pistols/rsh9.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: RevolverAmmoProvider
     capacity: 7
     chambers: [ True, True, True, True, True, True, True ]
@@ -236,6 +262,8 @@
     sprite: _NF/Objects/Weapons/Guns/Pistols/spearhead.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Pistols/spearhead.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: RevolverAmmoProvider
     capacity: 7
     chambers: [ True, True, True, True, True, True, True ]
@@ -253,6 +281,8 @@
     sprite: _NF/Objects/Weapons/Guns/Pistols/zhnk72.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Pistols/zhnk72.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: RevolverAmmoProvider
     capacity: 7
     chambers: [ True, True, True, True, True, True, True ]

@@ -10,6 +10,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/solandmoss.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/solandmoss.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -53,6 +56,9 @@
     sprite: Objects/Weapons/Guns/Rifles/carbine.rsi
   - type: Sprite
     sprite: Objects/Weapons/Guns/Rifles/carbine.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   # Horizon Attachments start
   - type: AttachableHolder
     slots:
@@ -96,6 +102,8 @@
     magState: mag
     steps: 3
     zeroVisible: true
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
@@ -141,6 +149,9 @@
   - type: Item
     shape:
     - 0,0,4,2 # Estoc notably larger than comparable weapons in the category, fits a DMR
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/estocshot.ogg
@@ -183,6 +194,8 @@
     sprite: _DV/Objects/Weapons/Guns/Rifles/vulcan.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Rifles/vulcan.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: MagazineVisuals
     magState: mag
     steps: 3
@@ -226,6 +239,8 @@
     sprite: _DV/Objects/Weapons/Guns/Rifles/jackdaw.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Rifles/jackdaw.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/_DV/Weapons/Guns/Gunshots/jackdaw.ogg
@@ -279,6 +294,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/romulan.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Rifles/romulan.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 2.8
     maxAngle: 13.9
@@ -304,6 +322,8 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/gestio.rsi
   - type: Item
     sprite: _NF/Objects/Weapons/Guns/Rifles/gestio.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     burstFireRate: 5
     shotsPerBurst: 2
@@ -352,6 +372,8 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/novalitec1.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Rifles/novalitec1.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     selectedMode: SemiAuto
     availableModes:
@@ -404,6 +426,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/ak4047.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/ak4047.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -453,6 +478,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/ar10.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/ar10.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -502,6 +530,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/l83a2.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/l83a2.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -548,6 +579,8 @@
     magState: mag
     steps: 3
     zeroVisible: true
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
@@ -594,6 +627,8 @@
     magState: mag
     steps: 3
     zeroVisible: true
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
@@ -639,6 +674,8 @@
     magState: mag
     steps: 3
     zeroVisible: true
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
@@ -682,6 +719,8 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/mar30.rsi
   - type: Item
     sprite: _NF/Objects/Weapons/Guns/Rifles/mar30.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     burstFireRate: 8
     shotsPerBurst: 3
@@ -737,6 +776,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/mar40.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/mar40.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -786,6 +828,8 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/type71.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/type71.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -835,6 +879,9 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/xm40.rsi
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Rifles/xm40.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4

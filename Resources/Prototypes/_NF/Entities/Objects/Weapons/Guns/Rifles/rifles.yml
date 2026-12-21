@@ -9,6 +9,9 @@
     sprite: Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: AltFireMelee
     attackType: Light
 
@@ -22,6 +25,9 @@
     sprite: Objects/Weapons/Guns/Snipers/musket.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Snipers/musket.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: BallisticAmmoProvider
     capacity: 1
   - type: AltFireMelee
@@ -64,6 +70,8 @@
     sprite: _DV/Objects/Weapons/Guns/Rifles/ceremonial_grand.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Rifles/ceremonial_grand.rsi
+  - type: WeaponSerial
+    serialType: Firearm
 
 #region Frontier
 - type: entity
@@ -76,6 +84,8 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/repeater.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Rifles/repeater.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: BallisticAmmoProvider
     capacity: 8
 
@@ -89,5 +99,7 @@
     sprite: _NF/Objects/Weapons/Guns/Rifles/svs42.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Rifles/svs42.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: AltFireMelee
     attackType: Light
