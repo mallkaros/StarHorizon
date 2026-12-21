@@ -92,7 +92,7 @@ namespace Content.Client.VendingMachines.UI
         /// Populates the list of available items on the vending machine interface
         /// and sets icons based on their prototypes
         /// </summary>
-        public void Populate(List<VendingMachineInventoryEntry> inventory, bool enabled, float priceModifier, int balance, int? cashSlotBalance) // Frontier: add priceModifier, balance, cashSlotBalance
+        public void Populate(List<VendingMachineInventoryEntry> inventory, bool enabled, float priceModifier, int balance, int? cashSlotBalance, Dictionary<string, int>? packageAmounts = null, Dictionary<string, int>? packagePrices = null) // Frontier: add priceModifier, balance, cashSlotBalance; PTr1x: add package Amounts and Prices
         {
             _enabled = enabled;
             _listItems.Clear();
@@ -140,11 +140,19 @@ namespace Content.Client.VendingMachines.UI
                     dummy = _entityManager.Spawn(entry.ID);
                     _dummies.Add(entry.ID, dummy);
                 }
+                //Start PTr1x vibecode
+                var packageAmount = GetPackageAmount(packageAmounts, entry.ID);
 
-                var cost = GetPrototypePrice(prototype, priceModifier); // Frontier: item pricing
+                var packageUnitPrice = GetPackageUnitPrice(packagePrices, entry.ID);
+
+                var cost = MultiplyPackagePrice(
+                GetPrototypePrice(prototype, priceModifier, packageUnitPrice), packageAmount);
 
                 var itemName = Identity.Name(dummy, _entityManager);
 
+                if (packageAmount > 1)
+                    itemName += $" x{packageAmount}";
+                // End Ptr1x Vibecode
                 // Frontier: unlimited vending
                 string itemText;
                 if (entry.Amount != uint.MaxValue)
@@ -185,7 +193,7 @@ namespace Content.Client.VendingMachines.UI
         /// <summary>
         /// Updates text entries for vending data in place without modifying the list controls.
         /// </summary>
-        public void UpdateAmounts(List<VendingMachineInventoryEntry> cachedInventory, float priceModifier, bool enabled) // Frontier: add priceModifier
+        public void UpdateAmounts(List<VendingMachineInventoryEntry> cachedInventory, float priceModifier, bool enabled, Dictionary<string, int>? packageAmounts = null, Dictionary<string, int>? packagePrices = null) // Frontier: add priceModifier; PTr1x: add packageAmounts and prices
         {
             _enabled = enabled;
 
@@ -199,29 +207,61 @@ namespace Content.Client.VendingMachines.UI
                     continue;
                 var amount = entry.Amount;
                 // Could be better? Problem is all inventory entries get squashed.
-                var text = GetItemText(dummy, amount, priceModifier);
+                var packageAmount = GetPackageAmount(packageAmounts, entry.ID); //PTr1x vibecode
+                var packageUnitPrice = GetPackageUnitPrice(packagePrices, entry.ID);  //PTr1x vibecode
+
+                var text = GetItemText(dummy, amount, priceModifier, packageAmount, packageUnitPrice);  //PTr1x vibecode
 
                 button.Item.SetText(text);
                 button.Button.Disabled = !enabled || amount == 0;
             }
         }
-
-        private string GetItemText(EntityUid dummy, uint amount, float priceModifier) // Frontier: add priceModifier
+         //Start PTr1x vibecode
+        private static int? GetPackageUnitPrice(Dictionary<string, int>? packagePrices, string itemId)
         {
-            // Frontier: lookup price from entity, finite output
-            var cost = (int)(20 * priceModifier);
-            if (_entityManager.TryGetComponent(dummy, out MetaDataComponent? component) && component.EntityPrototype != null)
+            if (packagePrices == null || !packagePrices.TryGetValue(itemId, out var price))
             {
-                cost = GetPrototypePrice(component.EntityPrototype, priceModifier);
+                return null;
             }
 
+            return Math.Max(0, price);
+}
+        private static int GetPackageAmount(Dictionary<string, int>? packageAmounts, string itemId)
+        {
+            if (packageAmounts == null || !packageAmounts.TryGetValue(itemId, out var amount))
+            {
+                return 1;
+            }
+
+            return Math.Max(1, amount);
+        }
+
+        private static int MultiplyPackagePrice(int price, int amount)
+        {
+            return (int)Math.Clamp((long)price * amount, 0L, int.MaxValue);
+        }
+        private string GetItemText(EntityUid dummy, uint amount, float priceModifier, int packageAmount, int? packageUnitPrice)
+        {
+            var unitPrice = packageUnitPrice ?? (int)(20 * priceModifier);
+
+            if (_entityManager.TryGetComponent(dummy, out MetaDataComponent? component) && component.EntityPrototype != null)
+            {
+                unitPrice = GetPrototypePrice(component.EntityPrototype, priceModifier, packageUnitPrice);
+            }
+
+            var cost = MultiplyPackagePrice(unitPrice, packageAmount);
+
             var itemName = Identity.Name(dummy, _entityManager);
+
+            if (packageAmount > 1)
+                itemName += $" x{packageAmount}";
+
             if (amount != uint.MaxValue)
                 return $"[{BankSystemExtensions.ToSpesoString(cost)}] {itemName} [{amount}]";
-            else
-                return $"[{BankSystemExtensions.ToSpesoString(cost)}] {itemName}";
-            // End Frontier
+
+            return $"[{BankSystemExtensions.ToSpesoString(cost)}] {itemName}";
         }
+        // End PTr1x Vibecode
 
         private void SetSizeAfterUpdate(int longestEntryLength, int contentCount)
         {
@@ -230,8 +270,11 @@ namespace Content.Client.VendingMachines.UI
         }
 
         // Frontier: get item price
-        private int GetPrototypePrice(EntityPrototype prototype, float priceModifier)
+        private int GetPrototypePrice(EntityPrototype prototype, float priceModifier, int? unitPriceOverride = null)
         {
+            if (unitPriceOverride.HasValue)
+                return unitPriceOverride.Value;
+
             // Check for vending price - if anything sets it explicitly, use that number as-is.
             double vendPrice = 0;
             if (prototype.TryGetComponent<StaticPriceComponent>(out var staticComp, _componentFactory) && staticComp.VendPrice > 0.0)

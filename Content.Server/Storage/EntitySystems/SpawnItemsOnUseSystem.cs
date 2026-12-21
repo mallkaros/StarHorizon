@@ -2,6 +2,7 @@ using Content.Server.Administration.Logs;
 using Content.Server.Cargo.Systems;
 using Content.Server.Storage.Components;
 using Content.Shared.Cargo;
+using Content.Server.SpawnModifiers;
 using Content.Shared.Database;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction.Events;
@@ -20,6 +21,7 @@ namespace Content.Server.Storage.EntitySystems
         [Dependency] private PricingSystem _pricing = default!;
         [Dependency] private SharedAudioSystem _audio = default!;
         [Dependency] private SharedTransformSystem _transform = default!;
+        [Dependency] private SpawnModifierSystem _spawnModifierSystem = default!;
 
         public override void Initialize()
         {
@@ -75,10 +77,14 @@ namespace Content.Server.Storage.EntitySystems
             EntityUid? entityToPlaceInHands = null;
 
             foreach (var proto in spawnEntities)
-            {
-                entityToPlaceInHands = SpawnAtPosition(proto, coords); // Frontier: Spawn<SpawnAtPosition
-                _adminLogger.Add(LogType.EntitySpawn, LogImpact.Low, $"{ToPrettyString(args.User)} used {ToPrettyString(uid)} which spawned {ToPrettyString(entityToPlaceInHands.Value)}");
-            }
+                {
+                    entityToPlaceInHands = SpawnAtPosition(proto, coords); // Frontier: Spawn<SpawnAtPosition
+
+                    // Apply modifiers configured on the source entity.
+                    _spawnModifierSystem.ApplyModifiers(uid, entityToPlaceInHands.Value);
+
+                    _adminLogger.Add(LogType.EntitySpawn, LogImpact.Low, $"{ToPrettyString(args.User)} used {ToPrettyString(uid)} which spawned {ToPrettyString(entityToPlaceInHands.Value)}");
+                }
 
             // The entity is often deleted, so play the sound at its position rather than parenting
             if (component.Sound != null)

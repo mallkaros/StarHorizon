@@ -1,0 +1,36 @@
+- type: entity
+  parent: BaseVendingMachineRestock
+  id: VendingMachineRestockMeatvend
+  name: коробка пополнения Мясвенда
+  description: Пополните Мясвенд! Чтобы всегда иметь доступ к сочной пище!
+  components:
+  - type: VendingMachineRestock
+    canRestock:
+    - MeatvendInventory
+  - type: Sprite
+    layers:
+    - state: base
+    - state: green_bit
+      shader: unshaded
+    - state: refill_chef
+
+- type: entity
+  id: CrateVendingMachineRestockMeatvend
+  parent: CrateGenericSteel
+  name: ящик пополнения Мясвенда
+  description: Содержит 2 коробки пополнения Мясвенда
+  components:
+  - type: StorageFill
+    contents:
+      - id: VendingMachineRestockMeatvend
+        amount: 2
+
+- type: cargoProduct
+  id: CrateVendingMachineRestockMeatvend
+  icon:
+    sprite: _NF/Objects/Specific/Service/vending_machine_restock.rsi
+    state: base
+  product: CrateVendingMachineRestockMeatvend
+  cost: 1000
+  category: Service
+  group: market

@@ -34,6 +34,8 @@ using Content.Shared.Stacks; // Frontier
 using Content.Server.Stack; // Frontier
 using Robust.Shared.Containers; // Frontier
 using Content.Shared._NF.Bank.Components; // Frontier
+using Content.Server.Storage.Components; // PTr1x
+using Content.Shared.Storage; // PTr1x
 
 namespace Content.Server.VendingMachines
 {
@@ -267,7 +269,9 @@ namespace Content.Server.VendingMachines
             if (!forceEject)
                 TryUpdateVisualState((uid, vendComponent));
 
-            if (string.IsNullOrEmpty(vendComponent.NextItemToEject))
+            var itemId = vendComponent.NextItemToEject;
+
+            if (string.IsNullOrEmpty(itemId))
             {
                 vendComponent.ThrowNextItem = false;
                 return;
@@ -283,8 +287,34 @@ namespace Content.Server.VendingMachines
                 var offset = (wallMountComponent.Direction + xform.LocalRotation - Math.PI / 2).ToVec() * WallVendEjectDistanceFromWall;
                 spawnCoordinates = spawnCoordinates.Offset(offset);
             }
+            //PTr1x part start vibecoded
+            EntityUid ent;
 
-            var ent = Spawn(vendComponent.NextItemToEject, spawnCoordinates);
+            if (TryComp<VendingMachinePackagerComponent>(uid, out var packager))
+            {
+                // Spawn the generic package instead of the selected product.
+                ent = Spawn(packager.PackagePrototype, spawnCoordinates);
+
+                // Dynamically prepare the contents of the package.
+                var contents = EnsureComp<SpawnItemsOnUseComponent>(ent);
+
+                contents.Items.Clear();
+
+                var amount = packager.GetAmount(itemId);
+
+                contents.Items.Add(new EntitySpawnEntry
+                {
+                    PrototypeId = itemId,
+                    Amount = amount,
+                    MaxAmount = amount
+                });
+            }
+            else
+            {
+                // Preserve the original behavior for all regular vending machines.
+                ent = Spawn(itemId, spawnCoordinates);
+            }
+            //PTr1x Part Ended
 
             _contraband.ClearContrabandValue(ent); // Frontier
 
@@ -408,6 +438,24 @@ namespace Content.Server.VendingMachines
             var priceVend = _pricing.GetEstimatedVendPrice(proto);
             if (priceVend > 0.0) // if vending price exists, overwrite it.
                 totalPrice = (int)priceVend;
+
+            // Start PTr1x Vibecode
+            // Calculate the final price for packaged products.
+            if (TryComp<VendingMachinePackagerComponent>(uid, out var packager))
+            {
+                // Use custom unit price when configured.
+                if (packager.ItemPrices.TryGetValue(itemId, out var unitPrice))
+                totalPrice = Math.Max(0, unitPrice);
+
+                // Multiply the unit price by the package contents.
+                var amount = packager.GetAmount(itemId);
+
+                totalPrice = (int)Math.Clamp(
+                (long)totalPrice * amount,
+                0L,
+                int.MaxValue);
+            }
+            //End PTr1x Vibecode
 
             if (IsAuthorized(uid, sender, component))
             {
