@@ -393,6 +393,25 @@ namespace Content.Server.Connection
                 }
             }
             // end Frontier
+            if (_cfg.GetCVar(Content.Shared._Horizon.CCVar.HorizonCCVars.DiscordRoleAuthEnabled))
+            {
+                try
+                {
+                    var checkUrl = _cfg.GetCVar(Content.Shared._Horizon.CCVar.HorizonCCVars.DiscordRoleAuthCheckUrl) + userId;
+                    var json = await _http.Client.GetStringAsync(checkUrl);
+                    if (!json.Contains("\"allowed\": true") && !json.Contains("\"allowed\":true"))
+                    {
+                        var loginUrl = _cfg.GetCVar(Content.Shared._Horizon.CCVar.HorizonCCVars.DiscordRoleAuthLoginUrl) + userId;
+                        var msg = (json.Contains("\"linked\": true") || json.Contains("\"linked\":true")) ? "У вас нет необходимой роли в Discord! Примите правила в Discord (https://discord.gg) и нажмите Подключиться снова." : $"Для входа необходимо привязать Discord и получить роль! Откройте в браузере: {loginUrl}";
+                        return (ConnectionDenyReason.Whitelist, msg, null);
+                    }
+                }
+                catch (Exception ex)
+                {
+                    _sawmill.Error($"Discord role auth check failed: {ex.Message}");
+                    return (ConnectionDenyReason.Whitelist, "Ошибка проверки авторизации Discord. Попробуйте подключиться через несколько секунд.", null);
+                }
+            }
             return null;
         }
 

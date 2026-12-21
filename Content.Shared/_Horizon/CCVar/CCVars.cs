@@ -36,6 +36,9 @@ namespace Content.Shared._Horizon.CCVar
         /// </summary>
         public static readonly CVarDef<string> DiscordBanWebhook =
             CVarDef.Create("discord.ban_webhook", string.Empty, CVar.SERVERONLY | CVar.CONFIDENTIAL);
+        public static readonly CVarDef<bool> DiscordRoleAuthEnabled = CVarDef.Create("discord.role_auth_enabled", false, CVar.SERVERONLY);
+        public static readonly CVarDef<string> DiscordRoleAuthCheckUrl = CVarDef.Create("discord.role_auth_check_url", "http://127.0.0", CVar.SERVERONLY);
+        public static readonly CVarDef<string> DiscordRoleAuthLoginUrl = CVarDef.Create("discord.role_auth_login_url", "http://37.230.162", CVar.SERVERONLY);
 
         public static readonly CVarDef<bool> EnableCustomFonts =
             CVarDef.Create("lang.enable_fonts", true, CVar.CLIENTONLY | CVar.ARCHIVE);
