@@ -18,7 +18,7 @@
     spriteRadius: 32
     pixels: 1024
     hazardRadius: 350
-    solarBoostRadius: 2048
+    solarBoostRadius: 4096
     solarBoostMultiplier: 4
   - type: PointLight
     enabled: true

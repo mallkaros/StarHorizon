@@ -46,7 +46,12 @@ internal sealed partial class NFPowerSolarSystem : EntitySystem
     /// The distance before the sun is considered to have been 'visible anyway'.
     /// This value, like the occlusion semantics, is borrowed from all the other SS13 stations with solars.
     /// </summary>
-    public float SunOcclusionCheckDistance = 20;
+    public float SunOcclusionCheckDistance = 6;
+
+    /// <summary>
+    /// Horizon: minimum passive coverage from ambient starlight when facing away or occluded.
+    /// </summary>
+    public const float PassiveCoverage = 0.20f;
 
     /// <summary>
     /// Queue of panels to update each cycle.
@@ -176,11 +181,11 @@ internal sealed partial class NFPowerSolarSystem : EntitySystem
         //
         // as for when it goes negative, it only does that when (abs(theta) > pi)
         // and that's expected behavior.
-        float coverage = (float)Math.Max(0, Math.Cos(panelRelativeToSun));
+        var direct = (float)Math.Max(0, Math.Cos(panelRelativeToSun));
 
-        if (coverage > 0)
+        if (direct > 0)
         {
-            // Determine if the solar panel is occluded, and zero out coverage if so.
+            // Determine if the solar panel is occluded, and zero out direct coverage if so.
             var ray = new CollisionRay(_transformSystem.GetWorldPosition(xform), TowardsSun.ToWorldVec(), (int)CollisionGroup.Opaque);
             var rayCastResults = _physicsSystem.IntersectRayWithPredicate(
                 xform.MapID,
@@ -188,8 +193,11 @@ internal sealed partial class NFPowerSolarSystem : EntitySystem
                 SunOcclusionCheckDistance,
                 e => !xform.Anchored || e == entity);
             if (rayCastResults.Any())
-                coverage = 0;
+                direct = 0;
         }
+
+        // Horizon: passive ambient energy collection when turned away or occluded, keeping peak coverage at 1.0
+        float coverage = PassiveCoverage + (1f - PassiveCoverage) * direct;
 
         // Total coverage calculated; apply it to the panel.
         panel.Comp.Coverage = coverage;
