@@ -1,0 +1,23 @@
+- type: vendingMachineInventory
+  id: MeatvendInventory
+  startingInventory:
+    FoodMeat: 8
+    FoodMeatChicken: 8
+    FoodMeatDuck: 5
+    FoodMeatBacon: 5
+    FoodCuredCarp: 5
+    FoodMeatMeatball: 4
+    FoodMeatPatty: 4
+    FoodMeatBear: 3
+    FoodMeatCrab: 3
+    FoodMeatSnake: 3
+    FoodSausageCasing: 2
+    FoodMeatSnail: 1
+
+
+  # secret meat for inner part
+  contrabandInventory:
+    FoodMeatGoliath: 1
+    FoodMeatRouny: 1
+    FoodMeatSalami: 1
+    FoodMeatClown: 1

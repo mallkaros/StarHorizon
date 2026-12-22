@@ -1,0 +1,28 @@
+- type: entity
+  parent: VendingMachine
+  id: VendingMachineMeatvend
+  name: Мясвенд
+  description: Сочный, красный, великолепный Мясвенд.
+  components:
+  - type: VendingMachine
+    pack: MeatvendInventory
+    offState: off
+    brokenState: broken
+    normalState: normal-unshaded
+    ejectState: eject-unshaded
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/chefvend.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+      shader: unshaded
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: PointLight
+    radius: 1.5
+    energy: 3.0
+    color: "#4b93ad"
+  - type: MarketModifier # Frontier
+    mod: 9 # Frontier 5 > 9 PTr1x

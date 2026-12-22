@@ -1,0 +1,160 @@
+- type: entity
+  id: VendingMachineProductPackage
+  parent: BaseItem
+  name: упаковка продуктов
+  categories: [ HideSpawnMenu ]
+  description: A sealed package containing fresh produce.
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/Equipment/plant_bag.rsi
+    state: icon
+  - type: Item
+    size: Normal
+  - type: SpawnModifier
+    modifiers:
+    - !type:SeedlessProduceModifier {}
+
+- type: entity
+  parent: VendingMachineNutri
+  id: VendingMachineProduce
+  name: ПродуктоВенд
+  description: Не занимайся выращиванием, не трать время попусту! Покупай только свежее!
+  components:
+  - type: VendingMachine
+    pack: ProduceVendorInventory
+  - type: VendingMachinePackager
+    packagePrototype: VendingMachineProductPackage
+    itemAmounts:
+      FoodTomato: 3
+      FoodPotato: 3
+      FoodCarrot: 3
+      FoodCabbage: 3
+      FoodGarlic: 5
+      FoodOnion: 3
+      FoodOnionRed: 3
+      FoodCorn: 3
+      FoodEggplant: 3
+      FoodPeaPod: 5
+      FoodSoybeans: 5
+      FoodPumpkin: 1
+      FoodChiliPepper: 5
+      FoodCucumber: 3
+      FoodApple: 3
+      FoodBanana: 3
+      FoodLemon: 3
+      FoodLime: 3
+      FoodOrange: 3
+      FoodPineapple: 1
+      FoodWatermelon: 1
+      FoodGrape: 5
+      FoodGrapeg: 5
+      FoodGrapeb: 5
+      FoodBerries: 5
+      FoodCherry: 5
+      FoodBungo: 3
+      FoodCocoaPod: 3
+      FoodPear: 3
+      FoodAvocado: 3
+      FoodPeach: 3
+      FoodCoffeearabicaRaw: 3
+      FoodMushroom: 5
+      FoodLingzhi: 5
+      FoodAloe: 5
+      FoodAmbrosiaVulgaris: 5
+      FoodGalaxythistle: 5
+      MintPlantLeaves: 3
+      FoodEveryspice: 3
+      WheatBushel: 3
+      OatBushel: 3
+      RiceBushel: 3
+      Sugarcane: 3
+      LeavesTea: 3
+      Log: 1
+      CottonBol: 3
+      FoodPoppy: 3
+      FoodSunflower: 3
+      FloverClovey: 5
+      FloverClovew: 5
+      FloverClover: 5
+      FloverClovep: 5
+      FloverLilyp: 5
+      FloverLilyo: 5
+      FloverLilyb: 5
+      FloverRosew: 5
+      FloverRoser: 5
+      FloverRosep: 5
+      FloverRoselp: 5
+      FloverChamomiler: 5
+      FloverChamomilev: 5
+      FloverTuliplp: 5
+      FloverTulipp: 5
+      FloverTulipr: 5
+      FloverTulipy: 5
+      FoodHoneyComb: 3
+    itemPrices:
+      FoodTomato: 100
+      FoodPotato: 115
+      FoodCarrot: 115
+      FoodCabbage: 100
+      FoodGarlic: 115
+      FoodOnion: 145
+      FoodOnionRed: 125
+      FoodCorn: 145
+      FoodEggplant: 65
+      FoodPeaPod: 55
+      FoodSoybeans: 100
+      FoodPumpkin: 125
+      FoodChiliPepper: 65
+      FoodCucumber: 80
+      FoodApple: 50
+      FoodBanana: 70
+      FoodLemon: 50
+      FoodLime: 50
+      FoodOrange: 50
+      FoodPineapple: 50
+      FoodWatermelon: 170
+      FoodGrape: 100
+      FoodGrapeg: 70
+      FoodGrapeb: 70
+      FoodBerries: 50
+      FoodCherry: 40
+      FoodBungo: 50
+      FoodCocoaPod: 50
+      FoodPear: 45
+      FoodAvocado: 45
+      FoodPeach: 45
+      FoodCoffeearabicaRaw: 50
+      FoodMushroom: 70
+      FoodLingzhi: 135
+      FoodAloe: 110
+      FoodAmbrosiaVulgaris: 115
+      FoodGalaxythistle: 125
+      MintPlantLeaves: 50
+      FoodEveryspice: 70
+      WheatBushel: 115
+      OatBushel: 100
+      RiceBushel: 100
+      Sugarcane: 50
+      LeavesTea: 40
+      Log: 70
+      CottonBol: 100
+      FoodPoppy: 110
+      FoodSunflower: 115
+      FloverClovey: 55
+      FloverClovew: 55
+      FloverClover: 55
+      FloverClovep: 55
+      FloverLilyp: 55
+      FloverLilyo: 55
+      FloverLilyb: 55
+      FloverRosew: 55
+      FloverRoser: 55
+      FloverRosep: 55
+      FloverRoselp: 55
+      FloverChamomiler: 55
+      FloverChamomilev: 55
+      FloverTuliplp: 55
+      FloverTulipp: 55
+      FloverTulipr: 55
+      FloverTulipy: 55
+      FoodHoneyComb: 40

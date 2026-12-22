@@ -74,8 +74,18 @@ namespace Content.Client.VendingMachines
             if (TryUpdateCashSlotBalance())
                 cashSlotValue = _cashSlotBalance;
             // End Frontier
+            // Start PTr1x Vibecode
+            Dictionary<string, int>? packageAmounts = null;
+            Dictionary<string, int>? packagePrices = null;
 
-            _menu?.Populate(_cachedInventory, enabled, _mod, _balance, cashSlotValue); // Frontier: add _mod, _balance, cashSlotValue
+            if (EntMan.TryGetComponent<VendingMachinePackagerComponent>(Owner, out var packager))
+            {
+            packageAmounts = packager.ItemAmounts;
+            packagePrices = packager.ItemPrices;
+            }
+
+            _menu?.Populate(_cachedInventory, enabled, _mod, _balance, cashSlotValue, packageAmounts, packagePrices);
+            // End PTr1x Vibecode
         }
 
         public void UpdateAmounts()
@@ -94,7 +104,19 @@ namespace Content.Client.VendingMachines
 
             var system = EntMan.System<VendingMachineSystem>();
             _cachedInventory = system.GetAllInventory(Owner);
-            _menu?.UpdateAmounts(_cachedInventory, _mod, enabled); // Frontier: add _mod
+
+            //Start PTr1x Vibecode
+            Dictionary<string, int>? packageAmounts = null;
+            Dictionary<string, int>? packagePrices = null;
+
+            if (EntMan.TryGetComponent<VendingMachinePackagerComponent>(Owner, out var packager))
+            {
+                packageAmounts = packager.ItemAmounts;
+                packagePrices = packager.ItemPrices;
+            }
+
+            _menu?.UpdateAmounts(_cachedInventory, _mod, enabled, packageAmounts, packagePrices);
+            //End PTr1x Vibecode
         }
 
         private void OnItemSelected(GUIBoundKeyEventArgs args, ListData data)

@@ -1,0 +1,36 @@
+- type: entity
+  parent: BaseVendingMachineRestock
+  id: VendingMachineRestockProduceVend
+  name: коробка пополнения ПродуктоВенда
+  description: Пополните ПродуктоВенд! Питайтесь плодами природы!
+  components:
+  - type: VendingMachineRestock
+    canRestock:
+    - ProduceVendorInventory
+  - type: Sprite
+    layers:
+    - state: base
+    - state: green_bit
+      shader: unshaded
+    - state: refill_chef
+
+- type: entity
+  id: CrateVendingMachineRestockProduceVend
+  parent: CrateGenericSteel
+  name: ящик пополнения Продуктовенда
+  description: Содержит 2 коробки пополнения Продуктовенда
+  components:
+  - type: StorageFill
+    contents:
+      - id: VendingMachineRestockProduceVend
+        amount: 2
+
+- type: cargoProduct
+  id: CrateVendingMachineRestockProduceVend
+  icon:
+    sprite: _NF/Objects/Specific/Service/vending_machine_restock.rsi
+    state: base
+  product: CrateVendingMachineRestockProduceVend
+  cost: 1000
+  category: Service
+  group: market
