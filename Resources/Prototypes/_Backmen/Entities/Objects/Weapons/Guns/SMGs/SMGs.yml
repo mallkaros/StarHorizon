@@ -16,6 +16,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/SMGs/mp5/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/SMGs/mp5/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 6
     soundGunshot:
@@ -73,6 +75,8 @@
     minAngle: -10
     maxAngle: 0
     angleIncrease: -3
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     angleDecay: 20
     angleIncrease: 4
@@ -132,6 +136,9 @@
     minAngle: -23.05
     maxAngle: -28
     angleIncrease: -4
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     angleDecay: 40
     angleIncrease: 7
@@ -185,6 +192,9 @@
       map: ["enum.GunVisualLayers.Base"]
     - state: mag-0
       map: ["enum.GunVisualLayers.Mag"]
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     angleDecay: 40
     angleIncrease: 7
@@ -243,6 +253,9 @@
     minAngle: -22
     maxAngle: 0
     angleIncrease: -2
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     angleDecay: 20
     angleIncrease: 4
@@ -294,6 +307,9 @@
       map: ["enum.GunVisualLayers.Base"]
     - state: mag-0
       map: ["enum.GunVisualLayers.Mag"]
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     minAngle: 2
     maxAngle: 46
@@ -352,6 +368,9 @@
     minAngle: -22
     maxAngle: 0
     angleIncrease: -5
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     angleDecay: 65
     angleIncrease: 12
@@ -410,6 +429,9 @@
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/SMGs/p90.rsi
   - type: GunWieldBonus
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     maxAngle: 19
     fireRate: 7
@@ -462,6 +484,9 @@
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
     sprite: Backmen/Objects/Weapons/Guns/SMG/vityazbel.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg

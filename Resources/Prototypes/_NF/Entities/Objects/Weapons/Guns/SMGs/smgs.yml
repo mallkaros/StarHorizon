@@ -13,6 +13,9 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/atreides.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/atreides.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
 
 - type: entity
   id: NFWeaponSubMachineGunC20r
@@ -28,6 +31,9 @@
     sprite: Objects/Weapons/Guns/SMGs/c20r.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/SMGs/c20r.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: ChamberMagazineAmmoProvider
     autoEject: true
   - type: MagazineVisuals
@@ -65,6 +71,8 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/drozd.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/drozd.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   # Horizon Attachments start
   - type: AttachableHolder
     slots:
@@ -121,6 +129,8 @@
         shader: unshaded
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/wt550.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: MagazineVisuals
     magState: mag
     steps: 6
@@ -143,6 +153,8 @@
     sprite: _DV/Objects/Weapons/Guns/SMGs/typewriter.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/SMGs/typewriter.rsi
+  - type: WeaponSerial
+    serialType: Firearm
 
 - type: entity
   id: NFWeaponSubMachineGunUsi
@@ -158,6 +170,9 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/uzi.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/uzi.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
 
 - type: entity
   id: NFWeaponSubMachineGunType64
@@ -172,6 +187,8 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/type64.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/type64.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   # Horizon Attachments start
   - type: AttachableHolder
     slots:
@@ -211,6 +228,8 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/type19.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/type19.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   # Horizon Attachments start
   - type: AttachableHolder
     slots:
@@ -251,6 +270,8 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/p90.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/p90.rsi
+  - type: WeaponSerial
+    serialType: Firearm
 
 
 - type: entity
@@ -267,6 +288,8 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/mp27.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/mp27.rsi
+  - type: WeaponSerial
+    serialType: Firearm
 
 - type: entity
   id: NFWeaponSubMachineGunFP9000
@@ -281,6 +304,8 @@
     sprite: _NF/Objects/Weapons/Guns/SMGs/fp9000.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/SMGs/fp9000.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   # Horizon Attachments start
   - type: AttachableHolder
     slots:

@@ -9,6 +9,9 @@
     sprite: Objects/Weapons/Guns/Snipers/heavy_sniper.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Snipers/heavy_sniper.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   # Horizon
   # Horizon Attachment start
   - type: AttachableHolder

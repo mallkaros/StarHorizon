@@ -36,6 +36,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Flamethrowers/M6/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Flamethrowers/M6/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     projectileSpeed: 5
     fireRate: 10

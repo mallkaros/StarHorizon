@@ -42,6 +42,9 @@
     shape:
     - 0,0,4,2
   - type: AmmoCounter
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Gun
     fireRate: 1
     selectedMode: SemiAuto
@@ -121,6 +124,8 @@
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
     sprite: Objects/Weapons/Guns/Launchers/rocket.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 0.5
     soundGunshot:

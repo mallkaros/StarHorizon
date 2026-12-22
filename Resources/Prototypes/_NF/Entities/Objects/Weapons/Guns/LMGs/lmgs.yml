@@ -11,6 +11,9 @@
     sprite: Objects/Weapons/Guns/LMGs/l6.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/LMGs/l6.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: MagazineVisuals
     magState: mag
     steps: 4
@@ -29,6 +32,9 @@
       path: /Audio/Weapons/Guns/Gunshots/lmg.ogg
     soundEmpty:
       path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Sprite
     sprite: Objects/Weapons/Guns/LMGs/l6.rsi
   - type: Clothing

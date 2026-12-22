@@ -8,6 +8,8 @@
     sprite: _StarHorizon/Objects/Weapons/Guns/Revolvers/rsh-60.rsi
   - type: Clothing
     sprite: _StarHorizon/Objects/Weapons/Guns/Revolvers/rsh-60.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     selectedMode: SemiAuto
     fireRate: 2

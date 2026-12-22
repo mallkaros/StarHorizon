@@ -19,6 +19,8 @@
   - type: GunWieldBonus
     minAngle: -30
     maxAngle: -38
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     minAngle: 34
     maxAngle: 55

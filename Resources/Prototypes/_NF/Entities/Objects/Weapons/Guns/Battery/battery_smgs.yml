@@ -11,6 +11,8 @@
     sprite: _DV/Objects/Weapons/Guns/Battery/energygun.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Battery/energygun.rsi
+  - type: WeaponSerial
+    serialType: Energy
 
 #region Diasblers
 - type: entity
@@ -25,3 +27,5 @@
     sprite: Objects/Weapons/Guns/Battery/disabler_smg.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/disabler_smg.rsi
+  - type: WeaponSerial
+    serialType: Energy

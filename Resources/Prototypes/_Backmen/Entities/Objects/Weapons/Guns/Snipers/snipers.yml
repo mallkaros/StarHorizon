@@ -16,6 +16,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/dragunov/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/dragunov/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 3
     soundGunshot:
@@ -80,6 +82,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/snl177/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/snl177/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns64/Snipers/tl127.ogg
@@ -138,6 +142,8 @@
     whitelist:
       tags:
       - CartridgeRifle762
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 0.8
   - type: Wieldable
@@ -166,6 +172,8 @@
     whitelist:
       tags:
       - CartridgeRifle762UEG
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 0.8
     soundGunshot:
@@ -194,6 +202,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/ptrdm/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/ptrdm/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 1
     cameraRecoilScalar: 5
@@ -228,6 +238,8 @@
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/remington700/tiny.rsi
   - type: Item
     sprite: Backmen/Objects/Weapons/Gunsx64/Snipers/remington700/tiny.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 0.8
     soundGunshot:

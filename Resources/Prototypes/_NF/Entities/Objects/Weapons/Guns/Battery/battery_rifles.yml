@@ -12,6 +12,8 @@
     sprite: Objects/Weapons/Guns/Battery/laser_gun.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/laser_gun.rsi
+  - type: WeaponSerial
+    serialType: Energy
 
 - type: entity
   id: NFWeaponEnergyRifleCarbinePractice
@@ -25,6 +27,8 @@
     sprite: _NF/Objects/Weapons/Guns/Battery/practice_laser_gun.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Battery/practice_laser_gun.rsi
+  - type: WeaponSerial
+    serialType: Energy
 
 #region Pulse
 - type: entity
@@ -38,6 +42,8 @@
     sprite: Objects/Weapons/Guns/Battery/pulse_rifle.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/pulse_rifle.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Battery # 30 shots
     maxCharge: 3000
     startingCharge: 3000

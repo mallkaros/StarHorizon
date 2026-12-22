@@ -14,6 +14,8 @@
       map: ["enum.GunVisualLayers.Mag"]
   - type: Item
     sprite: _StarHorizon/Objects/Weapons/Guns/HMGs/minigunert.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     fireRate: 20
     minAngle: 6

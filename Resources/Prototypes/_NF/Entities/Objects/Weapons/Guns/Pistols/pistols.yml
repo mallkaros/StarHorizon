@@ -9,6 +9,8 @@
     sprite: Objects/Weapons/Guns/Pistols/mk58.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Pistols/mk58.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   - type: NFWeaponDetails
   # Horizon
   - type: PirateBountyItem
@@ -43,6 +45,8 @@
     sprite: Objects/Weapons/Guns/Pistols/N1984.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Pistols/N1984.rsi
+  - type: WeaponSerial
+    serialType: Firearm
   # Horizon Attachments start
   - type: AttachableHolder
     slots:
@@ -74,6 +78,9 @@
       path: /Audio/Weapons/Guns/Gunshots/silenced.ogg
       params:
         volume: -5
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   - type: Sprite
     sprite: _NF/Objects/Weapons/Guns/Pistols/cobra.rsi
   - type: Clothing
@@ -106,6 +113,8 @@
   - type: Gun
     soundGunshot:
       path: /Audio/_DV/Weapons/Guns/Gunshots/universal.ogg
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Sprite
     sprite: _DV/Objects/Weapons/Guns/Pistols/universal.rsi
   - type: Clothing
@@ -157,6 +166,9 @@
     sprite: _NF/Objects/Weapons/Guns/Pistols/b92fs.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Pistols/b92fs.rsi
+  - type: WeaponSerial
+    serialType: Firearm
+    hasSerial: false
   # Horizon Attachments end
   - type: AttachableHolder
     slots:

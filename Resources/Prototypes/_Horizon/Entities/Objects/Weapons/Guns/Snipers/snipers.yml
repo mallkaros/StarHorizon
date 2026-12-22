@@ -19,6 +19,8 @@
     slots:
     - Back
   - type: AmmoCounter
+  - type: WeaponSerial
+    serialType: Firearm
   - type: Gun
     projectileSpeed: 60
     minAngle: 0.2

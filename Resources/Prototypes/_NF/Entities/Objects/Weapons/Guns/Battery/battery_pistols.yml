@@ -15,6 +15,9 @@
     startingCharge: 840
   - type: BatterySelfRecharger # doesn't recharge
     autoRecharge: false
+  - type: WeaponSerial
+    serialType: Energy
+    hasSerial: false
 
 - type: entity
   categories: [ DoNotMap ]
@@ -28,6 +31,8 @@
     sprite: _NF/Objects/Weapons/Guns/Battery/antiquelasergun.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Battery/antiquelasergun.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Battery # 26 shots
     maxCharge: 1560
     startingCharge: 1560
@@ -57,6 +62,8 @@
     sprite: _DV/Objects/Weapons/Guns/Battery/multiphase_energygun.rsi
   - type: Clothing
     sprite: _DV/Objects/Weapons/Guns/Battery/multiphase_energygun.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Item
     heldPrefix: lethal
     inhandVisuals: {} # FIXME: overwriting antique laser
@@ -82,6 +89,9 @@
       shader: unshaded
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Battery/advancedlasergun.rsi
+  - type: WeaponSerial
+    serialType: Energy
+    hasSerial: false
   - type: Battery # 26 shots
     maxCharge: 1560
     startingCharge: 1560
@@ -101,6 +111,8 @@
     sprite: _NF/Objects/Weapons/Guns/Battery/laser_pistol.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Battery/laser_pistol.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Item
     size: Small
     inhandVisuals:
@@ -125,6 +137,8 @@
     sprite: Objects/Weapons/Guns/Battery/pulse_pistol.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/pulse_pistol.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Battery # 20 shots
     maxCharge: 1200
     startingCharge: 1200
@@ -141,6 +155,8 @@
     sprite: Objects/Weapons/Guns/Battery/disabler.rsi
   - type: Clothing
     sprite: Objects/Weapons/Guns/Battery/disabler.rsi
+  - type: WeaponSerial
+    serialType: Energy
   - type: Battery # 20 shots
     maxCharge: 1200
     startingCharge: 1200
@@ -156,6 +172,8 @@
     sprite: _NF/Objects/Weapons/Guns/Battery/practice_disabler.rsi
   - type: Clothing
     sprite: _NF/Objects/Weapons/Guns/Battery/practice_disabler.rsi
+  - type: WeaponSerial
+    serialType: Energy
 
 #region Other
 # Wizden ignored prototypes
