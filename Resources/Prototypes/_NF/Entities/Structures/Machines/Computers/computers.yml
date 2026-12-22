@@ -8,7 +8,7 @@
   - type: Computer
     board: AdvancedRadarConsoleCircuitboard
   - type: RadarConsole
-    maxRange: 1050 # Horizon
+    maxRange: 2100 # Horizon
     maxIffRange: 2100 # Horizon
   - type: Sprite
     layers:

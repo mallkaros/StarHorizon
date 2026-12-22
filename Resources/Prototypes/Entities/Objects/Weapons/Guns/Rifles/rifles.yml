@@ -154,21 +154,21 @@
     slots:
       gun_magazine:
         name: Magazine
-        # startingItem: MagazineRifle # Frontier
+        # startingItem: NFMagazineRifle20 # Frontier
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
         priority: 2
         whitelist:
           tags:
-            - MagazineRifle
+            - NFMagazineRifle20
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
         name: Chamber
-        # startingItem: CartridgeRifle # Frontier
+        # startingItem: NFCartridgeRifle20 # Frontier
         priority: 1
         whitelist:
           tags:
-            - CartridgeRifle
+            - NFCartridgeRifle20
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
@@ -229,21 +229,21 @@
     slots:
       gun_magazine:
         name: Magazine
-        # startingItem: MagazineRifle # Frontier
+        # startingItem: NFMagazineRifle20 # Frontier
         insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
         priority: 2
         whitelist:
           tags:
-            - MagazineRifle
+            - NFMagazineRifle20
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
         name: Chamber
-        # startingItem: CartridgeRifle # Frontier
+        # startingItem: NFCartridgeRifle20 # Frontier
         priority: 1
         whitelist:
           tags:
-            - CartridgeRifle
+            - NFCartridgeRifle20
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
@@ -318,21 +318,21 @@
     slots:
       gun_magazine:
         name: Magazine
-        startingItem: MagazineRifle
+        startingItem: NFMagazineRifle20
         insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
         priority: 2
         whitelist:
           tags:
-          - MagazineRifle
+          - NFMagazineRifle20
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
         name: Chamber
-        startingItem: CartridgeRifle
+        startingItem: NFCartridgeRifle20
         priority: 1
         whitelist:
           tags:
-          - CartridgeRifle
+          - NFCartridgeRifle20
   - type: SpeedModifiedOnWield
     walkModifier: 0.75
     sprintModifier: 0.75

@@ -62,8 +62,8 @@
       Clarke:
       - ClarkeLArm
       - ClarkeRArm
-      - ClarkeLLeg
-      - ClarkeRLeg
+      - ClarkeLTread
+      - ClarkeRTread
       - ClarkeHead
     containerId: mech-assembly-container
   - type: Construction
