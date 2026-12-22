@@ -186,63 +186,56 @@ public sealed partial class CyberLimbSystem
     /// <param name="remove"> Если true значения будут убавляться вместо прибавления </param>
     public void IncreaseArmor(EntityUid target, DamageModifierSet resistance, bool remove = false)
     {
-        var totalResistance = new DamageModifierSet();
-        if (TryComp<ArmorComponent>(target, out var armor))
+        if (!_armorCoefficients.TryGetValue(target, out var list))
         {
             if (remove)
-                _armorCoefficients[target].Remove(resistance);
-            else
-                _armorCoefficients[target].Add(resistance);
-
-            if (_armorCoefficients[target].Count == 0)
-            {
-                RemComp<ArmorComponent>(target);
                 return;
+
+            list = new List<DamageModifierSet>();
+            _armorCoefficients[target] = list;
+        }
+
+        if (remove)
+            list.Remove(resistance);
+        else
+            list.Add(resistance);
+
+        if (list.Count == 0)
+        {
+            _armorCoefficients.Remove(target);
+            RemComp<ArmorComponent>(target);
+            return;
+        }
+
+        var armor = EnsureComp<ArmorComponent>(target);
+        var totalResistance = new DamageModifierSet();
+
+        foreach (var modSet in list)
+        {
+            foreach (var (type, coefficient) in modSet.Coefficients)
+            {
+                var current = totalResistance.Coefficients.GetValueOrDefault(type, 1f);
+                current += coefficient - 1f;
+                totalResistance.Coefficients[type] = current;
             }
 
-            var isFirst = true;
-            foreach (var list in _armorCoefficients[target])
+            foreach (var (type, reduction) in modSet.FlatReduction)
             {
-                foreach (var (type, coefficient) in list.Coefficients)
-                {
-                    if (isFirst)
-                    {
-                        totalResistance.Coefficients[type] = Math.Max(_armorBlockers[type], coefficient);
-                        isFirst = false;
-                    }
-                    else
-                    {
-                        if (totalResistance.Coefficients.TryAdd(type, coefficient))
-                        {
-                            totalResistance.Coefficients[type] = Math.Max(_armorBlockers[type], totalResistance.Coefficients[type]);
-                            continue;
-                        }
-
-                        totalResistance.Coefficients[type] -= 1f - coefficient;
-                        totalResistance.Coefficients[type] = Math.Max(_armorBlockers[type], totalResistance.Coefficients[type]);
-                    }
-                }
-                foreach (var (type, reduction) in list.FlatReduction)
-                {
-                    totalResistance.FlatReduction[type] += Math.Max(0, reduction);
-                }
+                totalResistance.FlatReduction[type] = totalResistance.FlatReduction.GetValueOrDefault(type, 0f) + Math.Max(0f, reduction);
             }
         }
-        else
+
+        foreach (var type in totalResistance.Coefficients.Keys.ToList())
         {
-            armor = AddComp<ArmorComponent>(target); // Create new instance of component if they don't create before.
-            _armorSystem.ChangeExamineState(new Entity<ArmorComponent>(target, armor), true); // Disable examine for others
-            List<DamageModifierSet> list = [resistance];
-            _armorCoefficients[target] = list;
-            totalResistance = resistance;
+            if (_armorBlockers.TryGetValue(type, out var minAllowed))
+                totalResistance.Coefficients[type] = Math.Max(minAllowed, totalResistance.Coefficients[type]);
         }
 
         var entity = new Entity<ArmorComponent>(target, armor);
-        _armorSystem.ChangeComponentModifiers(entity, totalResistance); // Apply All
+        _armorSystem.ChangeComponentModifiers(entity, totalResistance);
         _armorSystem.ChangeExamineState(entity, true);
     }
 }
-
 internal sealed class BaseSpeed(float walkSpeed, float sprintSpeed)
 {
     public readonly float WalkSpeed = walkSpeed;

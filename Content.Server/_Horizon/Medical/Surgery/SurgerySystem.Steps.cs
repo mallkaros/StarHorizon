@@ -1,4 +1,4 @@
-﻿using System.Linq;
+using System.Linq;
 using Content.Server._Horizon.Medical.Limbs;
 using Content.Shared._Horizon.Medical.Surgery.Events;
 using Content.Shared._Horizon.Medical.Surgery.Components;
@@ -90,6 +90,9 @@ public sealed partial class SurgerySystem //: SharedSurgerySystem
 
         var part = args.Part;
         var body = args.Body;
+
+        if (ent.Comp.Slot.EndsWith("_implant", StringComparison.Ordinal))
+            _body.TryCreateOrganSlot(part, ent.Comp.Slot, out _, bodyPart);
 
         if (!_body.InsertOrgan(part, organId, ent.Comp.Slot, bodyPart, organComp))
         {
