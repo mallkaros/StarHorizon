@@ -65,10 +65,10 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 25
-        Slash: 20
-        Blunt: 20
-        Structural: 250
+        Piercing: 22
+        Slash: 18
+        Blunt: 15
+        Structural: 35
 
 - type: entity
   id: PelletShotgunSlugAP
@@ -82,9 +82,9 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 30
-        Blunt: 15
-        Structural: 250
+        Piercing: 26
+        Blunt: 14
+        Structural: 40
     ignoreResistances: true
 
 - type: entity
@@ -99,7 +99,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 15
+        Piercing: 11
     ignoreResistances: true
   - type: TimedDespawn
     lifetime: 0.3
