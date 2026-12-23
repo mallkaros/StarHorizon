@@ -137,7 +137,7 @@ public sealed partial class SurveillanceCameraMonitorSystem : EntitySystem
 
                     if (component.ActiveSubnet != subnetData)
                     {
-                        DisconnectFromSubnet(uid, subnetData);
+                        return;
                     }
 
                     if (!component.KnownCameras.ContainsKey(address))
