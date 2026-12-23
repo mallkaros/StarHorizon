@@ -70,6 +70,10 @@ public sealed partial class ShipyardConsoleMenu : FancyWindow
     private static readonly Dictionary<VesselClass, SpriteSpecifier.Rsi> VesselClassRsis = new()
     {
         [VesselClass.Expedition] = new(JobIcons, "SecurityOfficer"),
+        [VesselClass.Fighter] = new(JobIcons, "SecurityOfficer"),
+        [VesselClass.Patrol] = new(JobIcons, "SecurityOfficer"),
+        [VesselClass.Pursuit] = new(JobIcons, "SecurityOfficer"),
+        [VesselClass.Detective] = new(JobIcons, "Detective"),
         [VesselClass.Salvage] = new(JobIcons, "ShaftMiner"),
         [VesselClass.Science] = new(ResearchDisciplines, "experimental"),
         [VesselClass.Cargo] = new(JobIcons, "CargoTechnician"),

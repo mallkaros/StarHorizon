@@ -15,7 +15,7 @@
   description: Массивный материнский научный шаттл для которого нужно более 5-ти членов экипажа
   price: 205000 # 146593, наценка верфи 40% = 205230
   category: Large
-  group: Security
+  group: Custom
   access: Security
   shuttlePath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/ophiophagus.yml
   class:

@@ -15,7 +15,7 @@
   description: Научный шаттл оснащенный нужными прибораи
   price: 95000 # ???, 63058 50% = 94000
   category: Medium
-  group: Security
+  group: Custom
   access: Security
   shuttlePath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/crystal.yml
   class:
