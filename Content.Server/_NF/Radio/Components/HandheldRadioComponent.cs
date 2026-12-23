@@ -30,6 +30,20 @@ public sealed partial class HandheldRadioComponent : Component
     public int ListenRange = 4;
 
     /// <summary>
+    /// Horizon: maximum communication range in meters for handheld radios (0 or negative = unlimited).
+    /// </summary>
+    [ViewVariables(VVAccess.ReadWrite)]
+    [DataField("maxRange")]
+    public float MaxRange = 500f;
+
+    /// <summary>
+    /// Horizon: whether this handheld radio can communicate across different maps.
+    /// </summary>
+    [ViewVariables(VVAccess.ReadWrite)]
+    [DataField("crossMap")]
+    public bool CrossMap = false;
+
+    /// <summary>
     /// Whether or not the speaker must have an
     /// unobstructed path to the radio to speak
     /// </summary>

@@ -27,6 +27,12 @@
   - type: Item
     sprite: Objects/Devices/communication.rsi
     heldPrefix: walkietalkie
+  - type: ActivatableUI
+    key: enum.Content.Shared._NF.Radio.HandheldRadioUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.Content.Shared._NF.Radio.HandheldRadioUiKey.Key:
+        type: NFHandheldRadioBoundUserInterface
   - type: Tag
     tags:
     - Radio

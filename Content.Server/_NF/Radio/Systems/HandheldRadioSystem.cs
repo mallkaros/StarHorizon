@@ -31,6 +31,7 @@ public sealed partial class HandheldRadioSystem : EntitySystem
     [Dependency] private INetManager _netMan = default!;
     [Dependency] private RadioSystem _radio = default!;
     [Dependency] private InteractionSystem _interaction = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
 
     public override void Initialize()
     {
@@ -54,6 +55,7 @@ public sealed partial class HandheldRadioSystem : EntitySystem
 
         var radioComp = EnsureComp<ActiveRadioComponent>(uid);
         radioComp.Channels = new HashSet<String> { component.Channel };
+        radioComp.GlobalReceive = component.CrossMap;
     }
 
     /// <summary>
@@ -131,6 +133,19 @@ public sealed partial class HandheldRadioSystem : EntitySystem
         if (speakerRadioComponent != null && speakerRadioComponent.Frequency != component.Frequency)
         {
             return;
+        }
+
+        // Horizon: enforce same-map and max range restrictions for handheld radios
+        var receiverXform = Transform(uid);
+        var sourceXform = Transform(args.RadioSource);
+        if (!component.CrossMap && receiverXform.MapID != sourceXform.MapID)
+            return;
+
+        if (component.MaxRange > 0f)
+        {
+            var distance = (_transform.GetWorldPosition(receiverXform) - _transform.GetWorldPosition(sourceXform)).Length();
+            if (distance > component.MaxRange)
+                return;
         }
 
         switch (component.SpeakerMode)
