@@ -15,7 +15,7 @@
   description: Легкий средний шаттл поддержки с ЭМИ генератором на борту.
   price: 34500
   category: Medium
-  group: Security
+  group: Custom
   access: Sergeant
   # Horizon
   shuttlePath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/hypnos.yml # Horizon

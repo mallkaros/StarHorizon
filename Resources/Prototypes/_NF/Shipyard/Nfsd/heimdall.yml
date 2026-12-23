@@ -15,7 +15,7 @@
   description: Небольшой детективный шаттл для внутренних расследований.
   price: 27000 # Approx 20% markup applied to the appraisal price of 22500 due to the presence of advanced radar.
   category: Small
-  group: Security
+  group: Custom
   access: Detective
   # Horizon
   shuttlePath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/heimdall.yml # Horizon

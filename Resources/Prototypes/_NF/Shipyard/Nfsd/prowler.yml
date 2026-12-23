@@ -10,10 +10,10 @@
 - type: vessel
   id: Prowler
   parent: BaseVessel
-  name: NSF Prowler
+  name: NSF Prowler MK-2
   # Horizon
   description: Средний патрульный шаттл с ЭМИ генератором предназначенный для охраны защищенных обьектов.
-  price: 42000 #Appraises on purchase at ~35000. 20% markup applied due to the presence of the radar.
+  price: 90000
   category: Medium
   group: Security
   access: Sergeant
@@ -38,7 +38,7 @@
 
 - type: gameMap
   id: Prowler
-  mapName: 'NSF Prowler'
+  mapName: 'NSF Prowler MK-2'
   mapPath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/prowler.yml # Horizon
   minPlayers: 0
   stations:
@@ -46,7 +46,7 @@
       stationProto: StandardFrontierSecurityVessel
       components:
         - type: StationNameSetup
-          mapNameTemplate: 'Prowler {1}'
+          mapNameTemplate: 'Prowler MK-2 {1}'
           nameGenerator:
             !type:NanotrasenNameGenerator
             prefixCreator: '14'

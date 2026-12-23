@@ -11,9 +11,9 @@
 - type: vessel
   id: Hospitaller
   parent: BaseVessel
-  name: NSF Hospitaller
+  name: NSF Hospitaller MK-2
   description: Малый охранный шаттл для медицинской помощи.
-  price: 28220
+  price: 40000
   category: Small
   group: Security
   access: Security
@@ -39,7 +39,7 @@
 
 - type: gameMap
   id: Hospitaller
-  mapName: 'NSF Hospitaller'
+  mapName: 'NSF Hospitaller MK-2'
   mapPath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/hospitaller.yml # Horizon
   minPlayers: 0
   stations:
@@ -47,7 +47,7 @@
       stationProto: StandardFrontierVessel
       components:
         - type: StationNameSetup
-          mapNameTemplate: 'Hospitaller {1}'
+          mapNameTemplate: 'Hospitaller MK-2 {1}'
           nameGenerator:
             !type:NanotrasenNameGenerator
             prefixCreator: '14'

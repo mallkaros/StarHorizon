@@ -11,9 +11,9 @@
 - type: vessel
   id: Templar
   parent: BaseVessel
-  name: NSF Templar
+  name: NSF Templar MK-2
   description: Малый охранный шаттл предназначенный для ведения боя.
-  price: 24220
+  price: 70000
   category: Small
   group: Security
   access: Security
@@ -39,7 +39,7 @@
 
 - type: gameMap
   id: Templar
-  mapName: 'NSF Templar'
+  mapName: 'NSF Templar MK-2'
   mapPath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/templar.yml # Horizon
   minPlayers: 0
   stations:
@@ -47,7 +47,7 @@
       stationProto: StandardFrontierVessel
       components:
         - type: StationNameSetup
-          mapNameTemplate: 'Templar {1}'
+          mapNameTemplate: 'Templar MK-2 {1}'
           nameGenerator:
             !type:NanotrasenNameGenerator
             prefixCreator: '14'

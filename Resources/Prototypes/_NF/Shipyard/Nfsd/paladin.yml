@@ -11,9 +11,9 @@
 - type: vessel
   id: Paladin
   parent: BaseVessel
-  name: NSF Paladin
+  name: NSF Paladin MK-2
   description: Малый охранный шаттл оснащенный корабельным орудием для атаки.
-  price: 34220
+  price: 50000
   category: Small
   group: Security
   access: Security
@@ -40,7 +40,7 @@
 
 - type: gameMap
   id: Paladin
-  mapName: 'NSF Paladin'
+  mapName: 'NSF Paladin MK-2'
   mapPath: /Maps/_Horizon/Shuttles/Shipyard/Nfsd/paladin.yml # Horizon
   minPlayers: 0
   stations:
@@ -48,7 +48,7 @@
       stationProto: StandardFrontierSecurityVessel
       components:
         - type: StationNameSetup
-          mapNameTemplate: 'Paladin {1}'
+          mapNameTemplate: 'Paladin MK-2 {1}'
           nameGenerator:
             !type:NanotrasenNameGenerator
             prefixCreator: '14'
