@@ -120,6 +120,8 @@ public sealed partial class NPCSystem
         }
     }
 
+    public bool IsDistancePaused(EntityUid uid) => _horizonDistanceSlept.Contains(uid);
+
     private bool HorizonPlayerInRange(TransformComponent xform)
     {
         var map = xform.MapID;
