@@ -602,6 +602,7 @@ public sealed class ShuttleLandingSystem : EntitySystem
 
         RemoveWeld(ent);
         RemComp<FTLSmashImmuneComponent>(ent);
+        if (TryComp<PhysicsComponent>(ent, out var phys)) { _physics.SetLinearDamping(ent, phys, 0.05f); _physics.SetAngularDamping(ent, phys, 0.05f); }
 
         if (TryComp<ShuttleComponent>(ent, out var shuttleComp))
         {
@@ -732,8 +733,7 @@ public sealed class ShuttleLandingSystem : EntitySystem
             if (!body.Awake || body.BodyType != BodyType.Dynamic || HasComp<LandedShuttleComponent>(uid) || HasComp<FTLComponent>(uid))
                 continue;
 
-            if (body.LinearVelocity.LengthSquared() < PushMinSpeed * PushMinSpeed && MathF.Abs(body.AngularVelocity) < 0.01f)
-                continue;
+            // Relative speed to host pad is checked inside PushEntitiesOnPads
 
             if (!FindPadGridsNear((uid, grid), xform))
                 continue;
