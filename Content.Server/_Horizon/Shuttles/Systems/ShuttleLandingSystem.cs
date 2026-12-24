@@ -42,6 +42,7 @@ public sealed class ShuttleLandingSystem : EntitySystem
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly ShuttleConsoleSystem _console = default!;
+    [Dependency] private readonly DockingSystem _docking = default!;
     [Dependency] private readonly ShuttleSystem _shuttle = default!;
     [Dependency] private readonly ThrusterSystem _thruster = default!;
 
@@ -260,7 +261,10 @@ public sealed class ShuttleLandingSystem : EntitySystem
 
         // A shuttle carried to an expedition stays on its carrier: it must not be used to fly around the expedition.
         if (HasComp<SalvageExpeditionComponent>(Transform(shuttle).MapUid))
+        {
+            reason = Loc.GetString("shuttle-console-landed");
             return false;
+        }
 
         landed.TakeOffAt = _timing.CurTime + TimeSpan.FromSeconds(_shuttle.DefaultStartupTime);
 
@@ -397,7 +401,8 @@ public sealed class ShuttleLandingSystem : EntitySystem
 
         if (!args.Land)
         {
-            TryTakeOff(shuttle, out _);
+            if (!TryTakeOff(shuttle, out var takeOffReason) && takeOffReason != null)
+                _popup.PopupEntity(takeOffReason, uid, args.Actor, PopupType.MediumCaution);
             return;
         }
 
@@ -559,6 +564,20 @@ public sealed class ShuttleLandingSystem : EntitySystem
         landed.LocalPosition = Vector2.Transform(position, _transform.GetInvWorldMatrix(host));
         landed.LocalRotation = rotation - _transform.GetWorldRotation(host);
 
+        var dockQuery = EntityQueryEnumerator<DockingComponent, TransformComponent>();
+        while (dockQuery.MoveNext(out var dockUid, out var dockComp, out var dockXform))
+        {
+            if (dockXform.GridUid == shuttle && dockComp.Docked)
+                _docking.Undock((dockUid, dockComp));
+        }
+
+        EnsureComp<FTLSmashImmuneComponent>(shuttle);
+        if (TryComp<PhysicsComponent>(shuttle, out var phys))
+        {
+            _physics.SetLinearDamping(shuttle, phys, 0f);
+            _physics.SetAngularDamping(shuttle, phys, 0f);
+        }
+
         MatchHostVelocity(shuttle, host);
         Weld((shuttle, landed));
 
@@ -582,6 +601,7 @@ public sealed class ShuttleLandingSystem : EntitySystem
             return;
 
         RemoveWeld(ent);
+        RemComp<FTLSmashImmuneComponent>(ent);
 
         if (TryComp<ShuttleComponent>(ent, out var shuttleComp))
         {
@@ -709,7 +729,7 @@ public sealed class ShuttleLandingSystem : EntitySystem
         while (query.MoveNext(out var uid, out _, out var grid, out var body, out var xform))
         {
             // Landed shuttles do not move relative to their pad.
-            if (!body.Awake || body.BodyType != BodyType.Dynamic || HasComp<LandedShuttleComponent>(uid))
+            if (!body.Awake || body.BodyType != BodyType.Dynamic || HasComp<LandedShuttleComponent>(uid) || HasComp<FTLComponent>(uid))
                 continue;
 
             if (body.LinearVelocity.LengthSquared() < PushMinSpeed * PushMinSpeed && MathF.Abs(body.AngularVelocity) < 0.01f)
