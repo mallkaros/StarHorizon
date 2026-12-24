@@ -76,7 +76,7 @@
   components:
   - type: Surgery
     requirement:
-    - SurgeryOpenAbdomen
+    - SurgeryOpenIncision
     steps:
     - HorizonLocateImplantPlace
     - HorizonPreparePlace
@@ -106,7 +106,7 @@
   components:
   - type: Surgery
     requirement:
-    - SurgeryOpenAbdomen
+    - SurgeryOpenIncision
     steps:
     - HorizonLocateImplantPlace
     - HorizonPreparePlace
