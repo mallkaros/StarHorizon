@@ -9,6 +9,7 @@ using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Kitchen.Components;
 using Content.Shared.Popups;
 using Content.Shared.Projectiles;
+using Content.Shared.Throwing;
 using Content.Shared.Weapons.Melee;
 using Content.Shared.Weapons.Ranged.Events;
 using Robust.Server.Audio;
@@ -286,6 +287,10 @@ public sealed class MeleeParrySystem : EntitySystem
         if (proj.Comp.ProjectileSpent || proj.Comp.Shooter == user)
             return false;
 
+        // Брошенные вручную предметы (вантузы, кружки и т.д.) не являются снарядами и не должны парироваться с разгоном.
+        if (HasComp<ThrownItemComponent>(proj))
+            return false;
+
         // Пока снаряд висит в заморозке, второй раз его не отбить.
         if (TryComp<ParriedProjectileComponent>(proj, out var parried) && !parried.Launched)
             return false;
@@ -309,9 +314,11 @@ public sealed class MeleeParrySystem : EntitySystem
         SetMapVelocity(proj, physics, projVel, userVel);
 
         var oldShooter = proj.Comp.Shooter;
+        var alreadyParried = HasComp<ParriedProjectileComponent>(proj);
         proj.Comp.Shooter = user;
         proj.Comp.Weapon = user;
-        proj.Comp.Damage *= settings.DamageMultiplier;
+        if (!alreadyParried)
+            proj.Comp.Damage *= settings.DamageMultiplier;
         Dirty(proj, proj.Comp);
 
         var parried = EnsureComp<ParriedProjectileComponent>(proj);
