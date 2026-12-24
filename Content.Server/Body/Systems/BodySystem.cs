@@ -1,23 +1,22 @@
 using System.Numerics;
+using Content.Server._Horizon.Medical.Limbs;
 using Content.Server.Ghost;
 using Content.Server.Humanoid;
+using Content.Shared._Horizon.Body;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Events;
 using Content.Shared.Body.Part;
-using Content.Shared._Horizon.Body;
 using Content.Shared.Body.Systems;
-using Content.Shared.Mind.Components;
 using Content.Shared.Damage.Components;
 using Content.Shared.Humanoid;
 using Content.Shared.Mind;
+using Content.Shared.Mind.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Movement.Events;
 using Content.Shared.Movement.Systems;
 using Robust.Shared.Audio;
+using Robust.Shared.Player;
 using Robust.Shared.Timing;
-using System.Numerics;
-using Content.Server._Horizon.Medical.Limbs;
-using Content.Shared.Damage.Components;
 
 namespace Content.Server.Body.Systems;
 
@@ -37,7 +36,8 @@ public sealed partial class BodySystem : SharedBodySystem
 
         SubscribeLocalEvent<BodyComponent, MoveInputEvent>(OnRelayMoveInput);
         SubscribeLocalEvent<BodyComponent, ApplyMetabolicMultiplierEvent>(OnApplyMetabolicMultiplier);
-        SubscribeLocalEvent<HumanoidAppearanceComponent, MindAddedMessage>(OnPlayerMindAdded);
+        SubscribeLocalEvent<BodyComponent, MindAddedMessage>(OnPlayerMindAdded);
+        SubscribeLocalEvent<BodyComponent, PlayerAttachedEvent>(OnPlayerAttached);
     }
 
     private void OnRelayMoveInput(Entity<BodyComponent> ent, ref MoveInputEvent args)
@@ -144,9 +144,14 @@ public sealed partial class BodySystem : SharedBodySystem
         return gibs;
     }
 
-    private void OnPlayerMindAdded(EntityUid uid, HumanoidAppearanceComponent component, MindAddedMessage args)
+    private void OnPlayerMindAdded(EntityUid uid, BodyComponent component, MindAddedMessage args)
     {
         if (args.Mind.Comp.UserId != null || args.Mind.Comp.OriginalOwnerUserId != null)
             EnsureComp<PlayerCharacterBodyComponent>(uid);
+    }
+
+    private void OnPlayerAttached(EntityUid uid, BodyComponent component, PlayerAttachedEvent args)
+    {
+        EnsureComp<PlayerCharacterBodyComponent>(uid);
     }
 }

@@ -1,4 +1,6 @@
-﻿namespace Content.Server.Destructible.Thresholds.Behaviors
+using Content.Shared._Horizon.Body;
+
+namespace Content.Server.Destructible.Thresholds.Behaviors
 {
     [Serializable]
     [DataDefinition]
@@ -24,6 +26,9 @@
 
             if (HasAct(ThresholdActs.Destruction))
             {
+                if (system.EntityManager.HasComponent<PlayerCharacterBodyComponent>(owner))
+                    return;
+
                 system.DestroyEntity(owner);
             }
         }
