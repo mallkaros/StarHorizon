@@ -1,4 +1,4 @@
 [submodule "RobustToolbox"]
 	path = RobustToolbox
-	url = https://github.com/StarHorizon14/HorizonToolbox.git
+	url = https://github.com
 	branch = upstream-275
