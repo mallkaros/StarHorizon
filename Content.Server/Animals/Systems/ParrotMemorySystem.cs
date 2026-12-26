@@ -113,6 +113,10 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
         if (source.Equals(entity) || _mobState.IsIncapacitated(entity))
             return;
 
+        // Only learn phrases spoken by actual players (locally or over radio), ignoring vending machines and NPCs
+        if (!_mind.TryGetMind(source, out _, out var sourceMind) || sourceMind.UserId == null)
+            return;
+
         // can't learn too soon after having already learnt something else
         if (_gameTiming.CurTime < entity.Comp1.NextLearnInterval)
             return;
