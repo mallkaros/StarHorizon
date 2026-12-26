@@ -159,13 +159,16 @@
     - state: adtomnilaser
       shader: unshaded
   - type: GatheringProjectile
-    amount: 75
+    amount: 30
+    preserveOre: true
   - type: MiningGatheringSoft
   - type: MiningGatheringHard
   - type: Projectile
+    deleteOnCollide: false
     damage:
       types:
-        Heat: 15
+        Heat: 20
+        Structural: 20
   - type: TimedDespawn
     lifetime: 0.75
 
