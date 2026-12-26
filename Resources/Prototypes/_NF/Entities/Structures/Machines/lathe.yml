@@ -374,6 +374,7 @@
     - NightVisionSecPack # Horizon
     - WeaponModulesPack # Horizon
     - HRZNAmmo # Horizon
+    - HorizonCustomAmmoStatic
     - BKMAmmo # Horizon
     - BKMWeapons # Horizon
     - ShipgunAmmo # Horizon
@@ -447,6 +448,7 @@
     - NightVisionSecPack # Horizon
     - WeaponModulesPack # Horizon
     - HRZNAmmo # Horizon
+    - HorizonCustomAmmoStatic
     - BKMAmmo # Horizon
     - BKMWeapons # Horizon
     - ShipgunAmmo # Horizon

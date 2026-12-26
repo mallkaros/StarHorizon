@@ -244,6 +244,7 @@
     - NFScience # Frontier
     - NFPouches # Frontier
     - NightVisionPack # Horizon
+    - HorizonCustomAmmoStatic
     - StarlightSurgeryTools # Starlight
     - NFProtolathe # Frontier
     - StarshineThrusters # Starshine
@@ -475,6 +476,7 @@
     # - SecurityEquipment # Frontier
     # - SecurityBoards # Frontier
     - NightVisionPack # Horizon
+    - HorizonCustomAmmoStatic
     # - SecurityExplosives # Frontier
     # - SecurityAmmo # Frontier
     # - SecurityWeapons # Frontier
@@ -518,6 +520,7 @@
       - NfsdAmmoStatic # Frontier: SecurityAmmoStatic<NfsdAmmoStatic
       dynamicPacks:
       - HRZNAmmo # Horizon
+      - HorizonCustomAmmoStatic
       - ShipgunAmmo # Horizon
       - BKMAmmo # Horizon
       - NFMercenaryMagazineStatic
