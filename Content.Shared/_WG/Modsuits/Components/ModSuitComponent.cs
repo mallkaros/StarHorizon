@@ -114,13 +114,13 @@ public sealed partial class ModSuitComponent : Component
     public SoundSpecifier ActivateSound = new SoundPathSpecifier("/Audio/Mecha/sound_mecha_hydraulic.ogg");
 
     [DataField]
-    public SoundSpecifier DeactivateSound = new SoundPathSpecifier("/Audio/Machines/terminal_insert_disc.ogg");
+    public SoundSpecifier DeactivateSound = new SoundPathSpecifier("/Audio/_Goobstation/Machines/computer_end.ogg");
 
     [DataField]
-    public SoundSpecifier FailSound = new SoundPathSpecifier("/Audio/Machines/scanbuzz.ogg");
+    public SoundSpecifier FailSound = new SoundPathSpecifier("/Audio/_Goobstation/Machines/ErrorBeep2.wav");
 
     [DataField]
-    public SoundSpecifier SealBrokenSound = new SoundPathSpecifier("/Audio/Machines/buzz-two.ogg");
+    public SoundSpecifier SealBrokenSound = new SoundPathSpecifier("/Audio/_Goobstation/Machines/MaxTempAlertCut.wav");
 
     [DataField]
     public SoundSpecifier ModuleInsertSound = new SoundPathSpecifier("/Audio/Items/screwdriver2.ogg");
