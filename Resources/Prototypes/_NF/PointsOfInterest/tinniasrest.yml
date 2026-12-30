@@ -14,7 +14,8 @@
   name: "Ресторан Тины"
   minimumDistance: 1200
   maximumDistance: 2900
-  spawnGroup: RestStop
+  spawnGamePreset: [ None ]
+  spawnChance: 0
   gridPath: /Maps/_NF/POI/tinnia.yml
   addComponents:
   - type: StationTransit
