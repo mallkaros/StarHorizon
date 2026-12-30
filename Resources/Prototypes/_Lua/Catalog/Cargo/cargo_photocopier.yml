@@ -1,0 +1,19 @@
+- type: cargoProduct
+  id: CargoPhotocopierTonerBox
+  icon:
+    sprite: _Lua/Objects/Misc/tonercartridge.rsi
+    state: icon
+  product: BoxPhotocopierToners
+  cost: 400
+  category: cargoproduct-category-name-supplies
+  group: market
+
+- type: cargoProduct
+  id: CargoPhotocopierBase
+  icon:
+    sprite: _Lua/Structures/Machines/photocopier.rsi
+    state: icon
+  product: PhotocopierBase
+  cost: 1500
+  category: cargoproduct-category-name-supplies
+  group: market
