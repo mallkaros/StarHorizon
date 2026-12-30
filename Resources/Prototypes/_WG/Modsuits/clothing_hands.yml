@@ -190,7 +190,7 @@
         Blunt: 1.0
         Slash: 1.0
         Piercing: 1.0
-        Shock: 0.75
+        Shock: 1.0
 
 - type: entity
   parent: ClothingHandModsuitBase
@@ -242,7 +242,7 @@
         Blunt: 1.0
         Slash: 1.0
         Piercing: 1.0
-        Shock: 0.5
+        Shock: 1.0
 
 - type: entity
   parent: ClothingHandModsuitBase
@@ -294,8 +294,8 @@
         Blunt: 1.0
         Slash: 1.0
         Piercing: 1.0
-        Heat: 0.9
-        Shock: 0.75
+        Heat: 1.0
+        Shock: 1.0
 
 - type: entity
   parent: ClothingHandModsuitBase
@@ -345,7 +345,7 @@
         Blunt: 1.0
         Slash: 1.0
         Piercing: 1.0
-        Shock: 0.75
+        Shock: 1.0
 
 - type: entity
   parent: ClothingHandModsuitBase
@@ -402,7 +402,7 @@
         Blunt: 1.0
         Slash: 1.0
         Piercing: 1.0
-        Shock: 0.75
+        Shock: 1.0
 
 - type: entity
   parent: ClothingHandModsuitBase

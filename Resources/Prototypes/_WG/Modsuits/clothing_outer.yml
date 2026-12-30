@@ -88,7 +88,7 @@
         Slash: 0.85
         Piercing: 0.85
         Heat: 0.85
-        Radiation: 0.2
+        Radiation: 0.30
   - type: ModSealedComponents
     components:
     - type: PressureProtection
@@ -364,7 +364,7 @@
         Heat: 0.7
         Shock: 0.8
         Caustic: 0.5
-        Radiation: 0.01
+        Radiation: 0.30
   - type: ModSealedComponents
     components:
     - type: PressureProtection
@@ -430,8 +430,8 @@
         Blunt: 0.8
         Slash: 0.85
         Piercing: 0.85
-        Heat: 0.2
-        Radiation: 0.05
+        Heat: 0.30
+        Radiation: 0.30
   - type: ModSealedComponents
     components:
     - type: PressureProtection
@@ -497,10 +497,10 @@
         Blunt: 0.55
         Slash: 0.75
         Piercing: 0.85
-        Heat: 0.25
+        Heat: 0.30
         Shock: 0.75
-        Caustic: 0.25
-        Radiation: 0.01
+        Caustic: 0.30
+        Radiation: 0.30
   - type: ModSealedComponents
     components:
     - type: PressureProtection
@@ -572,7 +572,7 @@
         Slash: 0.7
         Piercing: 0.55
         Heat: 0.5
-        Radiation: 0.1
+        Radiation: 0.30
         Caustic: 0.5
   - type: ModSealedComponents
     components:
