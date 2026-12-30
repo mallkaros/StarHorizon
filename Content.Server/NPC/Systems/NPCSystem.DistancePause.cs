@@ -1,3 +1,4 @@
+using Content.Shared.SSDIndicator;
 using System.Numerics;
 using Content.Server.NPC.HTN;
 using Content.Shared._Horizon.CCVar;
@@ -129,6 +130,9 @@ public sealed partial class NPCSystem
             return false;
 
         if (!TryComp(uid, out TransformComponent? xform) || xform.MapID == MapId.Nullspace)
+            return true;
+
+        if (xform.GridUid != null && TryComp<SSDIndicatorComponent>(uid, out var ssd) && ssd.IsSSD)
             return true;
 
         return !HorizonPlayerInRange(xform);
