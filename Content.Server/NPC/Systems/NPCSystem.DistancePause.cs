@@ -120,7 +120,19 @@ public sealed partial class NPCSystem
         }
     }
 
-    public bool IsDistancePaused(EntityUid uid) => _horizonDistanceSlept.Contains(uid);
+    public bool IsDistancePaused(EntityUid uid)
+    {
+        if (_horizonDistanceSlept.Contains(uid))
+            return true;
+
+        if (!_horizonPauseEnabled || HasComp<ActorComponent>(uid))
+            return false;
+
+        if (!TryComp(uid, out TransformComponent? xform) || xform.MapID == MapId.Nullspace)
+            return true;
+
+        return !HorizonPlayerInRange(xform);
+    }
 
     private bool HorizonPlayerInRange(TransformComponent xform)
     {
