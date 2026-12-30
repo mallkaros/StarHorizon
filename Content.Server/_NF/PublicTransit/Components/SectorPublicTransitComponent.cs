@@ -23,9 +23,8 @@ public sealed partial class SectorPublicTransitComponent : Component
     public TimeSpan NextUpdate = TimeSpan.Zero;
 }
 
-[DataDefinition]
 [Serializable]
-public sealed partial class PublicTransitRoute(PublicTransitRoutePrototype prototype)
+public sealed class PublicTransitRoute(PublicTransitRoutePrototype prototype)
 {
     /// <summary>
     /// The prototype this route is based off of.

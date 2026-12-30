@@ -20,6 +20,7 @@ namespace Content.Client._Lua.StationTeleporter;
 public sealed partial class StationTeleporterWindow : FancyWindow
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
+    [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly IClientAdminManager _adminManager = default!;
     private readonly SharedTransformSystem _transform;
     private readonly SpriteSystem _spriteSystem;
@@ -91,7 +92,7 @@ public sealed partial class StationTeleporterWindow : FancyWindow
         _sectorMap.InnerMap.SetMap(mapId, worldPos);
         var mapObjects = new Dictionary<MapId, List<IMapObject>>();
         var objectList = new List<IMapObject>();
-        foreach (var grid in _entMan.System<SharedMapSystem>().GetAllGrids(mapId))
+        foreach (var grid in _mapManager.GetAllGrids(mapId))
         {
             var name = _entMan.TryGetComponent<MetaDataComponent>(grid.Owner, out var meta) ? meta.EntityName : string.Empty;
             objectList.Add(new GridMapObject

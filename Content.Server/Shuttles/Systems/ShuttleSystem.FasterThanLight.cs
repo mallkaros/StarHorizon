@@ -931,7 +931,7 @@ public sealed partial class ShuttleSystem
         while (iteration < FTLProximityIterations)
         {
             grids.Clear();
-            Maps.FindGridsIntersecting(targetXform.MapID, targetAABB, ref grids);
+            _mapManager.FindGridsIntersecting(targetXform.MapID, targetAABB, ref grids);
             if (grids.Count == 0)
                 break;
 

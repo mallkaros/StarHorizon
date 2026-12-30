@@ -26,15 +26,18 @@ public sealed partial class PoweredLightSystem : SharedPoweredLightSystem
 
     private void OnGhostBoo(EntityUid uid, PoweredLightComponent light, GhostBooEvent args)
     {
-        if (light.IgnoreGhostsBoo || HasComp<BlinkingPoweredLightComponent>(uid))
-            return; // The light is immune or already blinking.
-
-        // check cooldown first to prevent abuse
-        var curTime = GameTiming.CurTime;
-        if (light.LastGhostBlink != null && curTime <= light.LastGhostBlink + light.GhostBlinkingCooldown)
+        if (light.IgnoreGhostsBoo)
             return;
 
-        light.LastGhostBlink = curTime;
+        // check cooldown first to prevent abuse
+        var time = GameTiming.CurTime;
+        if (light.LastGhostBlink != null)
+        {
+            if (time <= light.LastGhostBlink + light.GhostBlinkingCooldown)
+                return;
+        }
+
+        light.LastGhostBlink = time;
 
         ToggleBlinkingLight(uid, light, true);
         // Horizon: TimerComponent was removed in engine 275. Blinking ends in Update via GhostBlinkingLightComponent.

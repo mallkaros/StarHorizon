@@ -261,12 +261,6 @@ public sealed class SeamlessPortalLightSystem : EntitySystem
     /// </summary>
     private static (string Mask, Angle Rotation) GetMask(PointLightComponent source, Angle proxyRot, Angle delta, float exitSide, Angle portalRot)
     {
-        if (source.LightMask is { } sourceMask)
-        {
-            // Keep the shape of masked lights like flashlights, turned the same way as the source.
-            return (sourceMask.Id, source.MaskAutoRotate ? source.Rotation + proxyRot : source.Rotation + delta);
-        }
-
         // Masks point down at no rotation, like the flashlight cone.
         var worldDir = portalRot.RotateVec(new Vector2(0f, exitSide));
         return (HalfPlaneMask, new Angle(MathF.Atan2(worldDir.Y, worldDir.X) + MathF.PI / 2f));
