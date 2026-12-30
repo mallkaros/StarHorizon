@@ -21,6 +21,7 @@ namespace Content.Shared.Shuttles.Systems;
 public abstract partial class SharedShuttleSystem : EntitySystem
 {
     // Horizon
+    [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
     [Dependency] protected readonly FixtureSystem Fixtures = default!;
     [Dependency] protected readonly SharedMapSystem Maps = default!;
@@ -325,7 +326,7 @@ public abstract partial class SharedShuttleSystem : EntitySystem
         var ourFTLBuffer = GetFTLBufferRange(shuttleUid);
         var circle = new PhysShapeCircle(ourFTLBuffer + FTLBufferRange, targetPosition);
 
-        Maps.FindGridsIntersecting(mapCoordinates.MapId,
+        _mapManager.FindGridsIntersecting(mapCoordinates.MapId,
             circle,
             Robust.Shared.Physics.Transform.Empty,
             ref _grids,

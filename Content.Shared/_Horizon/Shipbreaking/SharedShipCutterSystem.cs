@@ -8,6 +8,7 @@ namespace Content.Shared._Horizon.Shipbreaking;
 
 public abstract class SharedShipCutterSystem : EntitySystem
 {
+    [Dependency] protected readonly IMapManager MapManager = default!;
     [Dependency] protected readonly SharedMapSystem MapSystem = default!;
     [Dependency] protected readonly SharedTransformSystem TransformSystem = default!;
     [Dependency] protected readonly EntityWhitelistSystem Whitelist = default!;
@@ -51,7 +52,7 @@ public abstract class SharedShipCutterSystem : EntitySystem
         tile = default;
         grid = default!;
 
-        if (!MapSystem.TryFindGridAt(mapPos, out gridUid, out grid!))
+        if (!MapManager.TryFindGridAt(mapPos, out gridUid, out grid!))
             return false;
 
         var local = Vector2.Transform(mapPos.Position, TransformSystem.GetInvWorldMatrix(gridUid)) / grid.TileSize;
@@ -91,7 +92,7 @@ public abstract class SharedShipCutterSystem : EntitySystem
 
     public ShipCutterPick Pick(MapCoordinates click, ShipCutterComponent cutter)
     {
-        if (!MapSystem.TryFindGridAt(click, out var gridUid, out var grid) || !AllowedGrid(cutter, gridUid))
+        if (!MapManager.TryFindGridAt(click, out var gridUid, out var grid) || !AllowedGrid(cutter, gridUid))
             return default;
 
         var local = Vector2.Transform(click.Position, TransformSystem.GetInvWorldMatrix(gridUid)) / grid.TileSize;
