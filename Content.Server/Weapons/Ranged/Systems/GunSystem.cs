@@ -295,10 +295,10 @@ public sealed partial class GunSystem : SharedGunSystem
                     // Horizon Mech start
                     if (TryComp<MechComponent>(user, out var hmech))
                     {
-                        Audio.PlayPredicted(gun.SoundEmpty, gunUid, hmech.PilotSlot.ContainedEntity);
+                        Audio.PlayPredicted(gun.SoundGunshotModified, gunUid, hmech.PilotSlot.ContainedEntity);
                     }
                     else
-                        Audio.PlayPredicted(gun.SoundEmpty, gunUid, user);
+                        Audio.PlayPredicted(gun.SoundGunshotModified, gunUid, user);
                     // Horizon Mech end
                     break;
                 default:
