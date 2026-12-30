@@ -83,9 +83,9 @@
     - type: Armor # mostly the same stats as HoS modsuit
       modifiers:
         coefficients:
-          Blunt: 0.55
-          Slash: 0.55
-          Piercing: 0.5
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.55
           Caustic: 0.5
           Radiation: 0.0
@@ -323,9 +323,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.1 # Best armor in the game - Yeah no shit.
-          Slash: 0.1
-          Piercing: 0.1
+          Blunt: 1.0 # Best armor in the game - Yeah no shit.
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.1
           Cold: 0.1
           Cellular: 0.1
@@ -417,9 +417,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.1 # Best armor in the game - Yeah no shit.
-          Slash: 0.1
-          Piercing: 0.1
+          Blunt: 0.35 # Best armor in the game - Yeah no shit.
+          Slash: 0.35
+          Piercing: 0.35
           Heat: 0.1
           Cold: 0.1
           Cellular: 0.1
@@ -556,9 +556,9 @@
     - type: Armor # mostly the same stats as HoS modsuit
       modifiers:
         coefficients:
-          Blunt: 0.55
-          Slash: 0.55
-          Piercing: 0.5
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.55
           Caustic: 0.5
           Radiation: 0.0
@@ -721,9 +721,9 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.85
-        Slash: 0.85
-        Piercing: 0.95
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.9
         Caustic: 0.9
   - type: ModSuitSealedVisuals
@@ -880,9 +880,9 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.85
-        Slash: 0.85
-        Piercing: 0.95
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.6
         Radiation: 0.2
         Caustic: 0.4
@@ -1049,9 +1049,9 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.47
-        Slash: 0.47
-        Piercing: 0.47
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.47
         Radiation: 0.47
         Caustic: 0.47
@@ -1166,9 +1166,9 @@
     - Hand
     modifiers:
       coefficients:
-        Blunt: 0.42
-        Slash: 0.42
-        Piercing: 0.42
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.42
         Radiation: 0.42
         Caustic: 0.42
@@ -1187,9 +1187,9 @@
     - Foot
     modifiers:
       coefficients:
-        Blunt: 0.42
-        Slash: 0.42
-        Piercing: 0.42
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.42
         Radiation: 0.42
         Caustic: 0.42
@@ -1260,9 +1260,9 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.57
-        Slash: 0.57
-        Piercing: 0.57
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.23
         Radiation: 0.01
         Caustic: 0.37
@@ -1377,9 +1377,9 @@
     - Hand
     modifiers:
       coefficients:
-        Blunt: 0.52
-        Slash: 0.52
-        Piercing: 0.52
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.18
         Radiation: 0.01
         Caustic: 0.37
@@ -1398,9 +1398,9 @@
     - Foot
     modifiers:
       coefficients:
-        Blunt: 0.52
-        Slash: 0.52
-        Piercing: 0.52
+        Blunt: 1.0
+        Slash: 1.0
+        Piercing: 1.0
         Heat: 0.18
         Radiation: 0.01
         Caustic: 0.37
@@ -1491,9 +1491,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.1 # Best armor in the game - Yeah no shit.
-          Slash: 0.1
-          Piercing: 0.1
+          Blunt: 1.0 # Best armor in the game - Yeah no shit.
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.1
           Cold: 0.1
           Cellular: 0.1
@@ -1543,9 +1543,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.1 # Best armor in the game - Yeah no shit.
-          Slash: 0.1
-          Piercing: 0.1
+          Blunt: 0.35 # Best armor in the game - Yeah no shit.
+          Slash: 0.35
+          Piercing: 0.35
           Heat: 0.1
           Cold: 0.1
           Cellular: 0.1
@@ -1678,9 +1678,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.2
-          Slash: 0.2
-          Piercing: 0.2
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.2
           Radiation: 0.2
           Caustic: 0.2
@@ -1725,9 +1725,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.2
-          Slash: 0.2
-          Piercing: 0.2
+          Blunt: 0.40
+          Slash: 0.40
+          Piercing: 0.40
           Heat: 0.2
           Radiation: 0.2
           Caustic: 0.2
@@ -1903,9 +1903,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.55
-          Slash: 0.55
-          Piercing: 0.5
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Radiation: 0.5
           Heat: 0.5
           Caustic: 0.5
@@ -2098,9 +2098,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.75
-          Slash: 0.4 # Goobstation - Solstice: CBURN should protect against zombie attacks # pheenty: why tf is ert engineer inherited from cburn
-          Piercing: 0.65
+          Blunt: 1.0
+          Slash: 1.0 # Goobstation - Solstice: CBURN should protect against zombie attacks # pheenty: why tf is ert engineer inherited from cburn
+          Piercing: 1.0
           Heat: 0.15
           Cold: 0.10
           Shock: 0.15
@@ -2290,9 +2290,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.5
-          Slash: 0.5
-          Piercing: 0.5
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.5
           Radiation: 0.45
           Caustic: 0.45
@@ -2478,9 +2478,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.4
-          Slash: 0.4
-          Piercing: 0.35
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.5
           Radiation: 0.2
           Caustic: 0.4
@@ -2669,9 +2669,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.5
-          Slash: 0.5
-          Piercing: 0.5
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.5
           Radiation: 0.45
           Caustic: 0.45
@@ -2857,9 +2857,9 @@
     - type: Armor
       modifiers:
         coefficients:
-          Blunt: 0.5
-          Slash: 0.5
-          Piercing: 0.5
+          Blunt: 1.0
+          Slash: 1.0
+          Piercing: 1.0
           Heat: 0.5
           Radiation: 0.45
           Caustic: 0.45
