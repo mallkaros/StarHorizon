@@ -1346,10 +1346,7 @@
     idlePower: 0.6
   - type: ModArmorModule
     slots:
-    - head
     - outerClothing
-    - gloves
-    - shoes
     modifiers:
       coefficients:
         Blunt: 0.75

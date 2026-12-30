@@ -393,9 +393,6 @@
         whitelist:
           components:
           - PowerCell
-        blacklist:
-          tags:
-          - ModsuitCellBlocked
   - type: ContainerContainer
     containers:
       bodypart: !type:Container
@@ -420,9 +417,6 @@
         whitelist:
           components:
           - PowerCell
-        blacklist:
-          tags:
-          - ModsuitCellBlocked
 
 - type: entity
   parent: ModsuitCoreStandard
@@ -439,9 +433,6 @@
         whitelist:
           components:
           - PowerCell
-        blacklist:
-          tags:
-          - ModsuitCellBlocked
 
 - type: entity
   parent: PartModsuit
