@@ -29,6 +29,7 @@ using Content.Shared.Kitchen.Components;
 using Content.Shared.Labels.Components;
 using Content.Shared._NF.BindToStation; // Frontier
 using Content.Server.Station.Systems; // Frontier
+using Content.Server._Siberia.Botany; // Siberia
 
 namespace Content.Server.Botany.Systems;
 
@@ -135,6 +136,10 @@ public sealed partial class PlantHolderSystem : EntitySystem
 
                 if (component.Seed.Viable == false)
                     args.PushMarkup(Loc.GetString("mutation-plant-unviable"));
+                    // Siberia: персистентная нестабильность
+                args.PushMarkup(Loc.GetString("seed-instability-message",
+                    ("instability", (int)component.Seed.Instability),
+                    ("color", InstabilitySystem.InstabilityColor(component.Seed.Instability))));
             }
             else
             {
@@ -166,9 +171,11 @@ public sealed partial class PlantHolderSystem : EntitySystem
                             args.PushMarkup(Loc.GetString($"plant-holder-component-age-message",
                                 ("age", (int)component.Age)));
                             args.PushMarkup(Loc.GetString($"seed-component-plant-potency-text",
-                                ("seedPotency", (float)component.Seed.Potency)));
+                            /// ("seedPotency", (float)component.Seed.Potency) changed by PTr1x
+                                ("seedPotency", component.Seed.Potency.ToString("0.#"))));
                             args.PushMarkup(Loc.GetString($"plant-holder-component-health-message",
-                                ("health", (float)component.Health)));
+                            /// ("health", (float)component.Health) changed by PTr1x
+                                ("health", component.Health.ToString("0.#"))));
                             args.PushMarkup(Loc.GetString($"seed-component-plant-yield-text",
                                 ("seedYield", (float)component.Seed.Yield)));
                             foreach (var chemical in component.Seed.Chemicals)

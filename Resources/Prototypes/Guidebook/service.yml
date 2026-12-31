@@ -8,7 +8,7 @@
   - Botany
   - Chef
   - Janitorial
-  
+
 - type: guideEntry
   id: Bartender
   name: guide-entry-bartender
@@ -19,6 +19,13 @@
   id: Botany
   name: guide-entry-botany
   text: "/ServerInfo/Guidebook/Service/Botany.xml"
+  children:
+  - BotanyInstability #by PTr1x
+
+- type: guideEntry
+  id: BotanyInstability
+  name: guide-entry-botany-instability
+  text: "/ServerInfo/Guidebook/Service/BotanyInstability.xml"
 
 - type: guideEntry
   id: Chef
@@ -29,3 +36,4 @@
   id: Janitorial
   name: guide-entry-janitorial
   text: "/ServerInfo/Guidebook/Service/Janitorial.xml"
+

@@ -1,0 +1,21 @@
+- type: reagent
+  id: PlantStabilizer
+  name: reagent-name-plant-stabilizer
+  group: Botanical
+  desc: reagent-desc-plant-stabilizer
+  flavor: bitter
+  color: "#7ec8e3"
+  physicalDesc: reagent-physical-desc-thick   # <-- обязательное поле, было пропущено
+  plantMetabolism:
+    - !type:PlantAdjustMutationLevel
+      amount: -1
+
+- type: reaction
+  id: PlantStabilizer
+  reactants:
+    UnstableMutagen:
+      amount: 1
+    Tricordrazine:
+      amount: 1
+  products:
+    PlantStabilizer: 2

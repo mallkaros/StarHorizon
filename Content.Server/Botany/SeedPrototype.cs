@@ -9,6 +9,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 using Robust.Shared.Utility;
 using Content.Server._Horizon.SeedDna.System;
+using Content.Server._Siberia.Botany; // Siberia
 
 namespace Content.Server.Botany;
 
@@ -25,6 +26,14 @@ public enum HarvestType : byte
     SelfHarvest
 }
 
+    public enum PlantMutation : byte //uncommented by PTr1x
+    {
+        NoMutation,
+        Mutable,
+        HighlyMutable,
+    }
+
+
 /*
     public enum PlantSpread : byte
     {
@@ -33,12 +42,6 @@ public enum HarvestType : byte
         Vines,
     }
 
-    public enum PlantMutation : byte
-    {
-        NoMutation,
-        Mutable,
-        HighlyMutable,
-    }
 
     public enum PlantCarnivorous : byte
     {
@@ -82,7 +85,7 @@ public partial struct SeedChemQuantity
 
 // TODO reduce the number of friends to a reasonable level. Requires ECS-ing things like plant holder component.
 [Virtual, DataDefinition]
-[Access(typeof(BotanySystem), typeof(PlantHolderSystem), typeof(SeedExtractorSystem), typeof(PlantHolderComponent), typeof(EntityEffectSystem), typeof(MutationSystem), typeof(SeedDnaConsoleSystem))] // Horizon
+[Access(typeof(BotanySystem), typeof(PlantHolderSystem), typeof(SeedExtractorSystem), typeof(PlantHolderComponent), typeof(EntityEffectSystem), typeof(MutationSystem), typeof(SeedDnaConsoleSystem), typeof(Content.Server._Siberia.Botany.InstabilitySystem))] // Horizon
 public partial class SeedData
 {
     #region Tracking
@@ -184,6 +187,12 @@ public partial class SeedData
     [DataField] public HarvestType HarvestRepeat = HarvestType.NoRepeat;
 
     [DataField] public float Potency = 1f;
+
+    // PTr1x Vibcode
+    [DataField] public float Instability = 0f; // where we start of
+    [DataField] public float BaseInstability = 0f;  // setpoint of species. Instability charges to this point
+    [DataField] public float InstabilityGain = 1f;  // base gain of instability per cycle
+    [DataField] public PlantMutation IsMutable = PlantMutation.Mutable; // for catalysis plants of chaos!
 
     /// <summary>
     ///     If true, cannot be harvested for seeds. Balances hybrids and
@@ -317,6 +326,10 @@ public partial class SeedData
             GrowthStages = GrowthStages,
             HarvestRepeat = HarvestRepeat,
             Potency = Potency,
+            Instability = Instability, // PTr1x Vibecode
+            BaseInstability = BaseInstability, // PTr1x Vibecode
+            InstabilityGain = InstabilityGain, // PTr1x Vibecode
+            IsMutable = IsMutable, // PTr1x Vibecode
 
             Seedless = Seedless,
             Viable = Viable,
@@ -382,6 +395,10 @@ public partial class SeedData
             GrowthStages = other.GrowthStages,
             HarvestRepeat = HarvestRepeat,
             Potency = Potency,
+            Instability = Instability, // PTr1x Vibecode
+            BaseInstability = BaseInstability, // PTr1x Vibecode
+            InstabilityGain = InstabilityGain, // PTr1x Vibecode
+            IsMutable = IsMutable, // PTr1x Vibecode
 
             Mutations = Mutations,
 
