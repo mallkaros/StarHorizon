@@ -74,6 +74,7 @@ guide-entry-foods = Пищевые
 guide-entry-biological = Биологические
 guide-entry-others = Другие
 guide-entry-botanical = Ботанические
+guide-entry-botany-instability = Генетическая нестабильность
 guide-entry-jobs = Должности
 guide-entry-janitorial = Уборка станции
 guide-entry-bartender = Бармен

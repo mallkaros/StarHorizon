@@ -5,6 +5,8 @@
   displayName: seeds-wheat-display-name
   plantRsi: Objects/Specific/Hydroponics/wheat.rsi
   packetPrototype: WheatSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - WheatBushel
   mutationPrototypes:
@@ -34,6 +36,8 @@
   displayName: seeds-meatwheat-display-name
   plantRsi: Objects/Specific/Hydroponics/meatwheat.rsi
   packetPrototype: MeatwheatSeeds
+  baseInstability: 5
+  instabilityGain: 0.6
   productPrototypes:
   - MeatwheatBushel
   lifespan: 25
@@ -60,6 +64,8 @@
   displayName: seeds-oat-display-name
   plantRsi: Objects/Specific/Hydroponics/oat.rsi
   packetPrototype: OatSeeds
+  baseInstability: 5
+  instabilityGain: 0.6
   productPrototypes:
   - OatBushel
   lifespan: 25
@@ -86,6 +92,9 @@
   displayName: seeds-banana-display-name
   plantRsi: Objects/Specific/Hydroponics/banana.rsi
   packetPrototype: BananaSeeds
+  baseInstability: 10
+  instabilityGain: 1.1
+  # isMutable: NoMutation # emits instability but does not mutate itself
   productPrototypes:
   - FoodBanana
   mutationPrototypes:
@@ -116,6 +125,8 @@
   displayName: seeds-mimana-display-name
   plantRsi: Objects/Specific/Hydroponics/mimana.rsi
   packetPrototype: MimanaSeeds
+  baseInstability: 10
+  instabilityGain: 0.9
   productPrototypes:
   - FoodMimana
   harvestRepeat: Repeat
@@ -143,6 +154,8 @@
   displayName: seeds-carrots-display-name
   plantRsi: Objects/Specific/Hydroponics/carrot.rsi
   packetPrototype: CarrotSeeds
+  baseInstability: 15
+  instabilityGain: 0.8
   productPrototypes:
   - FoodCarrot
   mutationPrototypes:
@@ -175,6 +188,8 @@
   displayName: seeds-laughin-pea-display-name
   plantRsi: Objects/Specific/Hydroponics/laughin_pea.rsi
   packetPrototype: LaughinPeaSeeds
+  baseInstability: 25
+  instabilityGain: 1.3
   productPrototypes:
   - FoodLaughinPeaPod
   mutationPrototypes:
@@ -210,6 +225,8 @@
   displayName: seeds-lemon-display-name
   plantRsi: Objects/Specific/Hydroponics/lemon.rsi
   packetPrototype: LemonSeeds
+  baseInstability: 15
+  instabilityGain: 1.0
   productPrototypes:
   - FoodLemon
   mutationPrototypes:
@@ -240,6 +257,8 @@
   displayName: seeds-lemoon-display-name
   plantRsi: Objects/Specific/Hydroponics/lemoon.rsi
   packetPrototype: LemoonSeeds
+  baseInstability: 10
+  instabilityGain: 0.7
   productPrototypes:
   - FoodLemoon
   harvestRepeat: Repeat
@@ -266,6 +285,8 @@
   displayName: seeds-lime-display-name
   plantRsi: Objects/Specific/Hydroponics/lime.rsi
   packetPrototype: LimeSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodLime
   mutationPrototypes:
@@ -295,6 +316,8 @@
   displayName: seeds-orange-display-name
   plantRsi: Objects/Specific/Hydroponics/orange.rsi
   packetPrototype: OrangeSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodOrange
   mutationPrototypes:
@@ -325,6 +348,8 @@
   displayName: seeds-extradimensionalorange-display-name
   plantRsi: Objects/Specific/Hydroponics/extradimensional_orange.rsi
   packetPrototype: ExtradimensionalOrangeSeeds
+  baseInstability: 25
+  instabilityGain: 1.5
   productPrototypes:
   - FoodExtradimensionalOrange
   harvestRepeat: Repeat
@@ -355,6 +380,8 @@
   displayName: seeds-pineapple-display-name
   plantRsi: Objects/Specific/Hydroponics/pineapple.rsi
   packetPrototype: PineappleSeeds
+  baseInstability: 5
+  instabilityGain: 0.7
   productPrototypes:
   - FoodPineapple
   harvestRepeat: Repeat
@@ -386,6 +413,8 @@
   displayName: seeds-potato-display-name
   plantRsi: Objects/Specific/Hydroponics/potato.rsi
   packetPrototype: PotatoSeeds
+  baseInstability: 0
+  instabilityGain: 0.6
   productPrototypes:
   - FoodPotato
   lifespan: 30
@@ -412,6 +441,8 @@
   displayName: seeds-sugarcane-display-name
   plantRsi: Objects/Specific/Hydroponics/sugarcane.rsi
   packetPrototype: SugarcaneSeeds
+  baseInstability: 15
+  instabilityGain: 1.0
   productPrototypes:
   - Sugarcane
   mutationPrototypes:
@@ -437,6 +468,8 @@
   displayName: seeds-teaplant-display-name
   plantRsi: Objects/Specific/Hydroponics/tea_plant.rsi
   packetPrototype: TeaPlantSeeds
+  baseInstability: 10
+  instabilityGain: 0.8
   productPrototypes:
   - LeavesTea
   harvestRepeat: Repeat
@@ -462,6 +495,8 @@
   displayName: seeds-papercane-display-name
   plantRsi: Objects/Specific/Hydroponics/papercane.rsi
   packetPrototype: PapercaneSeeds
+  baseInstability: 5
+  instabilityGain: 0.6
   productPrototypes:
   - Papercane
   harvestRepeat: Repeat
@@ -480,6 +515,8 @@
   displayName: seeds-towercap-display-name
   plantRsi: Objects/Specific/Hydroponics/towercap.rsi
   packetPrototype: TowercapSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - Log
   mutationPrototypes:
@@ -504,6 +541,8 @@
   displayName: seeds-steelcap-display-name
   plantRsi: Objects/Specific/Hydroponics/steelcap.rsi
   packetPrototype: SteelcapSeeds
+  baseInstability: 15
+  instabilityGain: 1.0
   productPrototypes:
   - SteelLog
   mutationPrototypes:
@@ -527,6 +566,8 @@
   displayName: seeds-tomato-display-name
   plantRsi: Objects/Specific/Hydroponics/tomato.rsi
   packetPrototype: TomatoSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodTomato
   mutationPrototypes:
@@ -565,6 +606,8 @@
   displayName: seeds-bluetomato-display-name
   plantRsi: Objects/Specific/Hydroponics/blue_tomato.rsi
   packetPrototype: BlueTomatoSeeds
+  baseInstability: 20
+  instabilityGain: 1.3
   productPrototypes:
   - FoodBlueTomato
   mutationPrototypes: # Horizon-Add
@@ -601,6 +644,8 @@
   displayName: seeds-bloodtomato-display-name
   plantRsi: Objects/Specific/Hydroponics/blood_tomato.rsi
   packetPrototype: BloodTomatoSeeds
+  baseInstability: 25
+  instabilityGain: 1.5
   productPrototypes:
   - FoodBloodTomato
   mutationPrototypes:
@@ -635,6 +680,8 @@
   plantLogImpact: High
   harvestLogImpact: High
   packetPrototype: KillerTomatoSeeds
+  baseInstability: 25
+  instabilityGain: 1.6
   productPrototypes:
   - MobTomatoKiller
   harvestRepeat: Repeat
@@ -666,6 +713,8 @@
   displayName: seeds-eggplant-display-name
   plantRsi: Objects/Specific/Hydroponics/eggplant.rsi
   packetPrototype: EggplantSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodEggplant
   mutationPrototypes:
@@ -696,6 +745,8 @@
   displayName: seeds-cabbage-display-name
   plantRsi: Objects/Specific/Hydroponics/cabbage.rsi
   packetPrototype: CabbageSeeds
+  baseInstability: 25
+  instabilityGain: 1.4
   productPrototypes:
   - FoodCabbage
   # Horizon Bothany Start
@@ -726,6 +777,8 @@
   displayName: seeds-garlic-display-name
   plantRsi: Objects/Specific/Hydroponics/garlic.rsi
   packetPrototype: GarlicSeeds
+  baseInstability: 5
+  instabilityGain: 0.6
   productPrototypes:
   - FoodGarlic
   lifespan: 25
@@ -755,6 +808,8 @@
   displayName: seeds-apple-display-name
   plantRsi: Objects/Specific/Hydroponics/apple.rsi
   packetPrototype: AppleSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodApple
   mutationPrototypes:
@@ -783,6 +838,8 @@
   displayName: seeds-goldenapple-display-name
   plantRsi: Objects/Specific/Hydroponics/golden_apple.rsi
   packetPrototype: GoldenAppleSeeds
+  baseInstability: 25
+  instabilityGain: 1.4
   productPrototypes:
   - FoodGoldenApple
   harvestRepeat: Repeat
@@ -815,6 +872,8 @@
   displayName: seeds-corn-display-name
   plantRsi: Objects/Specific/Hydroponics/corn.rsi
   packetPrototype: CornSeeds
+  baseInstability: 5
+  instabilityGain: 0.7
   productPrototypes:
   - FoodCorn
   lifespan: 25
@@ -843,6 +902,8 @@
   displayName: seeds-onion-display-name
   plantRsi: Objects/Specific/Hydroponics/onion.rsi
   packetPrototype: OnionSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodOnion
   mutationPrototypes:
@@ -878,6 +939,8 @@
   displayName: seeds-onionred-display-name
   plantRsi: Objects/Specific/Hydroponics/onion_red.rsi
   packetPrototype: OnionRedSeeds
+  baseInstability: 10
+  instabilityGain: 0.8
   productPrototypes:
   - FoodOnionRed
   lifespan: 25
@@ -910,6 +973,8 @@
   displayName: seeds-chanterelle-display-name
   plantRsi: Objects/Specific/Hydroponics/chanterelle.rsi
   packetPrototype: ChanterelleSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodMushroom
   mutationPrototypes:
@@ -937,6 +1002,8 @@
   displayName: seeds-eggy-display-name
   plantRsi: Objects/Specific/Hydroponics/eggy.rsi
   packetPrototype: EggySeeds
+  baseInstability: 15
+  instabilityGain: 1.3
   productPrototypes:
   - FoodEgg
   harvestRepeat: Repeat
@@ -961,6 +1028,8 @@
   displayName: seeds-cannabis-display-name
   plantRsi: Objects/Specific/Hydroponics/cannabis.rsi
   packetPrototype: CannabisSeeds
+  baseInstability: 25
+  instabilityGain: 1.4
   productPrototypes:
   - LeavesCannabis
   mutationPrototypes:
@@ -990,6 +1059,8 @@
   displayName: seeds-rainbow-cannabis-display-name
   plantRsi: Objects/Specific/Hydroponics/rainbow_cannabis.rsi
   packetPrototype: RainbowCannabisSeeds
+  baseInstability: 25
+  instabilityGain: 1.6
   productPrototypes:
   - LeavesCannabisRainbow
   harvestRepeat: Repeat
@@ -1035,6 +1106,8 @@
   displayName: seeds-tobacco-display-name
   plantRsi: Objects/Specific/Hydroponics/tobacco.rsi
   packetPrototype: TobaccoSeeds
+  baseInstability: 10
+  instabilityGain: 0.8
   productPrototypes:
   - LeavesTobacco
   harvestRepeat: Repeat
@@ -1060,6 +1133,8 @@
   displayName: seeds-nettle-display-name
   plantRsi: Objects/Specific/Hydroponics/nettle.rsi
   packetPrototype: NettleSeeds
+  baseInstability: 20
+  instabilityGain: 1.3
   productPrototypes:
   - Nettle
   mutationPrototypes:
@@ -1086,6 +1161,8 @@
   displayName: seeds-deathnettle-display-name
   plantRsi: Objects/Specific/Hydroponics/death_nettle.rsi
   packetPrototype: DeathNettleSeeds
+  baseInstability: 25
+  instabilityGain: 1.6
   plantLogImpact: High
   harvestLogImpact: High
   productPrototypes:
@@ -1117,6 +1194,8 @@
   displayName: seeds-chili-display-name
   plantRsi: Objects/Specific/Hydroponics/chili.rsi
   packetPrototype: ChiliSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodChiliPepper
   mutationPrototypes:
@@ -1151,6 +1230,8 @@
   displayName: seeds-chilly-display-name
   plantRsi: Objects/Specific/Hydroponics/chilly.rsi
   packetPrototype: ChillySeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodChillyPepper
   harvestRepeat: Repeat
@@ -1182,6 +1263,8 @@
   displayName: seeds-poppy-display-name
   plantRsi: Objects/Specific/Hydroponics/poppy.rsi
   packetPrototype: PoppySeeds
+  baseInstability: 15
+  instabilityGain: 0.8
   productPrototypes:
   - FoodPoppy
   mutationPrototypes:
@@ -1210,6 +1293,8 @@
   displayName: seeds-aloe-display-name
   plantRsi: Objects/Specific/Hydroponics/aloe.rsi
   packetPrototype: AloeSeeds
+  baseInstability: 5
+  instabilityGain: 0.6
   productPrototypes:
   - FoodAloe
   lifespan: 25
@@ -1236,6 +1321,8 @@
   displayName: seeds-lily-display-name
   plantRsi: Objects/Specific/Hydroponics/lily.rsi
   packetPrototype: LilySeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodLily
   mutationPrototypes:
@@ -1264,6 +1351,8 @@
   displayName: seeds-lingzhi-display-name
   plantRsi: Objects/Specific/Hydroponics/lingzhi.rsi
   packetPrototype: LingzhiSeeds
+  baseInstability: 25
+  instabilityGain: 1.4
   productPrototypes:
   - FoodLingzhi
   mutationPrototypes:
@@ -1292,6 +1381,8 @@
   displayName: seeds-ambrosiavulgaris-display-name
   plantRsi: Objects/Specific/Hydroponics/ambrosia_vulgaris.rsi
   packetPrototype: AmbrosiaVulgarisSeeds
+  baseInstability: 30
+  instabilityGain: 1.5
   productPrototypes:
   - FoodAmbrosiaVulgaris
   mutationPrototypes:
@@ -1328,6 +1419,8 @@
   displayName: seeds-ambrosiadeus-display-name
   plantRsi: Objects/Specific/Hydroponics/ambrosia_deus.rsi
   packetPrototype: AmbrosiaDeusSeeds
+  baseInstability: 30
+  instabilityGain: 1.6
   productPrototypes:
   - FoodAmbrosiaDeus
   mutationPrototypes:
@@ -1360,6 +1453,8 @@
   displayName: seeds-galaxythistle-display-name
   plantRsi: Objects/Specific/Hydroponics/galaxythistle.rsi
   packetPrototype: GalaxythistleSeeds
+  baseInstability: 30
+  instabilityGain: 1.6
   productPrototypes:
   - FoodGalaxythistle
   mutationPrototypes:
@@ -1384,6 +1479,8 @@
   displayName: seeds-glasstle-display-name
   plantRsi: Objects/Specific/Hydroponics/glasstle.rsi
   packetPrototype: GlasstleSeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodGlasstle
   lifespan: 25
@@ -1410,6 +1507,8 @@
   displayName: seeds-flyamanita-display-name
   plantRsi: Objects/Specific/Hydroponics/fly_amanita.rsi
   packetPrototype: FlyAmanitaSeeds
+  baseInstability: 30
+  instabilityGain: 1.6
   productPrototypes:
   - FoodFlyAmanita
   lifespan: 25
@@ -1437,6 +1536,8 @@
   displayName: seeds-gatfruit-display-name
   plantRsi: Objects/Specific/Hydroponics/gatfruit.rsi
   packetPrototype: GatfruitSeeds
+  baseInstability: 35
+  instabilityGain: 1.7
   productPrototypes:
   - FoodGatfruit
   mutationPrototypes:
@@ -1466,6 +1567,8 @@
   displayName: seeds-capfruit-display-name
   plantRsi: Objects/Specific/Hydroponics/capfruit.rsi
   packetPrototype: FakeCapfruitSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodFakeCapfruit
   lifespan: 65
@@ -1492,6 +1595,8 @@
   displayName: seeds-capfruit-display-name
   plantRsi: Objects/Specific/Hydroponics/capfruit.rsi
   packetPrototype: RealCapfruitSeeds
+  baseInstability: 15
+  instabilityGain: 1.1
   productPrototypes:
   - FoodRealCapfruit
   lifespan: 65
@@ -1518,6 +1623,8 @@
   displayName: seeds-rice-display-name
   plantRsi: Objects/Specific/Hydroponics/rice.rsi
   packetPrototype: RiceSeeds
+  baseInstability: 5
+  instabilityGain: 0.5
   productPrototypes:
   - RiceBushel
   lifespan: 25
@@ -1546,6 +1653,8 @@
   displayName: seeds-soybeans-display-name
   plantRsi: Objects/Specific/Hydroponics/soybeans.rsi
   packetPrototype: SoybeanSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodSoybeans
   mutationPrototypes:
@@ -1571,6 +1680,8 @@
   displayName: seeds-spacemans-trumpet-display-name
   plantRsi: Objects/Specific/Hydroponics/spacemans_trumpet.rsi
   packetPrototype: SpacemansTrumpetSeeds
+  baseInstability: 25
+  instabilityGain: 1.5
   productPrototypes:
   - FoodSpacemansTrumpet
   growthStages: 4
@@ -1597,6 +1708,8 @@
   displayName: seeds-koibean-display-name
   plantRsi: Objects/Specific/Hydroponics/koibean.rsi
   packetPrototype: KoibeanSeeds
+  baseInstability: 10
+  instabilityGain: 0.8
   productPrototypes:
   - FoodKoibean
   growthStages: 4
@@ -1624,6 +1737,8 @@
   displayName: seeds-grape-display-name
   plantRsi: Objects/Specific/Hydroponics/grape.rsi
   packetPrototype: GrapeSeeds
+  baseInstability: 10
+  instabilityGain: 0.8
   productPrototypes:
   - FoodGrape
   lifespan: 50
@@ -1649,6 +1764,8 @@
   displayName: seeds-watermelon-display-name
   plantRsi: Objects/Specific/Hydroponics/watermelon.rsi
   packetPrototype: WatermelonSeeds
+  baseInstability: 20
+  instabilityGain: 1.1
   productPrototypes:
   - FoodWatermelon
   mutationPrototypes:
@@ -1681,6 +1798,8 @@
   displayName: seeds-holymelon-display-name
   plantRsi: Objects/Specific/Hydroponics/holymelon.rsi
   packetPrototype: HolymelonSeeds
+  baseInstability: 25
+  instabilityGain: 1.5
   productPrototypes:
   - FoodHolymelon
   lifespan: 55
@@ -1710,6 +1829,8 @@
   displayName: seeds-cocoa-display-name
   plantRsi: Objects/Specific/Hydroponics/cocoa.rsi
   packetPrototype: CocoaSeeds
+  baseInstability: 10
+  instabilityGain: 0.8
   productPrototypes:
   - FoodCocoaPod
   harvestRepeat: Repeat
@@ -1738,6 +1859,8 @@
   displayName: seeds-berries-display-name
   plantRsi: Objects/Specific/Hydroponics/berries.rsi
   packetPrototype: BerrySeeds
+  baseInstability: 30
+  instabilityGain: 1.6
   productPrototypes:
   - FoodBerries
   # Horizon Bothany Start
@@ -1771,6 +1894,8 @@
   displayName: seeds-bungo-display-name
   plantRsi: Objects/Specific/Hydroponics/bungo.rsi
   packetPrototype: BungoSeeds
+  baseInstability: 10
+  instabilityGain: 0.9
   productPrototypes:
   - FoodBungo
   harvestRepeat: Repeat
@@ -1800,6 +1925,8 @@
   displayName: seeds-pea-display-name
   plantRsi: Objects/Specific/Hydroponics/pea.rsi
   packetPrototype: PeaSeeds
+  baseInstability: 15
+  instabilityGain: 0.8
   productPrototypes:
   - FoodPeaPod
   mutationPrototypes:
@@ -1831,6 +1958,8 @@
   displayName: seeds-worldpea-display-name
   plantRsi: Objects/Specific/Hydroponics/world_pea.rsi
   packetPrototype: PeaSeeds
+  baseInstability: 20
+  instabilityGain: 1.4
   productPrototypes:
   - FoodWorldPeas
   lifespan: 25
@@ -1864,6 +1993,8 @@
   displayName: seeds-pumpkin-display-name
   plantRsi: Objects/Specific/Hydroponics/pumpkin.rsi
   packetPrototype: PumpkinSeeds
+  baseInstability: 15
+  instabilityGain: 0.9
   productPrototypes:
   - FoodPumpkin
   mutationPrototypes:
@@ -1892,6 +2023,8 @@
   displayName: seeds-blue-pumpkin-display-name
   plantRsi: Objects/Specific/Hydroponics/blue_pumpkin.rsi
   packetPrototype: BluePumpkinSeeds
+  baseInstability: 20
+  instabilityGain: 1.3
   productPrototypes:
   - FoodBluePumpkin
   lifespan: 55
@@ -1922,6 +2055,8 @@
   displayName: seeds-cotton-display-name
   plantRsi: Objects/Specific/Hydroponics/cotton.rsi
   packetPrototype: CottonSeeds
+  baseInstability: 25
+  instabilityGain: 1.3
   productPrototypes:
   - CottonBol
   mutationPrototypes:
@@ -1948,6 +2083,8 @@
   displayName: seeds-pyrotton-display-name
   plantRsi: Objects/Specific/Hydroponics/pyrotton.rsi
   packetPrototype: PyrottonSeeds
+  baseInstability: 20
+  instabilityGain: 1.5
   productPrototypes:
   - PyrottonBol
   lifespan: 25
@@ -1975,6 +2112,8 @@
   displayName: seeds-cherry-display-name
   plantRsi: Objects/Specific/Hydroponics/cherry.rsi
   packetPrototype: CherrySeeds
+  baseInstability: 20
+  instabilityGain: 1.2
   productPrototypes:
   - FoodCherry
   # Horizon Bothany Start
@@ -2008,6 +2147,8 @@
   displayName: seeds-anomaly-berry-display-name
   plantRsi: Objects/Specific/Hydroponics/anomaly_berry.rsi
   packetPrototype: AnomalyBerrySeeds
+  baseInstability: 35
+  instabilityGain: 1.7
   productPrototypes:
   - FoodAnomalyBerry
   lifespan: 25
@@ -2039,6 +2180,8 @@
   displayName: seeds-bloonion-display-name
   plantRsi: Objects/Specific/Hydroponics/bloonion.rsi
   packetPrototype: BloonionSeeds
+  baseInstability: 20
+  instabilityGain: 1.3
   productPrototypes:
   - FoodBloonion
   lifespan: 25
