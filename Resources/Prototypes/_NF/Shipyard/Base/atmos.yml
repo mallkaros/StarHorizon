@@ -38,3 +38,17 @@
   - NitrousOxide
   - Frezon
   - Helium
+
+- type: shuttleAtmosphere
+  id: CryoAirMix
+  name: Cryo air mixture (79% N₂, 21% O₂ at -172°C)
+  temperature: 101.15
+  atmosphere:
+    Oxygen: 63.252336
+    Nitrogen: 237.949264
+  alarms:
+    temperatureThreshold:
+      upperBound:
+        threshold: 153.15 # -120°C
+      upperWarnAround:
+        threshold: 0.85 # ~ -143°C

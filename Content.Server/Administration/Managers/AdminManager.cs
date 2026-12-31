@@ -123,8 +123,7 @@ namespace Content.Server.Administration.Managers
                 return;
 
             var playerData = session.ContentData()!;
-            playerData.Stealthed = true;
-            reg.Data.Stealth = true;
+            playerData.Stealthed = false; reg.Data.Stealth = false; return;
 
             _chat.DispatchServerMessage(session, Loc.GetString("admin-manager-stealthed-message"));
             _chat.SendAdminAnnouncement(Loc.GetString("admin-manager-self-de-admin-message", ("exAdminName", session.Name)), AdminFlags.Stealth);
@@ -229,10 +228,7 @@ namespace Content.Server.Administration.Managers
                     }
                 }
 
-                if (player.ContentData()?.Stealthed == true)
-                {
-                    aData.Stealth = true;
-                }
+                if (player.ContentData() != null) player.ContentData()!.Stealthed = false; aData.Stealth = false;
             }
 
             SendPermsChangedEvent(player);
