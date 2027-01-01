@@ -1,12 +1,7 @@
-- type: latheRecipe
+﻿- type: latheRecipe
   id: PhotocopierTonerCartridge
   result: PhotocopierTonerCartridge
   completetime: 3
   materials:
     Plastic: 200
     Steel: 100
-
-- type: latheRecipePack
-  id: ToolsStatic
-  recipes:
-  - PhotocopierTonerCartridge

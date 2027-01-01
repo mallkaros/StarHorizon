@@ -1,4 +1,4 @@
-- type: entity
+﻿- type: entity
   id: NFMagazinePistol35HP
   name: magazine (.35 HP)
   parent: NFBaseMagazinePistol35
@@ -221,8 +221,3 @@
       map: [ enum.GunVisualLayers.Base ]
     - state: mag-1
       map: [ enum.GunVisualLayers.Mag ]
-
-- type: entity
-  id: MagazineRifle
-  parent: NFMagazineRifle20
-  categories: [ HideSpawnMenu ]
